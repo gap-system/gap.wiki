@@ -1,0 +1,51 @@
+# Building HPC-GAP
+
+## Creating an installation point
+
+First, create a new directory and change to it.
+
+    mkdir hpcgap
+    cd hpcgap
+
+The directory above can be given any name and it can be anywhere on your system.
+
+## Downloading the source
+
+Next, retrieve the following three repositories from GitHub:
+
+    git clone --depth 1 -b hpcgap-default git://github.com/gap-system/gap
+    git clone --depth 1 git://github.com/gap-system/ward
+    git clone --depth 1 git://github.com/gap-system/hpcdoc
+
+Note that you can omit the `--depth 1` argument if you wish to clone them in full; using `--depth 1` will speed up the download, but you won't have access to older HPC-GAP version if wish to contribute. If you have a GitHub login and have SSH setup so that you can clone via their SSH interface, you can alternatively use the ssh-based URLS, e.g.:
+
+    git clone -b hpcgap-default git+ssh://git@github.com/gap-system/gap
+    git clone git+ssh://git@github.com/gap-system/ward
+    git clone git+ssh://git@github.com/gap-system/hpcdoc
+
+## Building HPC-GAP
+
+The next step is to build HPC-GAP. You will require a relatively recent installation of Python 2 (not 3) on your system. The command `python --version` should output a version number that is something like `Python 2.7.9`, though the last two digits are not important.
+
+To build it, change to the gap subdirectory into which you cloned the repository and use the `make.hpc` script. Do NOT use the `configure` script in the main directory; that one exists only to make merging with the main branch of gap easier.
+
+    cd gap
+    ./make.hpc
+
+After you are done with this, you can change to the gap directory and use `bin/gap.sh` as usual to start GAP.
+
+## Building the documentation
+
+In order to build the documentation for HPC-GAP, please change back to original hpcgap directory that you created initially, then do the following:
+
+    cd hpcdoc
+    make
+
+This will create the HPC-GAP documentation in the `hpcdoc` directory as an `hpcdoc.html` file.
+
+If you have `pandoc` installed on your system, you can also build a PDF version of the documentation by typing
+
+    make pdf
+
+in the same directory. This will create a file called `hpcdoc.pdf`.
+
