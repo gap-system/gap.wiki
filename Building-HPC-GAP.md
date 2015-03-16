@@ -51,7 +51,7 @@ in the same directory. This will create a file called `hpcdoc.pdf`.
 
 ## Building packages for use with HPC-GAP
 
-GAP packages that contain C / C++ code need to be compiled in a specific way to be usable with HPC-GAP. In fact, the code usually needs to be changed, too. For now, only the IO and orb packages are known to be compatible with HPC-GAP. To compile them for use with HPC-GAP, use these steps (assuming you put the packages in the `pkg` subdir of the HPC-GAP directory):
+GAP packages that contain C / C++ code need to be compiled in a specific way to be usable with HPC-GAP. In fact, the code usually needs to be changed, too. Some of the GAP packages may run well in the main execution thread, but can not be used from other threads. For now, only the IO and orb packages are known to be compatible with HPC-GAP in their customised versions available [here](ftp://ftp.gap-system.org/pub/gap/hpcgap-alpha/).  To compile them for use with HPC-GAP, use these steps (assuming you put the packages in the `pkg` subdir of the HPC-GAP directory):
 
     ./configure CFLAGS="`cat ../../build/cflags`"
     make
