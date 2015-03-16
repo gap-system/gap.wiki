@@ -32,7 +32,7 @@ To build it, change to the gap subdirectory into which you cloned the repository
     cd gap
     ./make.hpc
 
-After you are done with this, you can change to the gap directory and use `bin/gap.sh` as usual to start GAP.
+After you are done with this, you can change to the gap directory and use `bin/gap.sh` as usual to start GAP. We recommend to start GAP with `-r` option since your local customisation may not yet be compatible with HPC-GAP.
 
 ## Building the documentation
 
