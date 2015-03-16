@@ -36,7 +36,7 @@ After you are done with this, you can change to the gap directory and use `bin/g
 
 ## Building the documentation
 
-In order to build the documentation for HPC-GAP, please change back to original hpcgap directory that you created initially, then do the following:
+In order to build the documentation for HPC-GAP, you need a verson of the `ruby` language installed. Assuming you have that, please change back to original hpcgap directory that you created initially, then do the following:
 
     cd hpcdoc
     make
