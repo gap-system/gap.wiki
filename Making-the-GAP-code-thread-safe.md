@@ -50,7 +50,11 @@ FFECONWAY.ZNC := function(p,d)
     return zc[d];
 end;
 ```
-The fact that `fam!.ZCache` was not properly shared lead to a runtime error, occurring only when another thread tries to access `fam!.ZCache`, remaining a hidden bug in a single-threaded mode. Such situations are harder to detect, but quite often they are accompanied by `!.` syntax, which is used in several thousand lines in the GAP library and in many more lines in GAP packages. Inspecting these lines systematically would point to more cases to be fixed.
+The fact that `fam!.ZCache` was not properly shared lead to a runtime error, occurring only when another thread tries to access `fam!.ZCache`, remaining a hidden bug in a single-threaded mode. Nevertheless, the actual fix required just one line with the assignment `fam!.ZCache := []` to be changed to
+```
+        fam!.ZCache := MakeWriteOnceAtomic([]);
+```
+Such situations as above are harder to detect, but quite often they are accompanied by `!.` syntax, which is used in several thousand lines in the GAP library and in many more lines in GAP packages. Inspecting these lines systematically would point to more cases to be fixed.
 
 Finally, beware that a package may use some global parameters which may be immutable objects e.g. booleans, integers etc. so they will belong to the public region and be accessed from any thread:
 ```
