@@ -31,7 +31,10 @@ To be accessible by other threads, they have to be explicitly migrated to a _sha
 
 Global variables which hold objects in the main thread's thread-local region can be listed by reading the following code after loading GAP:
 ```
-Filtered( NamesSystemGVars(), x -> IsBoundGlobal(x) and IsThreadLocal(ValueGlobal(x)) );
+Filtered( NamesSystemGVars(), x -> 
+  IsBoundGlobal(x) and 
+  IsThreadLocal(ValueGlobal(x)) and 
+  not IsThreadLocalGVar(x) );
 Length(last);
 ```
 These variables may cause problems in a multithreaded environment since it is not possible to access them from
