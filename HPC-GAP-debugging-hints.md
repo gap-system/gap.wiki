@@ -10,3 +10,7 @@ There are certain GAP functions and global variables useful for the debugging pu
 * To inspect the content of atomic positional objects, you may use <code>FromAtomicComObj</code> which will return a record containing all components of such an object.
 * HPC-GAP has a multi-threaded user interface to assist with the development and debugging of concurrent programs. This user interface is enabled by default; to disable it, and use the single-threaded interface, GAP has to be started with the <tt>-S</tt> option.
 * There is a reference implementation of tasks available. It is enabled by setting the environment variable `GAP_STDTASKS=1` before starting GAP. If something does not work, try to see if the problem persists using the reference implementation.
+
+If you are running tests using `Test`, the following two options are very useful:
+* `Test("tst/grpperm.tst",rec(compareFunction:="uptowhitespace"));` to compare result only up to whitespaces
+* `Test("tst/grpperm.tst",rec(compareFunction:="uptowhitespace", showProgress:= true));` to show also the progress of calculations.
