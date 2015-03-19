@@ -170,4 +170,6 @@ Particular error messages include
 In order to avoid duplicate effort, please state here if you are working on a specific tst file:
 * ctblmono.tst: DONE (Alex, [PR #94](https://github.com/gap-system/gap/pull/94))
 * algmat.tst: Claus
+* grpmat.tst: Alex
+
 ....
