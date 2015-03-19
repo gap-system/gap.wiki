@@ -27,16 +27,7 @@ Running the GAP test suite twice in the main thread produces some harmless failu
 
 ### Single non-main thread, run testinstall.g once
 
-Running the GAP test suite in a single thread also is quite good for all tests from `testinstall.g` except  `ctblmono.tst` which produces errors starting with this:
-```
-5] ########> Diff in /Users/mhorn/Projekte/GAP/hpcgap/gap/tst/ctblmono.tst, line 33:
-[5] # Input is:
-[5] test:= TestHomogeneous( chi, n );;
-[5] # Expected output:
-[5] # But found:
-[5] Error, Attempt to read object 4412121040 of type list (plain,cyc) withou\
-[5] t having read access
-```
+Running the GAP test suite once in the background thread by now works reasonably well (with no packages installed, except GAPDoc)
 
 ### Multiple threads, run tests in at least two.
 
@@ -171,6 +162,6 @@ Particular error messages include
 
 ### Who is working on what?
 In order to avoid duplicate effort, please state here if you are working on a specific tst file:
-* ctblmono.tst: DONE (Alex, PR in progress)
+* ctblmono.tst: DONE (Alex, [PR #94](https://github.com/gap-system/gap/pull/94))
 * algmat.tst: Claus
 ....
