@@ -2,19 +2,27 @@
 
 Below is an overview on the state of the test suite in HPC-GAP, with a list of known problems. In a few cases, names are listed indicating people who are looking into these issues (or at least were, during GAP Days Spring 2015).
 
+The GAP test suite consists of several tests:
+* `tst/testinstall.g`
+* `tst/testall.g`
+* tests of the manual examples, packages loading, etc...
+
 Of course in addition to all this, we need to write more codes to increase the overall code coverage.
 
-### Main thread, run test suite once
+To start with, we are looking at `tst/testinstall.g` first.
+
+
+### Main thread, run testinstall.g once
 
 Running the GAP test suite once in the main thread by now works reasonably well.
 
-### Main thread, run test suite twice
+### Main thread, run testinstall.g twice
 
-Running the GAP test suite twice in the main thread produces some failures, but this is also the case in regular GAP. These should be fixed.
+Running the GAP test suite twice in the main thread produces some harmless failures (objects are printed differently because more information about them is known), but this is also the case in regular GAP. These should be fixed.
 
-### Single non-main thread, run test suite once
+### Single non-main thread, run testinstall.g once
 
-Running the GAP test suite in a single thread also is quite good, but produces errors in `ctblmono.tst` starting with this:
+Running the GAP test suite in a single thread also is quite good for all tests from `testinstall.g` except  `ctblmono.tst` which produces errors starting with this:
 ```
 5] ########> Diff in /Users/mhorn/Projekte/GAP/hpcgap/gap/tst/ctblmono.tst, line 33:
 [5] # Input is:
