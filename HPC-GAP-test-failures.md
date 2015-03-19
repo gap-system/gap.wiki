@@ -33,7 +33,13 @@ Running the GAP test suite once in the background thread by now works reasonably
 
 The next stage (apart from writing many more tests ...) now is to run tests in multiple threads, in all kinds of variations: Run a single test (or the whole test suite) in the main thread; then afterwards (or in parallel) in another thread. Or vice versa, etc.
 
-This uncovers many new problems, which need to be fixed. Note that some of them are just due to re-running tests, i.e. they also occur in GAP when running a test twice. To fix these, the tests should be adjusted.
+Running individual tests with `Test`, you may compare input and output up to whitespaces to ignore trivial diffs caused by different formatting. To do this, use optional 2nd argument `rec(compareFunction:="uptowhitespace")`, for example:
+```
+Test("tst/ctblmono.tst",rec(compareFunction:="uptowhitespace"));
+```
+(in particular , this is the setting used by `Read("tst/testinstallg")`).
+
+Running tests in multiple threads uncovers many new problems, which need to be fixed. Note that some of them are just due to re-running tests, i.e. they also occur in GAP when running a test twice. To fix these, the tests should be adjusted.
 
 Here is a list of files which experience problems, created by first running `Read("tst/testinstall.g");` in the main thread, then afterwards running it again in another thread:
 * algmat.tst
