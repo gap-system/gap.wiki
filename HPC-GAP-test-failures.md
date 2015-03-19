@@ -7,6 +7,11 @@ The GAP test suite consists of several tests:
 * `tst/testall.g`
 * tests of the manual examples, packages loading, etc...
 
+| Test          | Main thread  | Background thread | Main thread first, then background |
+| ------------- | ------------:| -----------------:| ----------------------------------:|
+| testinstall.g |  0           | 12                |                                ?   |
+| testall.g     |  0           | 119 (some because of missing packages) |           ?   |
+
 Of course in addition to all this, we need to write more codes to increase the overall code coverage.
 
 To start with, we are looking at `tst/testinstall.g` first.
@@ -169,4 +174,3 @@ In order to avoid duplicate effort, please state here if you are working on a sp
 * ctblmono.tst: TODO
 * algmat.tst: Claus
 ....
-
