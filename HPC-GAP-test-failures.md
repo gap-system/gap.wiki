@@ -46,7 +46,6 @@ Here is a list of files which experience problems, created by first running `Rea
 * ctblmoli.tst
 * ctblmono.tst
 * ctblsolv.tst
-* ffeconway.tst
 * grpmat.tst
 * grppc.tst
 * mapping.tst
@@ -170,6 +169,7 @@ Particular error messages include
 ### Who is working on what?
 In order to avoid duplicate effort, please state here if you are working on a specific tst file:
 * ctblmono.tst: DONE (Alex, [PR #94](https://github.com/gap-system/gap/pull/94))
+                broken again
 * algmat.tst: Claus: done
 * grpmat.tst: first step would be to fix https://github.com/gap-system/gap/issues/95
 * zmodnz.tst: Claus done by Alex
