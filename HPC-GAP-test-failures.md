@@ -42,17 +42,18 @@ Test("tst/ctblmono.tst",rec(compareFunction:="uptowhitespace"));
 Running tests in multiple threads uncovers many new problems, which need to be fixed. Note that some of them are just due to re-running tests, i.e. they also occur in GAP when running a test twice. To fix these, the tests should be adjusted.
 
 Here is a list of files which experience problems, created by first running `Read("tst/testinstall.g");` in the main thread, then afterwards running it again in another thread:
-* algmat.tst
-* ctblmono.tst,
+* comprvec.tst
+* ctblmoli.tst
+* ctblmono.tst
+* ctblsolv.tst
 * ffeconway.tst
 * grpmat.tst
+* grppc.tst
 * mapping.tst
+* morpheus.tst
 * relation.tst
 * semigrp.tst
 * vspchom.tst
-* vspcrow.tst
-* zmodnz.tst
-* ...
 
 Particular error messages include
 ```
