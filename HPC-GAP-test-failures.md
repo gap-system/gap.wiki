@@ -172,5 +172,6 @@ In order to avoid duplicate effort, please state here if you are working on a sp
 * ctblmono.tst: DONE (Alex, [PR #94](https://github.com/gap-system/gap/pull/94))
 * algmat.tst: Claus: done
 * grpmat.tst: first step would be to fix https://github.com/gap-system/gap/issues/95
-* zmodnz.tst: Claus
+* zmodnz.tst: Claus done by Alex
+* ffeconway.tst: Claus done
 ....
