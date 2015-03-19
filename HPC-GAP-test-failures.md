@@ -9,7 +9,7 @@ The GAP test suite consists of several tests:
 
 | Test          | Main thread  | Background thread | Main thread first, then background |
 | ------------- | ------------:| -----------------:| ----------------------------------:|
-| testinstall.g |  0           | 0                 |                                450 |
+| testinstall.g |  0           | 0                 |    225 (and now runs till the end) |
 | testall.g     |  0           | 119 (some because of missing packages) |           ?   |
 
 Of course in addition to all this, we need to write more codes to increase the overall code coverage.
