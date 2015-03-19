@@ -31,8 +31,18 @@ The next stage (apart from writing many more tests ...) now is to run tests in m
 
 This uncovers many new problems, which need to be fixed. Note that some of them are just due to re-running tests, i.e. they also occur in GAP when running a test twice. To fix these, the tests should be adjusted.
 
-Here is a list of files which experience problems:
-* TODO
+Here is a list of files which experience problems, created by first running `Read("tst/testinstall.g");` in the main thread, then afterwards running it again in another thread:
+* algmat.tst
+* ctblmono.tst,
+* ffeconway.tst
+* grpmat.tst
+* mapping.tst
+* relation.tst
+* semigrp.tst
+* vspchom.tst
+* vspcrow.tst
+* zmodnz.tst
+* ...
 
 ### Who is working on what?
 In order to avoid duplicate effort, please state here if you are working on a specific tst file:
