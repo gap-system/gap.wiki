@@ -11,6 +11,8 @@ The GAP test suite consists of several tests:
 | ------------- | ------------:| -----------------:| ----------------------------------:|
 | testinstall.g |  0           | 0                 |                                 12 |
 | testall.g     |  0           | 119 (some because of missing packages) |           ?   |
+| Tutorial examples | 9 (mostly harmless - randomness etc.)  |       |                  |
+| Reference manuals examples | 57 (mostly harmless - randomness etc.)  |     |          |
 
 Of course in addition to all this, we need to write more codes to increase the overall code coverage.
 
