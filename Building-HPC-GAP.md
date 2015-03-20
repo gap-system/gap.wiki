@@ -13,15 +13,17 @@ The directory above can be given any name and it can be anywhere on your system.
 
 Next, retrieve the following three repositories from GitHub:
 
-    git clone --depth 1 -b hpcgap-default git://github.com/gap-system/gap
-    git clone --depth 1 git://github.com/gap-system/ward
-    git clone --depth 1 git://github.com/gap-system/hpcdoc
-
-Note that you can omit the `--depth 1` argument if you wish to clone them in full; using `--depth 1` will speed up the download, but you won't have access to older HPC-GAP version if wish to contribute. If you have a GitHub login and have SSH setup so that you can clone via their SSH interface, you can alternatively use the ssh-based URLS, e.g.:
+If you have a GitHub login and have SSH setup so that you can clone via their SSH interface, you can alternatively use the ssh-based URLS, e.g.:
 
     git clone -b hpcgap-default git+ssh://git@github.com/gap-system/gap
     git clone git+ssh://git@github.com/gap-system/ward
     git clone git+ssh://git@github.com/gap-system/hpcdoc
+
+If you are not interested in contributing/having access to older HPC-GAP versions you can add `--depth 1` which will speed up the download:
+
+    git clone --depth 1 -b hpcgap-default git://github.com/gap-system/gap
+    git clone --depth 1 git://github.com/gap-system/ward
+    git clone --depth 1 git://github.com/gap-system/hpcdoc
 
 ## Building HPC-GAP
 
