@@ -46,7 +46,7 @@ Here is a list of files which experience problems, created by first running `Rea
 * ctblmoli.tst
 * ctblmono.tst
 * ctblsolv.tst
-* grpmat.tst
+* grpmat.tst  Claus: works after Max's collector fixes
 * grppc.tst
 * mapping.tst
 * morpheus.tst
