@@ -23,7 +23,7 @@ Unbind(m[1][2,3])
 
 * The most common cases of `AddDictionary` on three arguments now bypass method selection, avoiding the cost of determining homogeneity for plain lists of mutable objects.
 
-* Package authors may optionally specify the source code repository, issue tracker and support email address for their package using new components in the `PackageInfo.g` file, which will be used to create hyperlinks from the package overview page (see `PackageInfo.g` from the Example package which you may use as a template).
+* Package authors may optionally specify the source code repository, issue tracker and support email address for their package using new components in the `PackageInfo.g` file, which will be used to create hyperlinks from the package overview page (see [`PackageInfo.g` from the Example package](https://github.com/gap-packages/example/blob/master/PackageInfo.g) which you may use as a template).
 
 ### Changed functionality:
 
@@ -31,7 +31,7 @@ Unbind(m[1][2,3])
 
 ### Fixed bugs:
 
-* A combination of two bugs could lead to a segfault. First off, NullMat (Reference: NullMat) (and various other GAP functions), when asked to produce matrix over a small field, called ConvertToMatrixRep (Reference: ConvertToMatrixRep (for a list (and a field))). After this, if the user tried to change one of the entries to a value from a larger extension field, this resulted in an error. (This is now fixed). Unfortunately, the C code catching this error had a bug and allowed users to type "return" to continue while ignoring the conversion error. This was a bad idea, as the C code would be in an inconsistent state at this point, subsequently leading to a crash. This, too, has been fixed, by not allowing the user to ignore the error by entering "return".
+* A combination of two bugs could lead to a segfault. First off, `NullMat` (and various other GAP functions), when asked to produce matrix over a small field, called `ConvertToMatrixRep`. After this, if the user tried to change one of the entries to a value from a larger extension field, this resulted in an error. (This is now fixed). Unfortunately, the C code catching this error had a bug and allowed users to type "return" to continue while ignoring the conversion error. This was a bad idea, as the C code would be in an inconsistent state at this point, subsequently leading to a crash. This, too, has been fixed, by not allowing the user to ignore the error by entering "return".
 
 * `PowerMod` produced wrong results for univariate Laurent polynomials when the two polynomial arguments are stored with the same non-zero shift.
 
