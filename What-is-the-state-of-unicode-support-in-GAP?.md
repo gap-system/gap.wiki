@@ -43,8 +43,10 @@ files to UTF-8 encoding:
 
 ## Unicode support in GAP source
 
-Providing Unicode support for identifiers in GAP code is not supported, and it
-should be discouraged for the following reasons:
+Using Unicode in comments is possible, but might bear some of the problems that are
+stated for identifiers below.
+Providing Unicode support for identifiers in GAP code is not supported, even
+discouraged for the following reasons:
 
 * Non-ASCII characters are usually not easily entered in an editor
 * Non-ASCII characters can actually be displayed wrong, not at all, or look (almost) the same as ASCII characters, for example in your browser Α and A will most likely look (almost) the same, but they are in fact *different* code points.
