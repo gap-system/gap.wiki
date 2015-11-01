@@ -8,6 +8,8 @@ First of all, the GAP development repository is now hosted on GitHub at https://
 
 ### New features:
 
+* Added support for profiling which tracks how much time in spent on each line of GAP code. This can be used to show where code is spending a long time and also check which lines of code are even executed. See the documentation for `ProfileLineByLine` and `CoverageLineByLine` for details on generating profiles, and the `Profiling` package for transforming these profiles into a human-readable form.
+
 * Added support for accessing lists using multiple indices and indexing into lists using indices other than positive small integers. This allows library or packages to install methods supporting expressions like
 ```
 m[1,2];
