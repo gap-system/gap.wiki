@@ -47,3 +47,5 @@ Unbind(m[1][2,3])
 
 At the time of the release of GAP 4.7.8 there were 119 packages redistributed with GAP. New packages that have been added to the redistribution since the release of GAP 4.7.8 are:
 * [matgrp](http://www.math.colostate.edu/~hulpke/matgrp) package by Alexander Hulpke, which provides an interface to the solvable radical functionality for matrix groups, building on constructive recognition.
+* [profiling](https://gap-packages.github.io/profiling/) package by Christopher Jefferson for
+transforming profiles produced by `ProfileLineByLine` and `CoverageLineByLine` into a human-readable form.
