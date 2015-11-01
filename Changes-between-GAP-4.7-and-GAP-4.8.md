@@ -17,7 +17,13 @@ Unbind(m[1][2,3])
 ```
 * Added support for partially variadic functions to allow function expressions like `function(a,b,c,arg) ... end;` which would require at least three arguments and assign the first three to `a`, `b` and `c` and then a list containing any remaining ones to `arg`. This may break an existing code when `arg` is used as a name of the argument which is not the last one.
 
+* GAP now displays the filename and line numbers of statements in backtraces when entering the break loop.
+
 ### Improved and extended functionality:
+
+* Method tracing shows the filename and line of function during tracing.
+
+* `TraceAllMethods` allows tracing all methods in GAP.
 
 * `GModuleByMats` and some related functions now work for infinite fields, in particular in characteristic 0. However, this only applies for functions that do not need the MeatAxe, as that is still tied to finite fields.
 
