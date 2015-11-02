@@ -2,7 +2,7 @@ This page contains an overview of the most important changes planned in GAP 4.8.
 
 First of all, the GAP development repository is now hosted on GitHub at https://github.com/gap-system/gap, and GAP 4.8 is the first major GAP release made from this repository. The public issue tracker for the core GAP system is located at https://github.com/gap-system/gap/issues, and you may use appropriate milestones from https://github.com/gap-system/gap/milestones to see all changes that were introduced in corresponding GAP releases. An overview of the most significant ones is provided below.
 
-# GAP 4.8.0 (Autumn 2015)
+# GAP 4.8.0 (November 2015)
 
 ## Changes in the core GAP system introduced in GAP 4.8
 
