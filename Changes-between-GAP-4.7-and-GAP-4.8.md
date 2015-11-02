@@ -1,4 +1,4 @@
-This page contains an overview of the most important changes planned in GAP 4.8.0 release (the beta release of GAP 4.8). Later it will also contain information about subsequent update releases for GAP 4.8. 
+This page contains an overview of the most important changes planned in GAP 4.8.0 release (the beta release of GAP 4.8, [see its announcement and downloads here](https://mail.gap-system.org/pipermail/gap/2015-November/000245.html)). Later it will also contain information about subsequent update releases for GAP 4.8. 
 
 First of all, the GAP development repository is now hosted on GitHub at https://github.com/gap-system/gap, and GAP 4.8 is the first major GAP release made from this repository. The public issue tracker for the core GAP system is located at https://github.com/gap-system/gap/issues, and you may use appropriate milestones from https://github.com/gap-system/gap/milestones to see all changes that were introduced in corresponding GAP releases. An overview of the most significant ones is provided below.
 
