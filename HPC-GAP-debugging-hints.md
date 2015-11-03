@@ -7,7 +7,7 @@ There are certain GAP functions and global variables useful for the debugging pu
 * If you still can't see the object, at least call <code>TYPE_OBJ</code>, this may give some clue
 * Another useful utility is <code>FindAllGVarsHolding(obj)</code>.
 * If GAP was compiled with <tt>make debug</tt> or <tt>make gapdebug</tt>, then <code>CREATOR_OF(obj)</code> will tell which function(s) constructed the object <code>obj</code> (first is the function which created the object, second is the function which called the first; maybe longer call stack will be available in the future). To find names of these functions, use <code>NAME_FUNC</code>. Note that GAP will work approximately three times slower in the debug mode. Also, remember that some changes may require you to recompile from scratch using <tt>make distclean</tt> first.
-* To inspect the content of atomic positional objects, you may use <code>FromAtomicComObj</code> which will return a record containing all components of such an object.
+* To inspect the content of atomic component objects, you may use <code>FromAtomicComObj</code> which will return a record containing all components of such an object.
 * HPC-GAP has a multi-threaded user interface to assist with the development and debugging of concurrent programs. This user interface is enabled by default; to disable it, and use the single-threaded interface, GAP has to be started with the <tt>-S</tt> option.
 * There is a reference implementation of tasks available. It is enabled by setting the environment variable `GAP_STDTASKS=1` before starting GAP. If something does not work, try to see if the problem persists using the reference implementation.
 
