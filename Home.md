@@ -2,7 +2,7 @@ Welcome to the GAP Wiki!
 
 ## FAQ
 * [What is the state of unicode support in GAP?](https://github.com/gap-system/gap/wiki/What-is-the-state-of-unicode-support-in-GAP%3F) 
-
+* [Can I use GAP as a C library?](https://github.com/gap-system/gap/wiki/Can-I-use-GAP-as-a-C-library%3F)
 
 ## GAP-related pages
 * [Building main GAP manuals](https://github.com/gap-system/gap/wiki/Building-main-GAP-manuals)
