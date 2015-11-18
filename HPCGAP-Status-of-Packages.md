@@ -21,38 +21,7 @@ Taken from the web page on 18/11/15 the list of GAP packages and current version
 * ANUPQ  3.1.1 (19/11/2013) 
 * Automata  1.13 (19/11/2011) 
   * version tested: 1.13
-  * patch: 
-         diff -cr /usr/local/lib/gap4r8/pkg/automata/gap/aut-def.gi automata/gap/aut-def.gi
-         *** /usr/local/lib/gap4r8/pkg/automata/gap/aut-def.gi	2011-11-19 08:09:23.000000000 +0000
-         --- automata/gap/aut-def.gi	2014-05-24 20:45:24.000000000 +0100
-         ***************
-         *** 91,97 ****
-                      alph[Length(alph)] := '@';
-                  fi;
-      
-        !         F!.alphabet := alph;
-              else
-                  if Type = "epsilon" then
-                      if not Alphabet[Length(Alphabet)] = '@' then
-        --- 91,97 ----
-                      alph[Length(alph)] := '@';
-                  fi;
-  
-        !         F!.alphabet := MakeImmutable(alph);
-              else
-                  if Type = "epsilon" then
-                      if not Alphabet[Length(Alphabet)] = '@' then
-        ***************
-        *** 193,198 ****
-        --- 193,199 ----
-                         initial := ListInitial,
-                         accepting := ListAccepting,
-                         transitions := TT );
-        +     MakeImmutable(aut);
-  
-              A := Objectify( NewType( F, IsAutomatonObj and 
-                           IsAutomatonRep and IsAttributeStoringRep ),
-
+  * patch: `pkg-diffs/automata-2015-11-18.diff`
   * the date of testing: 18/11/2015
   * the tests used  -- running tests from the patternclass package, which exercises most of the
 technical code in automata, but ignores some areas
