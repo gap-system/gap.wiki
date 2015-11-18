@@ -128,6 +128,11 @@ technical code in automata, but ignores some areas
 * loops  2.2.0 (28/06/2012)
 * orb  4.7.3 (08/11/2014)
 * PatternClass  1.12358132134 (29/04/2015)
+   * tested based on Ruth's github vcersion. 
+   * pkg-diffs/patternclass-2015-11-18.diff
+   * 2015-11-18
+   * seems to be safe
+   * Patternclass caches some precomputed results in a list which is set up with InstallFlushableValue. The natural replacement is a WriteOnceAtomic list which has just the right semantics, but cannot be installed in this way. As a fix I have just assigned it and then installed a method for FlushValues to replace it with a new empty one, but this seems like a situation that will recur and should be dealt with systematically.
 * PolymakeInterface  2015.01.26 (26/01/2015)
 * polymaking  0.8.1 (16/11/2013)
 * qaos  main-1.0.28 (20/01/2008)
