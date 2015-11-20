@@ -13,3 +13,4 @@ Welcome to the GAP Wiki!
 * [HPC GAP debugging hints](https://github.com/gap-system/gap/wiki/HPC-GAP-debugging-hints)
 * [Making the GAP code thread safe](https://github.com/gap-system/gap/wiki/Making-the-GAP-code-thread-safe)
 * [HPC GAP test failures](https://github.com/gap-system/gap/wiki/HPC-GAP-test-failures)
+* [Status of Packages under HPCGAP](https://github.com/gap-system/gap/wiki/HPCGAP-Status-of-Packages)
