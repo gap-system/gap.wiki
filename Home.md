@@ -7,6 +7,7 @@ Welcome to the GAP Wiki!
 ## GAP-related pages
 * [Building main GAP manuals](https://github.com/gap-system/gap/wiki/Building-main-GAP-manuals)
 * [Changes between GAP 4.7 and GAP 4.8](https://github.com/gap-system/gap/wiki/Changes-between-GAP-4.7-and-GAP-4.8)
+* [Package updates status](https://github.com/gap-system/gap/wiki/Package-updates-status)
 
 ## HPC-GAP-related pages
 * [Building HPC-GAP](https://github.com/gap-system/gap/wiki/Building-HPC-GAP)
