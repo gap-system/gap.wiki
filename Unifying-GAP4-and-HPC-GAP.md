@@ -70,6 +70,35 @@ We collected some rules that should be followed in this process. Some concrete c
 
 * HPC-GAP specific source and header files should be moved to a new `src/hpc` subdirectory.
 
+#### Location of HPC-GAP specific code in the kernel
+
+Most thread-related functionality is isolated in separate files, namely:
+
+* aobjects.{c,h} (atomic lists, records, etc.)
+* atomic.h (low-level concurrency primitives)
+* backtrace.c (optional, to trace crashes during automated tests)
+* ffdata.{c,h} (required to avoid race conditions in finite field impl.)
+* fibhash.h (used internally by various hash tables)
+* gapmpi.{c,h} (for MPI only)
+* objset.{c,h} (object-identity based hash sets/tables)
+* serialize.{c,h} (fast serialization of objects)
+* traverse.{c,h} (traverse data structures for copying, etc.)
+* thread.{c,h} (basic threading machinery)
+* threadapi.{c,h} (GAP-level functionality for threads)
+* tls.h, tlsconfig.h (thread-local storage)
+* systhread.h (placeholder file for abstracting thread primitives)
+* zmqgap.{c,h} (ZeroMQ interface)
+
+Some existing kernel files have seen non-trivial rework, namely:
+
+* gvars.{c,h} (different implementation for global variables)
+* plist.c (to make retyping of lists threadsafe)
+* scanner.c (allows us to redirect stdin/stdout; may be useful for sequential GAP also)
+* gasman.{c,h} (different garbage collector and memory layout; already mostly #ifdefed)
+* weakptr.c (to accommodate the alternative GC; also already mostly #ifdefed)
+* objects.h (minimal changes, but they do change several TNUMs)
+
+Most other changes should be relatively small, can be left in sequential GAP without adverse effects, or may be a good idea to have in sequential GAP also.
 
 #### Rules for the library
 
