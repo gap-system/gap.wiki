@@ -27,8 +27,6 @@ Unbind(m[1][2,3])
 
 * `TraceAllMethods` allows tracing all methods in GAP.
 
-* `GModuleByMats` and some related functions now work for infinite fields, in particular in characteristic 0. However, this only applies for functions that do not need the MeatAxe, as that is still tied to finite fields.
-
 * The most common cases of `AddDictionary` on three arguments now bypass method selection, avoiding the cost of determining homogeneity for plain lists of mutable objects.
 
 * Package authors may optionally specify the source code repository, issue tracker and support email address for their package using new components in the `PackageInfo.g` file, which will be used to create hyperlinks from the package overview page (see [`PackageInfo.g` from the Example package](https://github.com/gap-packages/example/blob/master/PackageInfo.g) which you may use as a template).
