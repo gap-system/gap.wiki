@@ -33,7 +33,7 @@ Unbind(m[1][2,3])
 
 ### Changed functionality:
 
-* As a preparation for the future migration to the multithreaded GAP 5, some language extensions from the HPC-GAP project were backported to the GAP library to help to unify the codebase of both GAP 4 and GAP 5. The only change which is not backwards compatible is that `atomic`, `readonly` and `readwrite` are now keywords, and thus are no longer valid identifiers. So if you have any variables or functions using that name, you will have to change it in GAP 4.8.
+* As a preparation for the future developments to support multithreading, some language extensions from the HPC-GAP project were backported to the GAP library to help to unify the codebase of both GAP 4 and HPC-GAP. The only change which is not backwards compatible is that `atomic`, `readonly` and `readwrite` are now keywords, and thus are no longer valid identifiers. So if you have any variables or functions using that name, you will have to change it in GAP 4.8.
 
 ### Fixed bugs:
 
