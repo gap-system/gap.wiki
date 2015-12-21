@@ -17,7 +17,7 @@ m[1,2,3] := x;
 IsBound(m["a","b",Z(7)]);
 Unbind(m[1][2,3])
 ```
-* Added support for partially variadic functions to allow function expressions like `function(a,b,c,arg...) ... end;` which would require at least three arguments and assign the first three to `a`, `b` and `c` and then a list containing any remaining ones to `arg`.
+* Added support for partially variadic functions to allow function expressions like `function(a,b,c,x...) ... end;` which would require at least three arguments and assign the first three to `a`, `b` and `c` and then a list containing any remaining ones to `x`.
 
 * GAP now displays the filename and line numbers of statements in backtraces when entering the break loop.
 
