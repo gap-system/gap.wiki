@@ -17,7 +17,7 @@ m[1,2,3] := x;
 IsBound(m["a","b",Z(7)]);
 Unbind(m[1][2,3])
 ```
-* Added support for partially variadic functions to allow function expressions like `function(a,b,c,arg) ... end;` which would require at least three arguments and assign the first three to `a`, `b` and `c` and then a list containing any remaining ones to `arg`. This may break an existing code when `arg` is used as a name of the argument which is not the only one. In the 4.8 beta releases only a warning is given when the new syntax is parsed (in case you were using `arg` as the last argument of two or more and not expecting the new behaviour). After the beta releases, this warning will be removed.  Also for the beta releases only, a warning is given when `arg` is used as an argument in other than last place. After the beta releases this will become a syntax error. So if you get either of these warnings you will need to update your code for GAP 4.8.
+* Added support for partially variadic functions to allow function expressions like `function(a,b,c,arg...) ... end;` which would require at least three arguments and assign the first three to `a`, `b` and `c` and then a list containing any remaining ones to `arg`.
 
 * GAP now displays the filename and line numbers of statements in backtraces when entering the break loop.
 
