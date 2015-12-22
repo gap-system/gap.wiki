@@ -1,14 +1,14 @@
-This page contains an overview of the most important changes in GAP 4.8.0 release (the beta release of GAP 4.8, [see its announcement and downloads here](https://mail.gap-system.org/pipermail/gap/2015-November/000245.html)). Later it will also contain information about subsequent update releases for GAP 4.8. 
+This page contains an overview of the most important changes in GAP 4.8.1 release (the 2nd beta release of GAP 4.8). You may also see the announcement of the 1st beta release [here](https://mail.gap-system.org/pipermail/gap/2015-November/000245.html)). Later this page will also contain information about subsequent update releases for GAP 4.8. 
 
 First of all, the GAP development repository is now hosted on GitHub at https://github.com/gap-system/gap, and GAP 4.8 is the first major GAP release made from this repository. The public issue tracker for the core GAP system is located at https://github.com/gap-system/gap/issues, and you may use appropriate milestones from https://github.com/gap-system/gap/milestones to see all changes that were introduced in corresponding GAP releases. An overview of the most significant ones is provided below.
 
-# GAP 4.8.0 (November 2015)
+# GAP 4.8.1 (December 2015)
 
 ## Changes in the core GAP system introduced in GAP 4.8
 
 ### New features:
 
-* Added support for profiling which tracks how much time in spent on each line of GAP code. This can be used to show where code is spending a long time and also check which lines of code are even executed. See the documentation for `ProfileLineByLine` and `CoverageLineByLine` for details on generating profiles, and the `Profiling` package for transforming these profiles into a human-readable form.
+* Added support for profiling which tracks how much time in spent on each line of GAP code. This can be used to show where code is spending a long time and also check which lines of code are even executed. See the documentation for `ProfileLineByLine` and `CoverageLineByLine` for details on generating profiles, and the [`Profiling`](https://gap-packages.github.io/profiling/) package for transforming these profiles into a human-readable form.
 
 * [[#192](https://github.com/gap-system/gap/pull/192)] Added support for accessing lists using multiple indices and indexing into lists using indices other than positive small integers. This allows library or packages to install methods supporting expressions like
 ```
@@ -27,7 +27,7 @@ Unbind(m[1][2,3])
 
 * Method tracing shows the filename and line of function during tracing.
 
-* `TraceAllMethods` and `UntraceAllMethods` to turn on and off tracing all methods in GAP. Also, for the uniform approach `UntraceImmediateMethods` has been added as an equivalent of `TraceImmediateMethods(false)` [[#360](https://github.com/gap-system/gap/pull/360)].
+* [[#213](https://github.com/gap-system/gap/pull/213)] `TraceAllMethods` and `UntraceAllMethods` to turn on and off tracing all methods in GAP. Also, for the uniform approach `UntraceImmediateMethods` has been added as an equivalent of `TraceImmediateMethods(false)` [[#360](https://github.com/gap-system/gap/pull/360)].
 
 * The most common cases of `AddDictionary` on three arguments now bypass method selection, avoiding the cost of determining homogeneity for plain lists of mutable objects.
 
