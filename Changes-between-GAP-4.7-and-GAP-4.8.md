@@ -42,10 +42,8 @@ Unbind(m[1][2,3])
 * [[#317](https://github.com/gap-system/gap/pull/317)] There was inconsistent use of the following properties of semigroups: `IsGroupAsSemigroup`, `IsMonoidAsSemigroup`, and `IsSemilatticeAsSemigroup`. `IsGroupAsSemigroup` was 
 true for semigroups that mathematically defined a group, and for semigroups in the category `IsGroup`; `IsMonoidAsSemigroup` was only true for semigroups that mathematically defined monoids, but did not belong to the
 category `IsMonoid`; and `IsSemilatticeAsSemigroup` was simply a property of semigroups, as there is no category `IsSemilattice`. 
-
 From Version 4.8 onwards, `IsSemilatticeAsSemigroup` is renamed to `IsSemilattice`, and `IsMonoidAsSemigroup` 
 returns true for semigroups in the category `IsMonoid`. This way all of the properties of the type `IsXAsSemigroup` are consistent.
-
 It should be noted that the only methods installed for `IsMonoidAsSemigroup` belong to the Semigroups and Smallsemi packages. 
 
 ### Fixed bugs:
