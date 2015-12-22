@@ -10,14 +10,16 @@ First of all, the GAP development repository is now hosted on GitHub at https://
 
 * Added support for profiling which tracks how much time in spent on each line of GAP code. This can be used to show where code is spending a long time and also check which lines of code are even executed. See the documentation for `ProfileLineByLine` and `CoverageLineByLine` for details on generating profiles, and the `Profiling` package for transforming these profiles into a human-readable form.
 
-* Added support for accessing lists using multiple indices and indexing into lists using indices other than positive small integers. This allows library or packages to install methods supporting expressions like
+* [[#192](https://github.com/gap-system/gap/pull/192)] Added support for accessing lists using multiple indices and indexing into lists using indices other than positive small integers. This allows library or packages to install methods supporting expressions like
 ```
 m[1,2];
 m[1,2,3] := x;
 IsBound(m["a","b",Z(7)]);
 Unbind(m[1][2,3])
 ```
-* Added support for partially variadic functions to allow function expressions like `function(a,b,c,x...) ... end;` which would require at least three arguments and assign the first three to `a`, `b` and `c` and then a list containing any remaining ones to `x`.
+* [[#90](https://github.com/gap-system/gap/pull/90)], [[#391](https://github.com/gap-system/gap/pull/391)]  Added support for partially variadic functions to allow function expressions like `function(a,b,c,x...) ... end;` which would require at least three arguments and assign the first three to `a`, `b` and `c` and then a list containing any remaining ones to `x`.
+
+* [[#315](https://github.com/gap-system/gap/issues/315)], [[#331](https://github.com/gap-system/gap/pull/331)], [[#370](https://github.com/gap-system/gap/pull/370)] _TODO: Timeouts_
 
 * GAP now displays the filename and line numbers of statements in backtraces when entering the break loop.
 
@@ -29,7 +31,7 @@ Unbind(m[1][2,3])
 
 * The most common cases of `AddDictionary` on three arguments now bypass method selection, avoiding the cost of determining homogeneity for plain lists of mutable objects.
 
-* Package authors may optionally specify the source code repository, issue tracker and support email address for their package using new components in the `PackageInfo.g` file, which will be used to create hyperlinks from the package overview page (see [`PackageInfo.g` from the Example package](https://github.com/gap-packages/example/blob/master/PackageInfo.g) which you may use as a template).
+* [[#7](https://github.com/gap-system/gap/issues/7)] Package authors may optionally specify the source code repository, issue tracker and support email address for their package using new components in the `PackageInfo.g` file, which will be used to create hyperlinks from the package overview page (see [`PackageInfo.g` from the Example package](https://github.com/gap-packages/example/blob/master/PackageInfo.g) which you may use as a template).
 
 ### Changed functionality:
 
@@ -38,6 +40,10 @@ Unbind(m[1][2,3])
 ### Fixed bugs:
 
 * A combination of two bugs could lead to a segfault. First off, `NullMat` (and various other GAP functions), when asked to produce matrix over a small field, called `ConvertToMatrixRep`. After this, if the user tried to change one of the entries to a value from a larger extension field, this resulted in an error. (This is now fixed). Unfortunately, the C code catching this error had a bug and allowed users to type "return" to continue while ignoring the conversion error. This was a bad idea, as the C code would be in an inconsistent state at this point, subsequently leading to a crash. This, too, has been fixed, by not allowing the user to ignore the error by entering "return".
+
+* [[#327](https://github.com/gap-system/gap/issues/327)]
+
+* [[#404](https://github.com/gap-system/gap/issues/404)]
 
 ## New and updated packages since GAP 4.7.8
 
