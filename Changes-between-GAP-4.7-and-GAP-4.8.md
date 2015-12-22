@@ -47,6 +47,9 @@ Unbind(m[1][2,3])
 
 * [[#404](https://github.com/gap-system/gap/issues/404)] A bug that caused a break loop in the computation of the Hall subgroup for groups having a trivial Fitting subgroup. 
 
+* [[#298](https://github.com/gap-system/gap/issues/298)] Including a `break` or `continue` statement in a function body
+but not in a loop now gives a syntax error instead of failing at run time.
+
 ## New and updated packages since GAP 4.7.8
 
 At the time of the release of GAP 4.7.8 there were 119 packages redistributed with GAP. New packages that have been added to the redistribution since the release of GAP 4.7.8 are:
