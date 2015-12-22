@@ -25,7 +25,7 @@ Unbind(m[1][2,3])
 
 * Method tracing shows the filename and line of function during tracing.
 
-* `TraceAllMethods` allows tracing all methods in GAP.
+* `TraceAllMethods` and `UntraceAllMethods` to turn on and off tracing all methods in GAP. Also, for the uniform approach `UntraceImmediateMethods` has been added as an equivalent of `TraceImmediateMethods(false)` [[#360](https://github.com/gap-system/gap/pull/360)].
 
 * The most common cases of `AddDictionary` on three arguments now bypass method selection, avoiding the cost of determining homogeneity for plain lists of mutable objects.
 
