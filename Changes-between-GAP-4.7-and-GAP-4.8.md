@@ -31,6 +31,8 @@ Unbind(m[1][2,3])
 
 * The most common cases of `AddDictionary` on three arguments now bypass method selection, avoiding the cost of determining homogeneity for plain lists of mutable objects.
 
+* [[#366](https://github.com/gap-system/gap/pull/366)] Improved methods for symmetric and alternating groups in the "natural" representations and removed some duplicated code.
+
 * [[#7](https://github.com/gap-system/gap/issues/7)] Package authors may optionally specify the source code repository, issue tracker and support email address for their package using new components in the `PackageInfo.g` file, which will be used to create hyperlinks from the package overview page (see [`PackageInfo.g` from the Example package](https://github.com/gap-packages/example/blob/master/PackageInfo.g) which you may use as a template).
 
 ### Changed functionality:
