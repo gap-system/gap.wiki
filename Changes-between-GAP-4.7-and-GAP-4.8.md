@@ -60,10 +60,7 @@ but not in a loop now gives a syntax error instead of failing at run time.
 ## New and updated packages since GAP 4.7.8
 
 At the time of the release of GAP 4.7.8 there were 119 packages redistributed with GAP. New packages that have been added to the redistribution since the release of GAP 4.7.8 are:
-* CAP
-* GeneralizedMorphismsForCAP
-* LinearAlgebraForCAP
-* ModulePresentationsForCAP
+* [CAP](https://github.com/sebasguts/CAP) (Categories, Algorithms, Programming) package by Sebastian Gutsche, Sebastian Posur and Øystein Skartsæterhagen, together with three associated packages GeneralizedMorphismsForCAP, LinearAlgebraForCAP anb ModulePresentationsForCAP (all three - by Sebastian Gutsche, Sebastian Posur).
 * [FinInG](http://cage.ugent.be/fining/) package by John Bamberg, Anton Betten, Philippe Cara, Jan De Beule, Michel Lavrauw and Max Neunhöffer for computation in Finite Incidence Geometry.
 * [matgrp](http://www.math.colostate.edu/~hulpke/matgrp) package by Alexander Hulpke, which provides an interface to the solvable radical functionality for matrix groups, building on constructive recognition.
 * [profiling](https://gap-packages.github.io/profiling/) package by Christopher Jefferson for
