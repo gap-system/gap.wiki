@@ -41,7 +41,7 @@ Unbind(m[1][2,3])
 
 * A combination of two bugs could lead to a segfault. First off, `NullMat` (and various other GAP functions), when asked to produce matrix over a small field, called `ConvertToMatrixRep`. After this, if the user tried to change one of the entries to a value from a larger extension field, this resulted in an error. (This is now fixed). Unfortunately, the C code catching this error had a bug and allowed users to type "return" to continue while ignoring the conversion error. This was a bad idea, as the C code would be in an inconsistent state at this point, subsequently leading to a crash. This, too, has been fixed, by not allowing the user to ignore the error by entering "return".
 
-* [[#327](https://github.com/gap-system/gap/issues/327)]
+* [[#327](https://github.com/gap-system/gap/issues/327)] [[ee365a4](https://github.com/gap-system/gap/commit/ee365a491e761e32b5609161ea990f896264bd91)] The Fitting-free code and code inheriting PCGS is now using `IndicesEANormalSteps` instead of `IndicesNormalSteps`, as these indices are neither guaranteed, nor required to be maximally refined when restricting to subgroups.
 
 * [[#404](https://github.com/gap-system/gap/issues/404)] A bug that caused a break loop in the computation of the Hall subgroup for groups having a trivial Fitting subgroup. 
 
