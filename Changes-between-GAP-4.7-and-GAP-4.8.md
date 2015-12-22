@@ -39,6 +39,15 @@ Unbind(m[1][2,3])
 
 * As a preparation for the future developments to support multithreading, some language extensions from the HPC-GAP project were backported to the GAP library to help to unify the codebase of both GAP 4 and HPC-GAP. The only change which is not backwards compatible is that `atomic`, `readonly` and `readwrite` are now keywords, and thus are no longer valid identifiers. So if you have any variables or functions using that name, you will have to change it in GAP 4.8.
 
+* [[#317](https://github.com/gap-system/gap/pull/317)] There was inconsistent use of the following properties of semigroups: `IsGroupAsSemigroup`, `IsMonoidAsSemigroup`, and `IsSemilatticeAsSemigroup`. `IsGroupAsSemigroup` was 
+true for semigroups that mathematically defined a group, and for semigroups in the category `IsGroup`; `IsMonoidAsSemigroup` was only true for semigroups that mathematically defined monoids, but did not belong to the
+category `IsMonoid`; and `IsSemilatticeAsSemigroup` was simply a property of semigroups, as there is no category `IsSemilattice`. 
+
+From Version 4.8 onwards, `IsSemilatticeAsSemigroup` is renamed to `IsSemilattice`, and `IsMonoidAsSemigroup` 
+returns true for semigroups in the category `IsMonoid`. This way all of the properties of the type `IsXAsSemigroup` are consistent.
+
+It should be noted that the only methods installed for `IsMonoidAsSemigroup` belong to the Semigroups and Smallsemi packages. 
+
 ### Fixed bugs:
 
 * A combination of two bugs could lead to a segfault. First off, `NullMat` (and various other GAP functions), when asked to produce matrix over a small field, called `ConvertToMatrixRep`. After this, if the user tried to change one of the entries to a value from a larger extension field, this resulted in an error. (This is now fixed). Unfortunately, the C code catching this error had a bug and allowed users to type "return" to continue while ignoring the conversion error. This was a bad idea, as the C code would be in an inconsistent state at this point, subsequently leading to a crash. This, too, has been fixed, by not allowing the user to ignore the error by entering "return".
