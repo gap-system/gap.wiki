@@ -59,6 +59,8 @@ It should be noted that the only methods installed for `IsMonoidAsSemigroup` bel
 * [[#298](https://github.com/gap-system/gap/issues/298)] Including a `break` or `continue` statement in a function body
 but not in a loop now gives a syntax error instead of failing at run time.
 
+* [[#418](https://github.com/gap-system/gap/pull/418)] Fixed a bug in caching the degree of transformation that could lead to a non-identity transformation accidentally changing its value to the identity transformation.
+
 ## New and updated packages since GAP 4.7.8
 
 At the time of the release of GAP 4.7.8 there were 119 packages redistributed with GAP. New packages that have been added to the redistribution since the release of GAP 4.7.8 are:
