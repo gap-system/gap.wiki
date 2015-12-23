@@ -10,7 +10,7 @@ First of all, the GAP development repository is now hosted on GitHub at https://
 
 * Added support for profiling which tracks how much time in spent on each line of GAP code. This can be used to show where code is spending a long time and also check which lines of code are even executed. See the documentation for `ProfileLineByLine` and `CoverageLineByLine` for details on generating profiles, and the [`Profiling`](https://gap-packages.github.io/profiling/) package for transforming these profiles into a human-readable form.
 
-* [[#192](https://github.com/gap-system/gap/pull/192)] Added support for accessing lists using multiple indices and indexing into lists using indices other than positive small integers. This allows library or packages to install methods supporting expressions like
+* [[#192](https://github.com/gap-system/gap/pull/192)] Added _ability_ to install (in the library or packages) methods for accessing lists using multiple indices and indexing into lists using indices other than positive small integers. Such methods could allow, for example, to support expressions like
 ```
 m[1,2];
 m[1,2,3] := x;
