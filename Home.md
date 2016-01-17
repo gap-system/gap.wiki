@@ -1,7 +1,7 @@
 Welcome to the GAP Wiki!
 
 ## FAQ
-There ar currently two separate lists of FAQs.
+There are currently two separate lists of frequently asked questions about GAP:
 * [FAQ on this Wiki](https://github.com/gap-system/gap/wiki/FAQ) 
 * [FAQ on the GAP homepage](http://www.gap-system.org/Faq/faq.html)
 
