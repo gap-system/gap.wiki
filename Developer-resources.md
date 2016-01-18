@@ -12,6 +12,7 @@ Feel free to add more.
 * GAP discussion mailing list  "gap@gap-system.org" -- subscribe at <https://mail.gap-system.org/mailman/listinfo/gap>
 * GAP commit mailing list  "commit@gap-system.org" -- subscribe at <https://mail.gap-system.org/mailman/listinfo/commit>
 
-## Chat
+## Chat and other communication
 
 * We have an unofficial IRC channel  #gap-system at chat.freenode.net -- see <http://www.freenode.net/>
+* Twitter channel: http://twitter.com/gap_system 
