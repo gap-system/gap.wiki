@@ -1,0 +1,17 @@
+This page lists various websites, mailing lists etc. useful for GAP developers.
+Feel free to add more.
+
+## Version control
+
+* The main GAP repository is <https://github.com/gap-system/gap>
+* The source for GAP website is at <https://github.com/gap-system/GapWWW>
+* Many packages have repositories under <https://github.com/gap-packags> or <https://bitbucket.org/gap-system/>
+
+## Mailing lists
+
+* GAP discussion mailing list  "gap@gap-system.org" -- subscribe at <https://mail.gap-system.org/mailman/listinfo/gap>
+* GAP commit mailing list  "commit@gap-system.org" -- subscribe at <https://mail.gap-system.org/mailman/listinfo/commit>
+
+## Chat
+
+* We have an unofficial IRC channel  #gap-system at chat.freenode.net -- see <http://www.freenode.net/>
