@@ -15,4 +15,5 @@ Feel free to add more.
 ## Chat and other communication
 
 * We have an unofficial IRC channel  #gap-system at chat.freenode.net -- see <http://www.freenode.net/>
-* Twitter channel: http://twitter.com/gap_system 
+* Twitter channel: http://twitter.com/gap_system
+* Twitter channel for commit notifications only: http://twitter.com/gap_commits
