@@ -16,6 +16,11 @@ There will be a Skype meeting on monday, Februar 29, 2016, at 13:30 CET (12:30 i
 
 We hope that at least the high and medium priority items of the original task list will be done by then.
 
+## Relevant links
+
+* [Related GitHub issus and pull requests](https://github.com/gap-system/gap/labels/HPC-GAP%20unification)
+* [[Unifying GAP4 and HPC-GAP]]
+
 ## Tasks
 
 * Move HPC-GAP specific files in `src` and `lib` to `src/hpc` respectively `src/hpc` subdirectories
@@ -52,4 +57,15 @@ We hope that at least the high and medium priority items of the original task li
     **TODO** write more
 
 * Immutable objects, backticks, `CopyVec...` vs `ConvertVec...` etc.
-    **TODO** write more
+   * Some people dislike backtick; it also has the problem that it actually modifies its arguments. Originaly, it was mainly intended for literals. 
+   * So, one idea was to restrict it to string literals, perhaps taking an idea from the Python / C++ / ... playbook, which allow string literaly prefixes. So, we could e.g. allow writing `i"blah"` to create an immutable string literal. This would then also open the door for future prefixes, e.g. `u"blah"` to designate a Unicode string (whatever that is supposed to be)
+  * On a different matter: While it is helpful for HPC-GAP when things are immutable, and this in fact makes sense in many places (e.g. prevents users from accidentally shooting themselves in any number of feet), one needs to be careful not to inconvenience people by making otherwise legitimate changes harder.
+    * of course nobody disagrees with this...
+    * ... but also nobody knows about examples where this hypothetical problem occurs. That is not to say it doesn't happen.
+    * If anybody finds problems here, they should be treated like any other issue.
+  * Then there is the whole in-place conversion business, with `ConvertToVectorRep` etc., which needs to be rethought in HPC-GAP, and which causes considerable diffs...
+  * We clearly need more thoughts and discussons on this
+
+* Remove diffs in Conway data
+  * Who: **Alex**
+  * Notes: We can probably get rid of a most of these many diffs by refactoring the code (possible getting rid of PREPARE_CONWAY_DATA)
