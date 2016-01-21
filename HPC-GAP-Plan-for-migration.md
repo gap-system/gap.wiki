@@ -54,7 +54,17 @@ We hope that at least the high and medium priority items of the original task li
   * Who: ... everbody???
   * Priority: High
   * Notes: This is part of the goal to avoid `atomic` in the library as much as possible.
-    **TODO** write more
+    For some ideas on the new API, see [[Unifying GAP4 and HPC-GAP]]. We'll need to do roughly this: 
+    1. implement a first draft of the caching API
+    2. write tests cases for it
+    3. select a few places in the kernel to use it,
+    4. write test cases for each of these,
+    5. convert the places to actually use the cache API (naturally, the tests should still pass).
+    6. determine in how far this affects performance
+    7. based on all the experience from the previous points, revise the caching API as needed
+    8. convert more code to use it, repeat
+    9. possibly implement a C version of the API for performance,
+  * We do not want to be fancy here (so in particular, no attempts to convert things to use hash tables -- the new code should in each instance use the same caching strategy as it used before, just encapsulated in calls to `NewCache`/`LookupCache`. This means we may end up with multiple variants of these, one for each existing caching strategy. (Of course we can try to partially hide that away behind method dispatch, but we need to keep performance in mind).
 
 * Immutable objects, backticks, `CopyVec...` vs `ConvertVec...` etc.
    * Some people dislike backtick; it also has the problem that it actually modifies its arguments. Originaly, it was mainly intended for literals. 
