@@ -1,3 +1,5 @@
+**To see the concrete plans we derived from this document, please visit [[HPC GAP Plan for migration]].**
+
 # Unifying GAP4 and HPC-GAP
 
 We had a meeting on November 27, 2015 in Aachen. Present were
