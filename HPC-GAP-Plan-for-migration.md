@@ -35,7 +35,6 @@ We hope that at least the high and medium priority items of the original task li
 
 * Port the struct containing all globals from `hpcgap-default` to `master`
   * Who: **Markus**
-  * Priority: Low
   * Notes:
     * This could lead into refactoring the interpreter, so that its state is kept in a separate global struct, which then could be passed between the interpreter functions as an argument. That would be an important step towards the ability to have multiple interpreter running.
     * Constraint: If all globals are in a single struct, then all types they use need to be known before. This means we may end up having additional #include interdependencies... But well, so what.
@@ -79,3 +78,10 @@ We hope that at least the high and medium priority items of the original task li
 * Remove diffs in Conway data
   * Who: **Alex**
   * Notes: We can probably get rid of a most of these many diffs by refactoring the code (possible getting rid of PREPARE_CONWAY_DATA)
+
+* Convert `demo` directory in `hpcgap-default` branch to proper tests
+  * Who: **Alex**
+
+## Completed tasks
+
+None yet... 
