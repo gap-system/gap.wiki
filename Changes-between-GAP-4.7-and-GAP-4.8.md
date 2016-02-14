@@ -1,8 +1,8 @@
-This page contains an overview of the most important changes in GAP 4.8.1 release (the 2nd beta release of GAP 4.8). You may also see the announcement of the 1st beta release [here](https://mail.gap-system.org/pipermail/gap/2015-November/000245.html)). Later this page will also contain information about subsequent update releases for GAP 4.8. 
+This page contains an overview of the most important changes in the coming GAP 4.8.2 release. Later this page will also contain information about subsequent update releases for GAP 4.8. 
 
 First of all, the GAP development repository is now hosted on GitHub at https://github.com/gap-system/gap, and GAP 4.8 is the first major GAP release made from this repository. The public issue tracker for the core GAP system is located at https://github.com/gap-system/gap/issues, and you may use appropriate milestones from https://github.com/gap-system/gap/milestones to see all changes that were introduced in corresponding GAP releases. An overview of the most significant ones is provided below.
 
-# GAP 4.8.1 (December 2015)
+# GAP 4.8.2 (Planned in February 2016)
 
 ## Changes in the core GAP system introduced in GAP 4.8
 
@@ -65,7 +65,12 @@ but not in a loop now gives a syntax error instead of failing at run time.
 
 At the time of the release of GAP 4.7.8 there were 119 packages redistributed with GAP. New packages that have been added to the redistribution since the release of GAP 4.7.8 are:
 * [CAP](https://github.com/sebasguts/CAP) (Categories, Algorithms, Programming) package by Sebastian Gutsche, Sebastian Posur and Øystein Skartsæterhagen, together with three associated packages GeneralizedMorphismsForCAP, LinearAlgebraForCAP and ModulePresentationsForCAP (all three - by Sebastian Gutsche and Sebastian Posur).
+* [Digraphs](http://www-groups.mcs.st-andrews.ac.uk/~jamesm/digraphs.php) by Jan De Beule, Julius Jonušas, James Mitchell, Michael Torpey and Wilf Wilson, which provides functionality to work with graphs, digraphs, and multidigraphs.
 * [FinInG](http://cage.ugent.be/fining/) package by John Bamberg, Anton Betten, Philippe Cara, Jan De Beule, Michel Lavrauw and Max Neunhöffer for computation in Finite Incidence Geometry.
+* [HeLP](http://homepages.vub.ac.be/abachle/help/) package by Andreas Bächle and Leo Margolis, which computes constraints on partial augmentations of torsion units in integral group rings using a method developed by Luthar, Passi and Hertweck.  The package can be employed to verify the Zassenhaus Conjecture and the Prime Graph Question for finite groups, once their characters are known. It uses an interface to the software package [4ti2](http://www.4ti2.de/) to solve integral linear inequalities.
 * [matgrp](http://www.math.colostate.edu/~hulpke/matgrp) package by Alexander Hulpke, which provides an interface to the solvable radical functionality for matrix groups, building on constructive recognition.
+* [NormalizInterface](https://gap-packages.github.io/NormalizInterface) package by Sebastian Gutsche, Max Horn and Christof Söger, which provides a GAP interface to [Normaliz](https://www.normaliz.uni-osnabrueck.de/), enabling direct access to the complete functionality of Normaliz, such as computations in affine monoids, vector configurations, lattice polytopes, and rational cones.
 * [profiling](https://gap-packages.github.io/profiling/) package by Christopher Jefferson for
 transforming profiles produced by `ProfileLineByLine` and `CoverageLineByLine` into a human-readable form.
+* [Utils](http://pages.bangor.ac.uk/~mas023/chda/utils/) package by Sebastian Gutsche, Stefan Kohl and Christopher Wensley, which provides a collection of utility functions gleaned from many packages.
+* [XModAlg](http://fef.ogu.edu.tr/matbil/aodabas/xmodalg/) package by Zekeriya Arvasi and Alper Odabas, which provides a collection of functions for computing with crossed modules and Cat1-algebras and morphisms of these structures.
