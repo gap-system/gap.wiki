@@ -48,6 +48,8 @@ It should be noted that the only methods installed for `IsMonoidAsSemigroup` bel
 
 * [[#290](https://github.com/gap-system/gap/pull/290)] `ReadTest` became obsolete and for backwards compatibility is replaced by `Test` with the option to compare the output up to whitespaces.
 
+* [[#474](https://github.com/gap-system/gap/pull/474)] The function `ErrorMayQuit`, which differs from `Error` by not allowing execution to continue, has been renamed to `ErrorNoReturn`.
+
 ### Fixed bugs:
 
 * A combination of two bugs could lead to a segfault. First off, `NullMat` (and various other GAP functions), when asked to produce matrix over a small field, called `ConvertToMatrixRep`. After this, if the user tried to change one of the entries to a value from a larger extension field, this resulted in an error. (This is now fixed). Unfortunately, the C code catching this error had a bug and allowed users to type "return" to continue while ignoring the conversion error. This was a bad idea, as the C code would be in an inconsistent state at this point, subsequently leading to a crash. This, too, has been fixed, by not allowing the user to ignore the error by entering "return".
@@ -59,7 +61,11 @@ It should be noted that the only methods installed for `IsMonoidAsSemigroup` bel
 * [[#298](https://github.com/gap-system/gap/issues/298)] Including a `break` or `continue` statement in a function body
 but not in a loop now gives a syntax error instead of failing at run time.
 
+* [[#396](https://github.com/gap-system/gap/issues/396)] `GroupGeneralMappingByImages` now verifies that that image of a mapping is contained in its range.
+
 * [[#418](https://github.com/gap-system/gap/pull/418)] Fixed a bug in caching the degree of transformation that could lead to a non-identity transformation accidentally changing its value to the identity transformation.
+
+* [[#603](https://github.com/gap-system/gap/pull/603)] Fixed the problem with using Windows default browser as a help viewer using <C>SetHelpViewer("browser");</C>.
 
 ## New and updated packages since GAP 4.7.8
 
