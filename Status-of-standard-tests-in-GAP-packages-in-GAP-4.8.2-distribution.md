@@ -1,4 +1,12 @@
-| Package name | default | no packages | all packages |
+This table reports the status of package standard tests in GAP 4.8.2 distribution.
+
+Please read the following information to ensure that you interpret the table properly.
+
+* By the *standard test* of a GAP package we denote the test which is specified in the `TestFile` component of the `PackageInfo.g` file. For deposited packages, these tests are run regularly, as a part of the standard GAP test suite. Packages may contain other test files as well, but those will be not a part of the automated testing.
+
+* We run standard tests for GAP packages on several Linux and OS X computers in all possible combinations of builds in 32/64-bit mode and with/without GMP support.
+
+| Package name | default packages | no packages | all packages |
 |--------------|---------|-------------|--------------|
 ace | 2 DIFFS | 3 DIFFS | 3 DIFFS
 alnuth | UNCLEAR | UNCLEAR | UNCLEAR
