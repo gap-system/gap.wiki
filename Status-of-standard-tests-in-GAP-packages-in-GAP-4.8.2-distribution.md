@@ -20,6 +20,8 @@ or
 
 Packages with the standard test being `.tst` file will comply with this rule straightforwardly, because such `.tst` files will be tested using the function `Test`. This function returns `true` or `false` dependently whether the test passed or not. Therefore, if the test log produced by `make testpackages` does not contain the line with a substring `#I  No errors detected while testing`, the test failed.
 
+Packages that use `TestDirectory` for their tests also do not have to do anything, because in this case the needed string will be printed by `TestDirectory`.
+
 Some packages have more elaborate testing procedures (for example, they may have several `.tst` files and/or other tests in the form of GAP input files). In this case, they provide a GAP input file (often called `testall.g`). For such packages, we recommend to analyse in that file whether tests passed or failed and then display one of the two strings given above, for example:
 ```
 LoadPackage( pkgname );
@@ -39,6 +41,7 @@ else
   Print("#I  Errors detected while testing package ", pkgname, "\n");
 fi;
 ```
+(one could also replace the `for` loop by the call to `TestDirectory`).
 
 For those packages with `.g` test files which already comply with this rule, the table below should properly report their status. When packages do not comply with the rule, we try to make a guess. In case the test log contain diffs indicated by the line beginning with `########> Diff`, the test definitely failed, and we report a number of diffs. 
 
