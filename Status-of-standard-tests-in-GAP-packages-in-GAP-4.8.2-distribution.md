@@ -2,9 +2,43 @@ This table reports the status of package standard tests in GAP 4.8.2 distributio
 
 Please read the following information to ensure that you interpret the table properly.
 
-* By the *standard test* of a GAP package we denote the test which is specified in the `TestFile` component of the `PackageInfo.g` file. For deposited packages, these tests are run regularly, as a part of the standard GAP test suite. Packages may contain other test files as well, but those will be not a part of the automated testing.
+By the *standard test* of a GAP package we denote the test which is specified in the `TestFile` component of the `PackageInfo.g` file. For deposited packages, these tests are run regularly, as a part of the standard GAP test suite. Packages may contain other test files as well, but those will be not a part of the automated testing.
 
-* We run standard tests for GAP packages on several Linux and OS X computers in all possible combinations of builds in 32/64-bit mode and with/without GMP support.
+We run standard tests for GAP packages on several Linux and OS X computers in all possible combinations of builds in 32/64-bit mode and with/without GMP support. This table displays only the status for one of these tests, namely in 64-bit mode with GMP support on an 8-core Ubuntu desktop with many dependencies satisfied.
+
+Because of different approaches to testing, used by different packages, it is not always easy to identify whether test test passed or failed, so the table should not contain false positives (i.e. the test failed, but is reported as passing), but may still contain false negatives (i.e. the test passed, but is not reported as such).
+
+Namely, the automated detection of the result of the test is relying on lines containing the substrings 
+```
+#I  Errors detected while testing
+```
+or
+```
+#I  No errors detected while testing
+```
+(with exactly two spaces after `#I`), dependently on the test result.
+
+Packages with the standard test being `.tst` file will comply with this rule straightforwardly, because such `.tst` files will be tested using the function `Test`. This function returns `true` or `false` dependently whether the test passed or not. Therefore, if the test log produced by `make testpackages` does not contain the line with a substring `#I  No errors detected while testing`, the test failed.
+
+Some packages have more elaborate testing procedures (for example, they may have several `.tst` files and/or other tests in the form of GAP input files). In this case, they provide a GAP input file (often called `testall.g`). For such packages, we recommend to analyse in that file whether tests passed or failed and then display one of the two strings given above, for example:
+```
+LoadPackage( pkgname );
+pkgdir := DirectoriesPackageLibrary( pkgname, "tst" );
+Read( Filename( pkgdir, "function_to_test_package.g" ) );
+testresult:=FunctionToTestPackage();
+for ff in ["testA.tst","testB.tst"] do
+  fn := Filename( pkgdir, ff );
+  Print("#I  Testing ", fn, "\n");
+  if not Test( fn, rec(compareFunction := "uptowhitespace") ) then
+    testresult:=false;
+  fi;
+od;  
+if testresult then
+  Print("#I  No errors detected while testing package ", pkgname, "\n");
+else
+  Print("#I  Errors detected while testing package ", pkgname, "\n");
+fi;
+```
 
 | Package name | default packages | no packages | all packages |
 |--------------|---------|-------------|--------------|
