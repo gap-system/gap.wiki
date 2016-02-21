@@ -4,7 +4,7 @@ Please read the following information to ensure that you interpret the table pro
 
 By the *standard test* of a GAP package we denote the test which is specified in the `TestFile` component of the `PackageInfo.g` file. For deposited packages, these tests are run regularly, as a part of the standard GAP test suite. Packages may contain other test files as well, but those will be not a part of the automated testing.
 
-We run standard tests for GAP packages on several Linux and OS X computers in all possible combinations of builds in 32/64-bit mode and with/without GMP support. This table displays only the status for one of these tests, namely in 64-bit mode with GMP support on an 8-core Ubuntu desktop with many dependencies satisfied.
+We run standard tests for GAP packages on several Linux and OS X computers in all possible combinations of builds in 32/64-bit mode and with/without GMP support. This table displays only the status for one of these tests, namely in 64-bit mode with GMP support on an 8-core Ubuntu desktop with many dependencies satisfied. It reports test results for the three configurations: with default packages loaded, with no packages loaded except needed by GAP (i.e. when GAP is started with `-A` command line option) and when all packages are loaded using `LoadAllPackages()`.
 
 Because of different approaches to testing, used by different packages, it is not always easy to identify whether test test passed or failed, so the table should not contain false positives (i.e. the test failed, but is reported as passing), but may still contain false negatives (i.e. the test passed, but is not reported as such).
 
@@ -40,6 +40,12 @@ else
 fi;
 ```
 
+For those packages with `.g` test files which already comply with this rule, the table below should properly report their status. When packages do not comply with the rule, we try to make a guess. In case the test log contain diffs indicated by the line beginning with `########> Diff`, the test definitely failed, and we report a number of diffs. 
+
+Please also note that diffs in the package tests does not necessarily mean errors - they may caused by randomised algorithms produced different output in different test cases. In this case, in the case if it is too difficult to make the test passing in all configurations, we recommend to package authors to adjust the test output to the version seen with default packages loaded. 
+
+For packages that have neither `########> Diff` markers nor the "#I  No errors detected while testing" line, it's still not clear whether the test was completed or it crashed. In this case the script that produces the table reports if the packages can not be loaded or tries to guess what happened. 
+
 | Package name | default packages | no packages | all packages |
 |--------------|---------|-------------|--------------|
 ace | 2 DIFFS | 3 DIFFS | 3 DIFFS
@@ -62,9 +68,9 @@ fga | UNCLEAR | UNCLEAR | UNCLEAR
 fining | PASS | PASS | PASS
 float | UNCLEAR | UNCLEAR | UNCLEAR
 forms | UNCLEAR | UNCLEAR | UNCLEAR
-fplsa | NOT RUN | NOT RUN | NOT RUN
+fplsa | NOT RUN? | NOT RUN? | NOT RUN?
 fr | UNCLEAR | UNCLEAR | 2 DIFFS
-gbnp | NOT RUN | NOT RUN | NOT RUN
+gbnp | NOT RUN? | NOT RUN? | NOT RUN?
 gpd | PASS | PASS | PASS
 grape | PASS | PASS | PASS
 guarana | UNCLEAR | UNCLEAR | UNCLEAR
@@ -82,12 +88,12 @@ laguna | PASS | PASS | PASS
 linboxing | NOT LOADED | NOT LOADED | NOT LOADED
 loops | UNCLEAR | UNCLEAR | UNCLEAR
 modisom | PASS | PASS | PASS
-normalizinterface | NOT RUN | NOT RUN | NOT RUN
+normalizinterface | NOT RUN? | NOT RUN? | NOT RUN?
 nq | PASS | PASS | PASS
 numericalsgps | PASS | PASS | 4 DIFFS
 openmath | PASS | PASS | PASS
 orb | PASS | PASS | PASS
-patternclass | NOT RUN | NOT RUN | NOT RUN
+patternclass | NOT RUN? | NOT RUN? | NOT RUN?
 permut | PASS | PASS | PASS
 polenta | UNCLEAR | UNCLEAR | UNCLEAR
 polycyclic | 9 DIFFS | 9 DIFFS | 9 DIFFS
@@ -103,7 +109,7 @@ semigroups | PASS | PASS | PASS
 simpcomp | PASS | PASS | PASS
 smallsemi | PASS | PASS | PASS
 spinsym | PASS | PASS | PASS
-tomlib | NOT RUN | NOT RUN | NOT RUN
+tomlib | NOT RUN? | NOT RUN? | NOT RUN?
 unipot | PASS | PASS | 3 DIFFS
 unitlib | PASS | PASS | PASS
 utils | PASS | PASS | PASS
