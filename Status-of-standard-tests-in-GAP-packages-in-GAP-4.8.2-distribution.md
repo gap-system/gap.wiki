@@ -6,7 +6,7 @@ By the *standard test* of a GAP package we denote the test which is specified in
 
 We run standard tests for GAP packages on several Linux and OS X computers in all possible combinations of builds in 32/64-bit mode and with/without GMP support. This table displays only the status for one of these tests, namely in 64-bit mode with GMP support on an 8-core Ubuntu desktop with many dependencies satisfied. It reports test results for the three configurations: with default packages loaded, with no packages loaded except needed by GAP (i.e. when GAP is started with `-A` command line option) and when all packages are loaded using `LoadAllPackages()`.
 
-Because of different approaches to testing, used by different packages, it is not always easy to identify whether test test passed or failed, so the table should not contain false positives (i.e. the test failed, but is reported as passing), but may still contain false negatives (i.e. the test passed, but is not reported as such).
+Because of different approaches to testing, used by different packages, it is not always easy to identify whether a test passed or failed. Hence this table does not contain false positives (i.e. the test failed, but is reported as passing), but may still contain false negatives (i.e. the test passed, but is not reported as such).
 
 Namely, the automated detection of the result of the test is relying on lines containing the substrings 
 ```
