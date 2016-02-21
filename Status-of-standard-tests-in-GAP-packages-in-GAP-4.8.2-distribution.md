@@ -45,7 +45,7 @@ irredsol | PASS | PASS | PASS
 json | PASS | PASS | PASS
 kan | PASS | PASS | PASS
 laguna | PASS | PASS | PASS
-linboxing | NOT RUN | NOT RUN | NOT RUN
+linboxing | NOT LOADED | NOT LOADED | NOT LOADED
 loops | UNCLEAR | UNCLEAR | UNCLEAR
 modisom | PASS | PASS | PASS
 normalizinterface | NOT RUN | NOT RUN | NOT RUN
