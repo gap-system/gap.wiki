@@ -44,7 +44,7 @@ For those packages with `.g` test files which already comply with this rule, the
 
 Please also note that diffs in the package tests does not necessarily mean errors - they may caused by randomised algorithms produced different output in different test cases. In this case, in the case if it is too difficult to make the test passing in all configurations, we recommend to package authors to adjust the test output to the version seen with default packages loaded. 
 
-For packages that have neither `########> Diff` markers nor the "#I  No errors detected while testing" line, it's still not clear whether the test was completed or it crashed. In this case the script that produces the table reports if the packages can not be loaded or tries to guess what happened. 
+For packages with test output that have neither `########> Diff` markers nor the `"#I  No errors detected while testing"` line, it's not clear whether the test passed or crashed. In this case the script that produces the table reports if the packages can not be loaded or tries to guess what happened. 
 
 | Package name | default packages | no packages | all packages |
 |--------------|---------|-------------|--------------|
