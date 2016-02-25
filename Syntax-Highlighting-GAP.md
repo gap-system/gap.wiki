@@ -10,5 +10,5 @@ Text Editors
 Web Highlighters
 ================
 
-* pygments : Distributed by default
+* pygments : Distributed by default with pygments
 * rouge : Not yet implemented. Help wanted!
