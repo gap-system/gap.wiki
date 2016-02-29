@@ -251,7 +251,7 @@ Thus, we should think about ...
     package's build system to work natively with the new GAP build system, and
     even take advantage of its improvements.
 
-#### Compatibility mode
+#### Compatibility mode for packages with kernel extension
 
 Providing a `compatibility mode` would allow for an incremental
 migration to the new system. There are quite some packages with kernel
@@ -289,7 +289,7 @@ Perhaps we can also get rid of GAParch_abi (only linboxing and homology seem
 TODO: flesh this out.
 
 
-#### Package build system migration strategy
+#### Package build system for packages with kernel extension
 
 TODO: describe how new package build systems could look like
 
@@ -310,6 +310,16 @@ make
 
 TODO: can we arrange things so that if you type `LoadPackage("io")`, but `io` has not yet been compiled, then GAP somehow figured out how to compile your package, does that for you, and then loads it (and of course it should do that for dependencies, too)? That would be a good step towards a package manager
 
+#### Packages using standalone executable
+
+
+* TODO:
+  * these should be a bit easier than those with kernel extensions
+  * in particular, they are independent of the build config options GAP uses.
+    So, a 64 bit GAP in debug mode could of course use a 32bit release mode standalone binary.
+    Indeed, this may often be desirable
+  * Hence it may be desirable to share a single standalone binary between different
+    GAP configurations / out-of-tree builds.
 
 
 # TODO: random bits that need to be sorted into appropriate places later on
