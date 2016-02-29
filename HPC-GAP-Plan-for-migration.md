@@ -39,11 +39,19 @@ There will be another Skype meeting, where we will discuss the progress made so 
 
 * Identify and document remaining differences
   * Who: everybody
-  * Notes: We need to know what differences there remain. Trivial ones can of course be unified immediately, but by now, in the kernel at least there are mostly the "non-obvious" ones left. Once we know what they are, we can discuss for each how to get rid of it, and who will do it.
-
-* Merge `gvars.c` differences
-  * Who: ???
-  * Notes: The HPC-GAP code is quite different than the classic code. The easiest solution would be to always use the HPC-GAP code. For that, we need to figure out whether it is slower and/or has a memory overhead. Somebody could create a branch based on `master` and then transplant the HPC-GAP `gvars.c` implementation there. Then, conduct some performance experiments to compare the two branches
+  * Notes:
+    * We need to know what differences there remain, and how to deal with them
+    * Trivial ones can of course be unified immediately, but by now, in the kernel at least there are mostly the "non-obvious" ones left. Once we know what they are, we can discuss for each how to get rid of it, and who will do it.
+  * Subtasks:
+    * Deal with `gvars.c` differences
+      * Who: ???
+      * Notes: The HPC-GAP code is quite different than the classic code. The easiest solution would be to always use the HPC-GAP code. For that, we need to figure out whether it is slower and/or has a memory overhead. Somebody could create a branch based on `master` and then transplant the HPC-GAP `gvars.c` implementation there. Then, conduct some performance experiments to compare the two branches
+    * Deal with object transversal differences
+      * Who: ???
+      * Notes: It seems that this is already mostly restricted to files in `src/hpc`; the only file affected outside of it seems to be `objects.c`.
+    * Reduce compiler differences
+      * Who: ???
+      * Notes: The `compiler.c` code is slightly different in HPC-GAP, as it deals with atomic objects. To unify that, we probably can simply copy the changes from HPC-GAP, but augment them to also emit `#ifdef HPCGAP / #endif` lines.
 
 * **In progress:** Build system
   * Who: **Max**

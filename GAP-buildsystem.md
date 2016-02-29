@@ -206,14 +206,18 @@ something by accident.
 
 ## Packages
 
+### Packages without compiled code
 
-* TODO: discuss how "plain" packages without anything compiled fit  in. in particular, how does GAP locate them
 
-### Packages that compile code
+* TODO: discuss how "plain" packages without anything compiled fit  in. in particular, how does GAP locate them. Probably exactly the same way as now?
+
+
+
+### Packages with compiled code
 
 The new GAP build system has implications for GAP packages which build kernel extensions (and, to a lesser degree, packages which build binaries).
 
-* Packages that include a kernel extension:
+* Packages that provide a kernel extension include:
     1. Browse
     1. cvec
     1. datastructures
@@ -229,7 +233,7 @@ The new GAP build system has implications for GAP packages which build kernel ex
     1. orb
     1. profiling
     1. zeromq
-* Packages that provide some executables:
+* Packages that provide and use a standalone executable include:
     1. ace
     1. anupq
     1. grape
@@ -291,7 +295,18 @@ TODO: describe how new package build systems could look like
 
 TODO: we need to write both a document that explains to package authors how their build system should "hook" into GAP; and also should provide a default / "example" package build system doing just that (or possibly two; say one based on a super-simple Makefile plus `gac` or `gap-config`; the other based on whatever build system we end up using for GAP itself)
 
-TODO: Rough idea for p
+TODO: Rough idea for convenient buildin of packages: they provide a `build.sh` script.
+The user invokes this script, with (optionally) the path of the GAPROOT to use.
+The build script could do something similar to this (example is based on autoconf)
+```
+SRCDIR=`pwd`
+BUILDDIR="$GAPROOT/pkg/$PKGNAME"
+# TODO: perform test whether dir is valid and writeable
+mkdir -p "$BUILDDIR"
+cd "$BUILDDIR"
+"$SRCDIR/configure"
+make
+```
 
 TODO: can we arrange things so that if you type `LoadPackage("io")`, but `io` has not yet been compiled, then GAP somehow figured out how to compile your package, does that for you, and then loads it (and of course it should do that for dependencies, too)? That would be a good step towards a package manager
 
@@ -367,3 +382,5 @@ and extract them (even on Windows). Perhaps more cleanly, provide wrapper packag
   * that would require extensive testing, of course
 
 * if we end up using `config.guess` output anywhere, I want a special case for Mac OS X: There, `config.guess` outputs something like e.g. `x86_64-apple-darwin15.3.0` for Mac OS 10.11.3 (the 15.3 corresponds to 11.3 -- but e.g. OS X 10.8.5 is 12.6 and not 12.5; anyway....). This is quite annoying because it means e.g. OS X 10.11.2 and 10.11.3 are effectively treated as binary incompatible, which they are not. Solution: Strip the last ".N.N" bits from the arch name.
+
+* if we use autoconf, let's reduce the tests that configure performs to the bare minimum. There is no point in e.g. checking for the presence of `stdio.h`
