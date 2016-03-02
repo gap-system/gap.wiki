@@ -42,6 +42,7 @@ There will be another Skype meeting, where we will discuss the progress made so 
   * Notes:
     * We need to know what differences there remain, and how to deal with them
     * Trivial ones can of course be unified immediately, but by now, in the kernel at least there are mostly the "non-obvious" ones left. Once we know what they are, we can discuss for each how to get rid of it, and who will do it.
+  * I went over the src/ directory using the tool `meld` and kept some notes of differences that I spotted. I am quite optimistic that we'll be able to sync up the kernel sources soon, in particular when the build system is sorted. I kept my notes [here](https://github.com/gap-system/gap/wiki/GAP-vs-HPC-GAP-differences).
   * Subtasks:
     * Deal with `gvars.c` differences
       * Who: ???
