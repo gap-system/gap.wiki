@@ -2,9 +2,9 @@ This page contains an overview of the most important changes in the coming GAP 4
 
 First of all, the GAP development repository is now hosted on GitHub at https://github.com/gap-system/gap, and GAP 4.8 is the first major GAP release made from this repository. The public issue tracker for the core GAP system is located at https://github.com/gap-system/gap/issues, and you may use appropriate milestones from https://github.com/gap-system/gap/milestones to see all changes that were introduced in corresponding GAP releases. An overview of the most significant ones is provided below.
 
-# GAP 4.8.2 (Planned in February 2016)
+# GAP 4.8.2 (February 2016)
 
-## Changes in the core GAP system introduced in GAP 4.8
+## Changes in the core GAP system introduced in GAP 4.8.2
 
 ### New features:
 
@@ -80,3 +80,24 @@ At the time of the release of GAP 4.7.8 there were 119 packages redistributed wi
 transforming profiles produced by `ProfileLineByLine` and `CoverageLineByLine` into a human-readable form.
 * [Utils](http://pages.bangor.ac.uk/~mas023/chda/utils/) package by Sebastian Gutsche, Stefan Kohl and Christopher Wensley, which provides a collection of utility functions gleaned from many packages.
 * [XModAlg](http://fef.ogu.edu.tr/matbil/aodabas/xmodalg/) package by Zekeriya Arvasi and Alper Odabas, which provides a collection of functions for computing with crossed modules and Cat1-algebras and morphisms of these structures.
+
+# GAP 4.8.3 (Planned in March 2016)
+
+## Changes in the core GAP system introduced in GAP 4.8.3
+
+### New features:
+
+* 
+
+### Improved and extended functionality:
+
+* 
+
+### Changed functionality:
+
+* 
+
+### Fixed bugs:
+
+* 
+
