@@ -87,13 +87,13 @@ transforming profiles produced by `ProfileLineByLine` and `CoverageLineByLine` i
 
 ### New features:
 
-* [[#647]](https://github.com/gap-system/gap/pull/647)] New function `TestPackage` to run standard tests (if available) for a single package in the current GAP session (also callable via `make testpackage PKGNAME=pkgname` to run package tests in the same settings that are used for testing GAP releases).
+* [[#647](https://github.com/gap-system/gap/pull/647)] New function `TestPackage` to run standard tests (if available) for a single package in the current GAP session (also callable via `make testpackage PKGNAME=pkgname` to run package tests in the same settings that are used for testing GAP releases).
 
 ### Improved and extended functionality:
 
-* [[#670]](https://github.com/gap-system/gap/pull/670)] `TestDirectory` now prints a special status message to indicate the outcome of the test (this is convenient for automated testing). If necessary, this message may be suppressed by using the option `suppressStatusMessage`.
+* [[#670](https://github.com/gap-system/gap/pull/670)] `TestDirectory` now prints a special status message to indicate the outcome of the test (this is convenient for automated testing). If necessary, this message may be suppressed by using the option `suppressStatusMessage`.
 
-* [[#655]](https://github.com/gap-system/gap/pull/655)] Improved output of tracing methods (e.g using `TraceAllMethods`) by displaying filename and line number in some more cases.
+* [[#655](https://github.com/gap-system/gap/pull/655)] Improved output of tracing methods (e.g using `TraceAllMethods`) by displaying filename and line number in some more cases.
 
 ### Fixed bugs that could lead to incorrect results:
 
