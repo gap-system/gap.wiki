@@ -87,33 +87,30 @@ transforming profiles produced by `ProfileLineByLine` and `CoverageLineByLine` i
 
 ### New features:
 
-* [[#647]](https://github.com/gap-system/gap/pull/647) New function `TestPackage` to run standard tests (if available) for a single package in the current GAP session (also callable via `make testpackage PKGNAME=pkgname` to run package tests in the same settings that are used for testing GAP releases).
+* [[#647]](https://github.com/gap-system/gap/pull/647)] New function `TestPackage` to run standard tests (if available) for a single package in the current GAP session (also callable via `make testpackage PKGNAME=pkgname` to run package tests in the same settings that are used for testing GAP releases).
 
 ### Improved and extended functionality:
 
-* [[#670]](https://github.com/gap-system/gap/pull/670) `TestDirectory` now prints a special status message to indicate the outcome of the test (this is convenient for automated testing). If necessary, this message may be suppressed by using the option `suppressStatusMessage`.
+* [[#670]](https://github.com/gap-system/gap/pull/670)] `TestDirectory` now prints a special status message to indicate the outcome of the test (this is convenient for automated testing). If necessary, this message may be suppressed by using the option `suppressStatusMessage`.
 
-* [[#655]](https://github.com/gap-system/gap/pull/655) Improved output of tracing methods (e.g using `TraceAllMethods`) by displaying filename and line number in some more cases.
+* [[#655]](https://github.com/gap-system/gap/pull/655)] Improved output of tracing methods (e.g using `TraceAllMethods`) by displaying filename and line number in some more cases.
 
 ### Fixed bugs that could lead to incorrect results:
 
-* [[#626]](https://github.com/gap-system/gap/pull/648) Fallback methods for conjugacy classes, that were never intended for infinite groups, now have `IsFinite` filter to prevent them being called for infinite groups. [Reported by Gabor Horvath]
+* [[#626](https://github.com/gap-system/gap/pull/648)] Fallback methods for conjugacy classes, that were never intended for infinite groups, now have `IsFinite` filter to prevent them being called for infinite groups. [Reported by Gabor Horvath]
 
 ### Fixed bugs that could lead to break loops:
 
-* [[#665]](https://github.com/gap-system/gap/pull/665) Calculating stabiliser for the alternating group caused a break loop in the case when it defers to the corresponding symmetric group.
+* [[#665](https://github.com/gap-system/gap/pull/665)] Calculating stabiliser for the alternating group caused a break loop in the case when it defers to the corresponding symmetric group.
 
-* [[#663]](https://github.com/gap-system/gap/issues/663) It was not possible to use `DotFileLatticeSubgroups` for a trivial group. [Reported by Sergio Siccha]
+* [[#663](https://github.com/gap-system/gap/issues/663)] It was not possible to use `DotFileLatticeSubgroups` for a trivial group. [Reported by Sergio Siccha]
 
-* [[#648]](https://github.com/gap-system/gap/pull/648) A break loop while computing `AutomorphismGroup` for `TransitiveGroup(12,269)`. [Reported by Ignat Soroko]
+* [[#648](https://github.com/gap-system/gap/pull/648)] A break loop while computing `AutomorphismGroup` for `TransitiveGroup(12,269)`. [Reported by Ignat Soroko]
 
-* [[#622]](https://github.com/gap-system/gap/pull/622) A break loop while computing conjugacy classes of `PSL(6,4)`. [Reported by Martin Macaj]
+* [[#622](https://github.com/gap-system/gap/pull/622)] A break loop while computing conjugacy classes of `PSL(6,4)`. [Reported by Martin Macaj]
 
-* [[#615]](https://github.com/gap-system/gap/pull/615) Fixed some inconsistencies in the usage of `IsGeneratorsOfSemigroup `.
+* [[#615](https://github.com/gap-system/gap/pull/615)] Fixed some inconsistencies in the usage of `IsGeneratorsOfSemigroup `.
 
 ### Other fixed bugs:
 
-* [[#654]](https://github.com/gap-system/gap/pull/654) Fix for using Firefox as a default help viewer with `SetHelpViewer`. [Reported by Tom McDonough] 
-
-
-
+* [[#654](https://github.com/gap-system/gap/pull/654)] Fix for using Firefox as a default help viewer with `SetHelpViewer`. [Reported by Tom McDonough] 
