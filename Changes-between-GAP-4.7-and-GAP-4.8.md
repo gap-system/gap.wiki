@@ -87,17 +87,26 @@ transforming profiles produced by `ProfileLineByLine` and `CoverageLineByLine` i
 
 ### New features:
 
-* 
+* [#647](https://github.com/gap-system/gap/pull/647)
 
 ### Improved and extended functionality:
 
-* 
+* [#670](https://github.com/gap-system/gap/pull/670) 
+
+* [#655](https://github.com/gap-system/gap/pull/655)
 
 ### Changed functionality:
 
-* 
+* [#615](https://github.com/gap-system/gap/pull/615)
 
 ### Fixed bugs:
 
-* 
+* [#667](https://github.com/gap-system/gap/pull/667)
 
+* [#663](https://github.com/gap-system/gap/issues/663) 
+
+* [#654](https://github.com/gap-system/gap/pull/654)
+
+* [#648](https://github.com/gap-system/gap/pull/648)
+
+* [#622](https://github.com/gap-system/gap/pull/622)
