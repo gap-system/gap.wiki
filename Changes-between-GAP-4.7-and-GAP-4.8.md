@@ -93,7 +93,11 @@ transforming profiles produced by `ProfileLineByLine` and `CoverageLineByLine` i
 
 * [[#670](https://github.com/gap-system/gap/pull/670)] `TestDirectory` now prints a special status message to indicate the outcome of the test (this is convenient for automated testing). If necessary, this message may be suppressed by using the option `suppressStatusMessage`.
 
-* [[#655](https://github.com/gap-system/gap/pull/655)] Improved output of tracing methods (e.g using `TraceAllMethods`) by displaying filename and line number in some more cases.
+* [[#655](https://github.com/gap-system/gap/pull/655)] Improved output of tracing methods ((which may be invoked, for example, with `TraceAllMethods`) by displaying filename and line number in some more cases.
+
+### Changed functionality:
+
+* [[#615](https://github.com/gap-system/gap/pull/615)] Fixed some inconsistencies in the usage of `IsGeneratorsOfSemigroup `.
 
 ### Fixed bugs that could lead to incorrect results:
 
@@ -109,7 +113,6 @@ transforming profiles produced by `ProfileLineByLine` and `CoverageLineByLine` i
 
 * [[#622](https://github.com/gap-system/gap/pull/622)] A break loop while computing conjugacy classes of `PSL(6,4)`. [Reported by Martin Macaj]
 
-* [[#615](https://github.com/gap-system/gap/pull/615)] Fixed some inconsistencies in the usage of `IsGeneratorsOfSemigroup `.
 
 ### Other fixed bugs:
 
