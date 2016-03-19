@@ -2,6 +2,44 @@ This page contains an overview of the most important changes in the coming GAP 4
 
 First of all, the GAP development repository is now hosted on GitHub at https://github.com/gap-system/gap, and GAP 4.8 is the first major GAP release made from this repository. The public issue tracker for the core GAP system is located at https://github.com/gap-system/gap/issues, and you may use appropriate milestones from https://github.com/gap-system/gap/milestones to see all changes that were introduced in corresponding GAP releases. An overview of the most significant ones is provided below.
 
+# GAP 4.8.3 (Planned in March 2016)
+
+## Changes in the core GAP system introduced in GAP 4.8.3
+
+### New features:
+
+* [[#647](https://github.com/gap-system/gap/pull/647)] New function `TestPackage` to run standard tests (if available) for a single package in the current GAP session (also callable via `make testpackage PKGNAME=pkgname` to run package tests in the same settings that are used for testing GAP releases).
+
+### Improved and extended functionality:
+
+* [[#670](https://github.com/gap-system/gap/pull/670)] `TestDirectory` now prints a special status message to indicate the outcome of the test (this is convenient for automated testing). If necessary, this message may be suppressed by using the option `suppressStatusMessage`.
+
+* [[#655](https://github.com/gap-system/gap/pull/655)] Improved output of tracing methods ((which may be invoked, for example, with `TraceAllMethods`) by displaying filename and line number in some more cases.
+
+### Changed functionality:
+
+* [[#615](https://github.com/gap-system/gap/pull/615)] Fixed some inconsistencies in the usage of `IsGeneratorsOfSemigroup `.
+
+### Fixed bugs that could lead to incorrect results:
+
+* [[#626](https://github.com/gap-system/gap/pull/648)] Fallback methods for conjugacy classes, that were never intended for infinite groups, now have `IsFinite` filter to prevent them being called for infinite groups. [Reported by Gabor Horvath]
+
+### Fixed bugs that could lead to break loops:
+
+* [[#665](https://github.com/gap-system/gap/pull/665)] Calculating stabiliser for the alternating group caused a break loop in the case when it defers to the corresponding symmetric group.
+
+* [[#663](https://github.com/gap-system/gap/issues/663)] It was not possible to use `DotFileLatticeSubgroups` for a trivial group. [Reported by Sergio Siccha]
+
+* [[#648](https://github.com/gap-system/gap/pull/648)] A break loop while computing `AutomorphismGroup` for `TransitiveGroup(12,269)`. [Reported by Ignat Soroko]
+
+* [[#622](https://github.com/gap-system/gap/pull/622)] A break loop while computing conjugacy classes of `PSL(6,4)`. [Reported by Martin Macaj]
+
+
+### Other fixed bugs:
+
+* [[#654](https://github.com/gap-system/gap/pull/654)] Fix for using Firefox as a default help viewer with `SetHelpViewer`. [Reported by Tom McDonough] 
+
+
 # GAP 4.8.2 (February 2016)
 
 ## Changes in the core GAP system introduced in GAP 4.8.2
@@ -80,40 +118,3 @@ At the time of the release of GAP 4.7.8 there were 119 packages redistributed wi
 transforming profiles produced by `ProfileLineByLine` and `CoverageLineByLine` into a human-readable form.
 * [Utils](http://pages.bangor.ac.uk/~mas023/chda/utils/) package by Sebastian Gutsche, Stefan Kohl and Christopher Wensley, which provides a collection of utility functions gleaned from many packages.
 * [XModAlg](http://fef.ogu.edu.tr/matbil/aodabas/xmodalg/) package by Zekeriya Arvasi and Alper Odabas, which provides a collection of functions for computing with crossed modules and Cat1-algebras and morphisms of these structures.
-
-# GAP 4.8.3 (Planned in March 2016)
-
-## Changes in the core GAP system introduced in GAP 4.8.3
-
-### New features:
-
-* [[#647](https://github.com/gap-system/gap/pull/647)] New function `TestPackage` to run standard tests (if available) for a single package in the current GAP session (also callable via `make testpackage PKGNAME=pkgname` to run package tests in the same settings that are used for testing GAP releases).
-
-### Improved and extended functionality:
-
-* [[#670](https://github.com/gap-system/gap/pull/670)] `TestDirectory` now prints a special status message to indicate the outcome of the test (this is convenient for automated testing). If necessary, this message may be suppressed by using the option `suppressStatusMessage`.
-
-* [[#655](https://github.com/gap-system/gap/pull/655)] Improved output of tracing methods ((which may be invoked, for example, with `TraceAllMethods`) by displaying filename and line number in some more cases.
-
-### Changed functionality:
-
-* [[#615](https://github.com/gap-system/gap/pull/615)] Fixed some inconsistencies in the usage of `IsGeneratorsOfSemigroup `.
-
-### Fixed bugs that could lead to incorrect results:
-
-* [[#626](https://github.com/gap-system/gap/pull/648)] Fallback methods for conjugacy classes, that were never intended for infinite groups, now have `IsFinite` filter to prevent them being called for infinite groups. [Reported by Gabor Horvath]
-
-### Fixed bugs that could lead to break loops:
-
-* [[#665](https://github.com/gap-system/gap/pull/665)] Calculating stabiliser for the alternating group caused a break loop in the case when it defers to the corresponding symmetric group.
-
-* [[#663](https://github.com/gap-system/gap/issues/663)] It was not possible to use `DotFileLatticeSubgroups` for a trivial group. [Reported by Sergio Siccha]
-
-* [[#648](https://github.com/gap-system/gap/pull/648)] A break loop while computing `AutomorphismGroup` for `TransitiveGroup(12,269)`. [Reported by Ignat Soroko]
-
-* [[#622](https://github.com/gap-system/gap/pull/622)] A break loop while computing conjugacy classes of `PSL(6,4)`. [Reported by Martin Macaj]
-
-
-### Other fixed bugs:
-
-* [[#654](https://github.com/gap-system/gap/pull/654)] Fix for using Firefox as a default help viewer with `SetHelpViewer`. [Reported by Tom McDonough] 
