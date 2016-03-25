@@ -2,7 +2,37 @@ This page contains an overview of the most important changes in the coming GAP 4
 
 First of all, the GAP development repository is now hosted on GitHub at https://github.com/gap-system/gap, and GAP 4.8 is the first major GAP release made from this repository. The public issue tracker for the core GAP system is located at https://github.com/gap-system/gap/issues, and you may use appropriate milestones from https://github.com/gap-system/gap/milestones to see all changes that were introduced in corresponding GAP releases. An overview of the most significant ones is provided below.
 
-# GAP 4.8.3 (Planned in March 2016)
+# GAP 4.8.4 (Planned in May 2016)
+
+## Changes in the core GAP system introduced in GAP 4.8.4
+
+### New features:
+
+*
+
+### Improved and extended functionality:
+
+*
+
+### Changed functionality:
+
+* 
+
+### Fixed bugs that could lead to incorrect results:
+
+* 
+
+### Fixed bugs that could lead to break loops:
+
+* 
+
+### Other fixed bugs:
+
+* 
+
+***
+
+# GAP 4.8.3 (March 2016)
 
 ## Changes in the core GAP system introduced in GAP 4.8.3
 
@@ -39,6 +69,7 @@ First of all, the GAP development repository is now hosted on GitHub at https://
 
 * [[#654](https://github.com/gap-system/gap/pull/654)] Fix for using Firefox as a default help viewer with `SetHelpViewer`. [Reported by Tom McDonough] 
 
+***
 
 # GAP 4.8.2 (February 2016)
 
