@@ -12,11 +12,15 @@ First of all, the GAP development repository is now hosted on GitHub at https://
 
 ### Improved and extended functionality:
 
-*
+* [[678](https://github.com/gap-system/gap/issues/678)] _SimpleGroup("E6",3); yields strange error message_
 
 ### Changed functionality:
 
 * 
+
+### Fixed bugs that could lead to crashes:
+
+* [[685](https://github.com/gap-system/gap/issues/685)] _GAP crashes in --cover mode when reading certain larger data files_
 
 ### Fixed bugs that could lead to incorrect results:
 
@@ -24,7 +28,9 @@ First of all, the GAP development repository is now hosted on GitHub at https://
 
 ### Fixed bugs that could lead to break loops:
 
-* 
+* [[681](https://github.com/gap-system/gap/issues/681)] _Problem with computation of maximal subgroups in an almost simple group._ [Reported by Ramon Esteban Romero] 
+
+* [[679](https://github.com/gap-system/gap/issues/679)] _Break loop using Factorization() on permutation groups._ [Reported by Grahame Erskine]
 
 ### Other fixed bugs:
 
