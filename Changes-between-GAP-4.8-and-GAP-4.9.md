@@ -32,4 +32,4 @@ If you don't have time to polish formulations, or even to write several sentence
 
 ### Other fixed bugs:
 
-* 
+* Multiple minor corrections and performance improvements that are too numerous to mention.
