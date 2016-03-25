@@ -18,7 +18,18 @@ If you don't have time to polish formulations, or even to write several sentence
 
 * 
 
-### Fixed bugs:
+### Fixed bugs that could lead to crashes:
+
+*
+
+### Fixed bugs that could lead to incorrect results:
 
 * 
 
+### Fixed bugs that could lead to break loops:
+
+*
+
+### Other fixed bugs:
+
+* 
