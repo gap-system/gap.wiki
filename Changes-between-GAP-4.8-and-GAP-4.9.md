@@ -8,11 +8,12 @@ If you don't have time to polish formulations, or even to write several sentence
 
 ### New features:
 
-* 
+* NormalHallSubgroups is a new attribute, which returns a list of all normal Hall subgroups of a group. 
 
 ### Improved and extended functionality:
 
-* 
+* Slight improvement on SylowSubgroup, HallSubgroup and PCore computations, mostly for nilpotent groups.
+* New methods for MaximalNormalSubgroup enhancing computation for abelian and/or solvable groups, even if they are infinite. The new methods are only triggered if the group already knows that it is abelian and/or solvable.
 
 ### Changed functionality:
 
