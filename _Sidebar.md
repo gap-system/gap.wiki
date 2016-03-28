@@ -6,6 +6,7 @@
   * [[Developer resources]]
   * [[Building main GAP manuals]]
   * [[Changes between GAP 4.7 and GAP 4.8]]
+  * [[Changes between GAP 4.8 and GAP 4.9]]
   * [[Package updates status]]
 
 * HPC-GAP specific
