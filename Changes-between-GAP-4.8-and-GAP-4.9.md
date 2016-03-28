@@ -14,7 +14,7 @@ If you don't have time to polish formulations, or even to write several sentence
 
 * [[535](https://github.com/gap-system/gap/pull/535)] _Some small enhancements on Sylow and Hall subgroup computations, mostly for nilpotent groups._
 * [[552](https://github.com/gap-system/gap/pull/552)] _Enhance MaximalNormalSubgroups for solvable groups by introducing new methods for MaximalNormalSubgroup for abelian and/or solvable groups, even if they are infinite. The new methods are only triggered if the group already knows that it is abelian and/or solvable._
-* [[583](https://github.com/gap-system/gap/pull/583)] _Add new method for FrattiniSubgroup for abelan and/or nilpotent groups, even if they are infinite. The new method is only triggered if the group already knows that it is abelian and/or nilpotent.
+* [[583](https://github.com/gap-system/gap/pull/583)] _Add new method for FrattiniSubgroup for abelian and/or nilpotent groups, even if they are infinite. The new method is only triggered if the group already knows that it is abelian and/or nilpotent._
 * [[606](https://github.com/gap-system/gap/pull/606)] _Add new method for MinimalNormalSubgroups and Socle for nilpotent groups, even if they are infinite. The new methods are only triggered if the group already knows that it is nilpotent._
 
 ### Changed functionality:
