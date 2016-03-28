@@ -14,6 +14,8 @@ First of all, the GAP development repository is now hosted on GitHub at https://
 
 * [[678](https://github.com/gap-system/gap/issues/678)] _SimpleGroup("E6",3); yields strange error message_
 
+* [[610](https://github.com/gap-system/gap/pull/610)] Improved info messages when loading package fails.
+
 ### Changed functionality:
 
 * 
