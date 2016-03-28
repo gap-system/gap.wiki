@@ -13,7 +13,7 @@ If you don't have time to polish formulations, or even to write several sentence
 ### Improved and extended functionality:
 
 * [[535](https://github.com/gap-system/gap/pull/535)] _Some small enhancements on Sylow and Hall subgroup computations_, mostly for nilpotent groups.
-* [[552](https://github.com/gap-system/gap/pull/552)] _Enhance MaximalNormalSubgroups for finite solvable groups_ by intorducing new methods for MaximalNormalSubgroup for abelian and/or solvable groups, even if they are infinite. The new methods are only triggered if the group already knows that it is abelian and/or solvable.
+* [[552](https://github.com/gap-system/gap/pull/552)] _Enhance MaximalNormalSubgroups for solvable groups_ by introducing new methods for MaximalNormalSubgroup for abelian and/or solvable groups, even if they are infinite. The new methods are only triggered if the group already knows that it is abelian and/or solvable.
 
 ### Changed functionality:
 
