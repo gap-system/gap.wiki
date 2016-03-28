@@ -8,7 +8,7 @@ If you don't have time to polish formulations, or even to write several sentence
 
 ### New features:
 
-* NormalHallSubgroups is a new attribute, which returns a list of all normal Hall subgroups of a group. 
+* [[561](https://github.com/gap-system/gap/pull/561)] _Add NormalHallSubgroups_, which is a new attribute returning a list of all normal Hall subgroups of a group. 
 
 ### Improved and extended functionality:
 
