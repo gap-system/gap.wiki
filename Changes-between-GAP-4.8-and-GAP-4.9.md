@@ -12,7 +12,7 @@ If you don't have time to polish formulations, or even to write several sentence
 
 ### Improved and extended functionality:
 
-* Slight improvement on SylowSubgroup, HallSubgroup and PCore computations, mostly for nilpotent groups.
+* [[535[(https://github.com/gap-system/gap/pull/535)] _Some small enhancements on Sylow and Hall subgroup computations_, mostly for nilpotent groups.
 * New methods for MaximalNormalSubgroup enhancing computation for abelian and/or solvable groups, even if they are infinite. The new methods are only triggered if the group already knows that it is abelian and/or solvable.
 
 ### Changed functionality:
