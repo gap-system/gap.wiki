@@ -67,8 +67,8 @@ These tests will be run on a regular basis (like every week), but
 not as part of CI
 
 ### overview
-|       | command | file |
-| ----- | ------- | ---- | 
-| quick | < 2 seconds | < 1 minute |
-| full  | < 1 minute | < 5 minutes |
-| intense | any      | any      |
+|       | command | file | target |
+| ----- | ------- | ---- | ------ | 
+| quick | < 2 seconds | < 1 minute | | 
+| full  | < 1 minute | < 5 minutes | |
+| intense | any      | any      | |
