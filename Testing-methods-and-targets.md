@@ -69,6 +69,6 @@ not as part of CI
 ### overview
 |       | command | file | target |
 | ----- | ------- | ---- | ------ | 
-| quick | < 2 seconds | < 1 minute | | 
-| full  | < 1 minute | < 5 minutes | |
-| intense | any      | any      | |
+| quick | < 2 seconds | < 1 minute | 3-5 minutes? | 
+| full  | < 1 minute | < 5 minutes | 40-50 minutes? |
+| intense | any      | any      | any |
