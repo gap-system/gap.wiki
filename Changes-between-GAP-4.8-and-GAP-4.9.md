@@ -16,6 +16,7 @@ https://github.com/gap-system/gap/wiki/Changes-between-GAP-4.8-and-GAP-4.9
 
 ### Improved and extended functionality:
 
+* [[379](https://github.com/gap-system/gap/pull/379)] _Enhance DirectFactorsOfGroup by rewriting the core algorithm to now work for infinite abelian groups, finding abelian direct factors and recognizing several cases where the group is direct indecomposable._
 * [[535](https://github.com/gap-system/gap/pull/535)] Some small enhancements in Sylow and Hall subgroup computations, mostly for nilpotent groups.
 * [[552](https://github.com/gap-system/gap/pull/552)] Enhanced `MaximalNormalSubgroups` for solvable groups by introducing new methods for `MaximalNormalSubgroup` for abelian and/or solvable groups, even if they are infinite. The new methods are only triggered if the group already knows that it is abelian and/or solvable.
 * [[583](https://github.com/gap-system/gap/pull/583)] Added new method for `FrattiniSubgroup` for abelian and/or nilpotent groups, even if they are infinite. The new method is only triggered if the group already knows that it is abelian and/or nilpotent.
