@@ -41,7 +41,7 @@ but in fact this is not necessary, nor enforced. You could just as well use
         cd $GAPROOT/pkg/PKGNAME && ./configure & make
         ```
 
-        i.e. no special installation or anything
+        i.e. no special installation or anything.
 
 ### In-tree, with multiple build variants
   - This is useful to have builds for different architectures in a network directory
@@ -84,7 +84,7 @@ but in fact this is not necessary, nor enforced. You could just as well use
          ```sh
          cd $GAPROOT/build/configA
          mkdir -p pkg/PKGNAME && cd pkg/PKGNAME
-         $GAPROOT/pkg/PKGNAME/configure CONFIGFLAGS
+         $GAPROOT/pkg/PKGNAME/configure
          make
          ```
 
@@ -104,10 +104,68 @@ but in fact this is not necessary, nor enforced. You could just as well use
        make
        ```
 
+  - Issues:
+    - The above scheme for handling packages has one major drawback: It doesn't
+      work well if there are multiple versions of the same package around.
+      
+      This is not uncommon for package developers: There is a (compiled)
+      version of their package bundled with GAP; but they also have a
+      development version. When doing regular research with GAP, they might
+      disable their development version, in order to use the stable bundled
+      version. OTOH, when working on the dev version of their package, of
+      course they want to use that...
+
+      Of course one might argue that in such a case, the developer should
+      simply have two GAP configs: one with the stable package, one with the
+      dev version of the package.
+      
+      But what if one does not accept this as a solution?
+      
+      In the old system, the compiled kernel extensions were placed in
+      a `bin/ARCH/` subdirectory of the package source directory, which
+      solved this problem.
+      We could do something similar, too, as in the following snippet
+      (which is in a sense "dual" to what I propose above):
+      ```sh
+      cd $GAPROOT/pkg/PKGNAME
+      mkdir -p build/configA && cd build/configA
+      ../configure --with-gaproot=$GAPROOT/build/configA
+      make
+      ```
+
+      Problem is: different GAP configs now would not easily know which
+      subdirectory of the package directory contains the correct kernel
+      extension! Remember: The use of "build/configA" above is purely
+      convention, nothing enforces this. So, one could also this:
+      ```sh
+      cd $GAPROOT/pkg/PKGNAME
+      mkdir -p foo && cd foo
+      ../configure --with-gaproot=$GAPROOT/build/configA
+      make
+      ```
+
+      One solution then would be to *force* the user to use matching
+      subdirectory names: If one `$GAPROOT/build/configA/gap`, then it will
+      determine that its path relative to the GAPROOT is `build/configA`. It
+      then uses this path relative to the package directory, i.e. it would
+      look for kernel extensions in `PATH/TO/PACKAGE/build/configA`.
+      
+      One drawback of this is that it is somewhat fragile. E.g. what if the
+      user makes a typo when configuring the package? (The package could of
+      course perform a sanity check and refuse to run in this case, but that
+      cures the symptoms, not the problem.)
+      Also, it is slightly more tedious compared to the above.
+      (And it wouldn't work well if the user builds a config of GAP outside
+      the GAPROOT; but we could just declare that this is not supported; it
+      isn't possible right now either, after all.)
+
 
 ### Variation of previous use cases, but using compatibility mode:
   - Everything should work as it does right now.
     TODO: document what that means, exactly?
+  - Filesystem layout: TODO
+  - Steps: TODO
+  - Issues: TODO
 
 
 ### System installation using "make install"
@@ -176,8 +234,7 @@ but in fact this is not necessary, nor enforced. You could just as well use
      These would either be compiled into the executable (problem: we don't want to
      use them before install, in case there already is an installed GAP...);
      or else determine the paths based on the location of the GAP binary/
-             
-       
+
   - Steps:
     1. Build GAP (optionally with a custom PREFIX; the default PREFIX is /usr):
       ```sh
@@ -233,3 +290,4 @@ but in fact this is not necessary, nor enforced. You could just as well use
     
     Of course, if one does `make install` in the package, it would be installed
     system wide, and so GAP would "find" it anyway.
+
