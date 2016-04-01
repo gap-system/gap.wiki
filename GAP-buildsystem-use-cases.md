@@ -17,7 +17,7 @@ but in fact this is not necessary, nor enforced. You could just as well use
   - Audience: Average user
   - This is the most common setup, and also targets novice users,
     so it should be as easy and smooth as possible
-  - file layout:
+  - Filesystem layout:
     ```
     GAPROOT/
        pkg/
@@ -46,9 +46,12 @@ but in fact this is not necessary, nor enforced. You could just as well use
 ### In-tree, with multiple build variants
   - This is useful to have builds for different architectures in a network directory
     shared across multiple hosts.
-    It could also be used by GAP developers who want to use the same GAP source tree
+    It might also be used by GAP developers who want to use the same GAP source tree
     to build multiple GAP configs, e.g. with debug dis-/enabled; with HPC dis-/enabled, etc.
-  - file layout
+  - Audience: Power users, such as system administrators, long-year GAP users, and GAP developers.
+    This means that it is OK to require these people to follow slightly more complicated
+    instructions than in the average case. But of course we should still be as simple as possible.
+  - Filesystem layout:
     ```
     GAPROOT/
       pkg/
@@ -114,7 +117,7 @@ but in fact this is not necessary, nor enforced. You could just as well use
     Fink, MacPorts and Homebrew on Mac OS X; or for systems like Guix, Nix; etc.)
   - As such, we should make sure to get feedback on the proposed file layout below
     from 
-  - file layout
+  - Filesystem layout:
     ```
     GAPROOT/
       pkg/
@@ -188,17 +191,45 @@ but in fact this is not necessary, nor enforced. You could just as well use
        ```sh
        make install
        ```
+       To test the installed GAP, we can't use "make check" or "make test";
+       but we could have a special "make test-installed-gap" target (better name pending :-P)
+       which does this, e.g. by running
+       ```sh
+       PREFIX/bin/gap run_installed_test_suite.g
+       ```
 
     3. Build and install bundled packages 
-       TODO: describe this
-    4. TODO
+       Again, we could bundle scripts which automates this:
+       ```sh
+       cd $GAPROOT/pkg
+       ./BuildPackages.sh
+       ./InstallPackages.sh
+       ```
+
+    4. For external packages, the following could be done:
+       ```sh
+       cd /PATH/TO/SOMEPACKAGE
+       ./configure
+       make
+       make install
+       ```
+       For this to work, the `configure` script must find the globally installed GAP,
+       as described below.
      
-  - Note: of course, also with an installed GAP  one should be able to build and use a package,
-    without first install it. There are several ways how this might work:
-    - when running a packages `./configure`, it would perform the following checks:
-      1. if `--with-gaproot=GAPROOT` was given, use that to locate GAP (and error out if
-         the dir contains no working GAP)
-      2. Next, check if `../..` contains a working GAPROOT, and if yes, use it.
-      3. Next, check if `gap-config` is in the PATH, and if yes, use what it says to
-         figure out which GAP to use
-      4. give up with an error
+  - Note: Of course, also with an installed GAP, one should be able to build a
+    package against it. To this end, when running a packages `./configure`, it
+    would perform the following checks:
+    1. if `--with-gaproot=GAPROOT` was given, use that to locate GAP (and error out if
+       the dir contains no working GAP)
+    2. Next, check if `../..` contains a working GAPROOT, and if yes, use it.
+    3. Next, check if `gap-config` is in the PATH, and if yes, use what it says to
+       figure out which GAP to use
+    4. Give up with an error
+
+    This leaves the problem of how GAP should find the package; but that is exactly
+    the same as right now (so one would have to point GAP at a suitable additional
+    GAP root directory; or perhaps in the future, directly at an additional `pkg`
+    dir, or even the package directory itself).
+    
+    Of course, if one does `make install` in the package, it would be installed
+    system wide, and so GAP would "find" it anyway.
