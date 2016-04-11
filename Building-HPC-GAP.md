@@ -13,6 +13,10 @@ The directory above can be given any name and it can be anywhere on your system.
 
 Next, retrieve the following three repositories from GitHub:
 
+    git clone -b hpcgap-default git://git@github.com/gap-system/gap
+    git clone git://git@github.com/gap-system/ward
+    git clone git://git@github.com/gap-system/hpcdoc
+
 If you have a GitHub login and have SSH setup so that you can clone via their SSH interface, you can alternatively use the ssh-based URLS, e.g.:
 
     git clone -b hpcgap-default git+ssh://git@github.com/gap-system/gap
