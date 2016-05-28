@@ -8,6 +8,7 @@
   * [[Changes between GAP 4.7 and GAP 4.8]]
   * [[Changes between GAP 4.8 and GAP 4.9]]
   * [[Package updates status]]
+  * [[Operation "Fix Method Dispatch On Lists"]]
 
 * HPC-GAP specific
   * [[Building HPC-GAP]]
