@@ -109,3 +109,91 @@ The problem is `IsIdenticalObj`. This is a sensible optimisation, which tries to
 2) Checking `IsIdenticalObj` for the families requires (possibly) scanning the whole of both lists!)
 
 We could add a `CheapCheckIdenticalFamily` (bad name) which would try to reject if the families are equal, but still possibly call the method (so it would have to be written to support that, which `EQ_LIST_LIST_DEFAULT` is).
+
+Code
+====
+
+The following is some code to allow explorning which methods work with which types.
+
+```
+# Get a list of all operations
+allops := OPERATIONS{[1,3 .. Length(OPERATIONS)-1]};;
+
+
+
+# Based on pulling apart METHOD_1ARGS and friends in methsel1.g
+OperationDiffersOnTypesFixedArity := function(operation, arity, typelist)
+    local methods, i, allEqual, x, typelistMatch, allFail;
+    
+    # Helper function
+    allEqual := l -> (Size(l) < 2 or ForAll([2..Length(l)], x -> (l[1] = l[x])));
+        
+    # Get all implementations of this operation
+    methods := METHODS_OPERATION( operation, arity );
+
+    # this is how we loop over them
+    for i in [1, 5+arity .. LEN_LIST(methods)-3-arity] do
+        
+        # Check if we can feed lists to any argument to this filter
+        allFail := true;
+        
+        for x in [1..arity] do
+            # Match typelist against the filter
+            typelistMatch := List(typelist, y -> IS_SUBSET_FLAGS(y![2], methods[i+x]));
+            # Check if everything failed
+            allFail := allFail and not(ForAny(typelistMatch, x -> x));
+            # Check if everything was equal
+            if not allEqual(typelistMatch) then
+                Print(operation, " Flag variant: arity:", arity, " for ", methods[i+arity+3], " types: ", typelistMatch, " arg: ", i,":",x, "\n");
+                return true;
+            fi;
+            
+        od;
+        
+        # This is a function we can't read, so if it's anything other than TRUE we must give up
+        # unless everything failed every filter
+        if methods[i] <> RETURN_TRUE and not allFail then
+            Print(operation, " arity:",arity, " for ", methods[i+arity+3], " has a 'famp' which is not 'ReturnTrue':", i, "\n");
+            return true;
+        fi;
+    od;
+    return false;
+end;
+
+# Check all arities of an operation
+OperationDiffersOnTypes := function(operation, typelist)
+    return ForAny([1..6], arity -> OperationDiffersOnTypesFixedArity(operation, arity, typelist));
+end;
+
+
+## Incomplete list of list types
+# These are cheap to test
+emptyListType := [
+    TYPE_LIST_EMPTY_IMMUTABLE
+,   TYPE_LIST_EMPTY_MUTABLE
+];;
+
+mutableListTypes := [
+     TYPE_LIST_DENSE_NHOM_MUTABLE
+,    TYPE_LIST_DENSE_NHOM_NSORT_MUTABLE
+,    TYPE_LIST_DENSE_NHOM_SSORT_MUTABLE
+,    TYPE_LIST_NDENSE_MUTABLE
+,    TYPE_LIST_GF2MAT
+,    TYPE_LIST_GF2VEC
+];;
+
+immutableListTypes := [
+     TYPE_LIST_DENSE_NHOM_IMMUTABLE
+,    TYPE_LIST_DENSE_NHOM_NSORT_IMMUTABLE
+,    TYPE_LIST_DENSE_NHOM_SSORT_IMMUTABLE
+,    TYPE_LIST_GF2MAT_IMM
+,    TYPE_LIST_GF2VEC_IMM
+,    TYPE_LIST_NDENSE_IMMUTABLE
+,    TYPE_LIST_GF2VEC_IMM_LOCKED
+,    TYPE_LIST_GF2VEC_LOCKED
+];;
+
+# Get all methods which care about lists in general
+mutl := Filtered(allops, x -> OperationDiffersOnTypes(x, mutableListTypes));;
+immutl := Filtered(allops, x -> OperationDiffersOnTypes(x, immutableListTypes));;
+```
