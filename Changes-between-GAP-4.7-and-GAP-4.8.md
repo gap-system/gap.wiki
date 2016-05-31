@@ -10,13 +10,15 @@ First of all, the GAP development repository is now hosted on GitHub at https://
 
 ### New features:
 
-*
+* `bin/BuildPackages.sh` script
 
 ### Improved and extended functionality:
 
 * [[678](https://github.com/gap-system/gap/issues/678)] _SimpleGroup("E6",3); yields strange error message_
 
 * [[610](https://github.com/gap-system/gap/pull/610)] Improved info messages when loading package fails.
+
+* [[728](https://github.com/gap-system/gap/pull/728)] The build system will now enable C++ support in GMP only if a working C++ compiler is detected.
 
 * [[757](https://github.com/gap-system/gap/issues/757)] Added more checks when embedding coefficient rings or rational numbers in a natural way, to trigger an error when when adding polynomials in different characteristic.
 
