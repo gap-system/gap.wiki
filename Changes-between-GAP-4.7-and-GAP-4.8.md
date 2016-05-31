@@ -34,7 +34,7 @@ First of all, the GAP development repository is now hosted on GitHub at https://
 
 ### Fixed bugs that could lead to break loops:
 
-* [[679](https://github.com/gap-system/gap/issues/679)] _Break loop using Factorization() on permutation groups._ [Reported by Grahame Erskine]
+* [[679](https://github.com/gap-system/gap/issues/679)] Fixed the break loop while using `Factorization` on permutation groups by removing some old code that relied on further caching in `Factorization`. [Reported by Grahame Erskine]
 
 * [[681](https://github.com/gap-system/gap/issues/681)] _Problem with computation of maximal subgroups in an almost simple group._ [Reported by Ramon Esteban Romero] 
 
@@ -42,9 +42,9 @@ First of all, the GAP development repository is now hosted on GitHub at https://
 
 ### Other fixed bugs:
 
-* [[770](https://github.com/gap-system/gap/pull/770)] _Fixed several bugs in `RandomPrimitivePolynomial`._ [Reported by Nusa Zidaric]
+* [[770](https://github.com/gap-system/gap/pull/770)] Fixed several bugs in `RandomPrimitivePolynomial`. [Reported by Nusa Zidaric]
 
-* [[781](https://github.com/gap-system/gap/pull/781)] _Several fixes for `Random` on long lists in 64-but GAP._  
+* [[781](https://github.com/gap-system/gap/pull/781)] Fixed several problems with `Random` on long lists in 64-bit GAP installations.
 
 ***
 
