@@ -18,6 +18,8 @@ First of all, the GAP development repository is now hosted on GitHub at https://
 
 * [[610](https://github.com/gap-system/gap/pull/610)] Improved info messages when loading package fails.
 
+* [[757](https://github.com/gap-system/gap/issues/757)] Added more checks when embedding coefficient rings or rational numbers in a natural way, to trigger an error when when adding polynomials in different characteristic.
+
 ### Changed functionality:
 
 * 
@@ -27,6 +29,8 @@ First of all, the GAP development repository is now hosted on GitHub at https://
 * [[685](https://github.com/gap-system/gap/issues/685)] _GAP crashes in --cover mode when reading certain larger data files_
 
 ### Fixed bugs that could lead to incorrect results:
+
+*  [[741](https://github.com/gap-system/gap/issues/741)] _Fixed `QuoPPerm22` on big-endian systems._ [Reported by Bill Allombert]
 
 *  [[766](https://github.com/gap-system/gap/pull/766)] _Fixed kernel method for `Remove` with one argument._ [Reported by Peter Schauenburg]
 
