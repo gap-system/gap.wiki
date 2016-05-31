@@ -28,7 +28,7 @@ First of all, the GAP development repository is now hosted on GitHub at https://
 
 ### Fixed bugs that could lead to incorrect results:
 
-* 
+*  [[766](https://github.com/gap-system/gap/pull/766)] _Fixed kernel method for `Remove` with one argument._ [Reported by Peter Schauenburg]
 
 ### Fixed bugs that could lead to break loops:
 
