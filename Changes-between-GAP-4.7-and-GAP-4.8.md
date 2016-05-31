@@ -40,6 +40,8 @@ First of all, the GAP development repository is now hosted on GitHub at https://
 
 ### Other fixed bugs:
 
+* [[770](https://github.com/gap-system/gap/pull/770)] _Fixed several bugs in `RandomPrimitivePolynomial`._ [Reported by Nusa Zidaric]
+
 * [[781](https://github.com/gap-system/gap/pull/781)] _Several fixes for `Random` on long lists in 64-but GAP._ [Reported by Stefan Kohl] 
 
 ***
