@@ -36,9 +36,9 @@ First of all, the GAP development repository is now hosted on GitHub at https://
 
 * [[679](https://github.com/gap-system/gap/issues/679)] Fixed the break loop while using `Factorization` on permutation groups by removing some old code that relied on further caching in `Factorization`. [Reported by Grahame Erskine]
 
-* [[681](https://github.com/gap-system/gap/issues/681)] _Problem with computation of maximal subgroups in an almost simple group._ [Reported by Ramon Esteban Romero] 
+* [[681](https://github.com/gap-system/gap/issues/681)] Fixed a problem with computation of maximal subgroups in an almost simple group. [Reported by Ramon Esteban Romero] 
 
-* [[773](https://github.com/gap-system/gap/issues/773)] _Added missing methods for `Intersection2` when one of the arguments is an empty list._ [Reported by Wilf Wilson] 
+* [[773](https://github.com/gap-system/gap/issues/773)] Added missing methods for `Intersection2` when one of the arguments is an empty list. [Reported by Wilf Wilson] 
 
 ### Other fixed bugs:
 
