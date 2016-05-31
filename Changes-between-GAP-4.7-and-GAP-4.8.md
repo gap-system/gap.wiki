@@ -22,10 +22,6 @@ First of all, the GAP development repository is now hosted on GitHub at https://
 
 * [[757](https://github.com/gap-system/gap/issues/757)] Added more checks when embedding coefficient rings or rational numbers in a natural way, to trigger an error when when adding polynomials in different characteristic.
 
-### Changed functionality:
-
-* 
-
 ### Fixed bugs that could lead to crashes:
 
 * [[685](https://github.com/gap-system/gap/issues/685)] _GAP crashes in --cover mode when reading certain larger data files_
