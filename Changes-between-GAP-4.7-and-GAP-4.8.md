@@ -14,13 +14,13 @@ First of all, the GAP development repository is now hosted on GitHub at https://
 
 ### Improved and extended functionality:
 
-* [[678](https://github.com/gap-system/gap/issues/678)] _SimpleGroup("E6",3); yields strange error message_
+* [[678](https://github.com/gap-system/gap/issues/678)] `SimpleGroup` now produces more informative error message in the case when `AtlasGroup` could not load the requested group.
 
-* [[610](https://github.com/gap-system/gap/pull/610)] Improved info messages when loading package fails.
+* [[610](https://github.com/gap-system/gap/pull/610)] An info message with suggestions to use `InfoPackageLoading` will now be displayed when `LoadPackage` returns `fail` (unless GAP is started with `-b` option).
 
 * [[728](https://github.com/gap-system/gap/pull/728)] The build system will now enable C++ support in GMP only if a working C++ compiler is detected.
 
-* [[757](https://github.com/gap-system/gap/issues/757)] Added more checks when embedding coefficient rings or rational numbers in a natural way, to trigger an error when when adding polynomials in different characteristic.
+* [[757](https://github.com/gap-system/gap/issues/757)] More checks were added when embedding coefficient rings or rational numbers into polynomial rings in order to forbid adding polynomials in different characteristic.
 
 ### Fixed bugs that could lead to crashes:
 
@@ -44,7 +44,7 @@ First of all, the GAP development repository is now hosted on GitHub at https://
 
 * [[770](https://github.com/gap-system/gap/pull/770)] _Fixed several bugs in `RandomPrimitivePolynomial`._ [Reported by Nusa Zidaric]
 
-* [[781](https://github.com/gap-system/gap/pull/781)] _Several fixes for `Random` on long lists in 64-but GAP._ [Reported by Stefan Kohl] 
+* [[781](https://github.com/gap-system/gap/pull/781)] _Several fixes for `Random` on long lists in 64-but GAP._  
 
 ***
 
