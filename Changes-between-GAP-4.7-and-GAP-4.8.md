@@ -24,13 +24,13 @@ First of all, the GAP development repository is now hosted on GitHub at https://
 
 ### Fixed bugs that could lead to crashes:
 
-* [[685](https://github.com/gap-system/gap/issues/685)] _GAP crashes in --cover mode when reading certain larger data files_
+* [[685](https://github.com/gap-system/gap/issues/685)] Fixed the crash in `--cover` mode when reading files with more than 65,536 lines.
 
 ### Fixed bugs that could lead to incorrect results:
 
-*  [[741](https://github.com/gap-system/gap/issues/741)] _Fixed `QuoPPerm22` on big-endian systems._ [Reported by Bill Allombert]
+*  [[741](https://github.com/gap-system/gap/issues/741)] Fixed an error in the code for partial permutations that occurred on big-endian systems. [Reported by Bill Allombert]
 
-*  [[766](https://github.com/gap-system/gap/pull/766)] _Fixed kernel method for `Remove` with one argument._ [Reported by Peter Schauenburg]
+*  [[766](https://github.com/gap-system/gap/pull/766)] Fixed the kernel method for `Remove` with one argument, not reducing the length of the list to the position of the last bound entry. [Reported by Peter Schauenburg]
 
 ### Fixed bugs that could lead to break loops:
 
