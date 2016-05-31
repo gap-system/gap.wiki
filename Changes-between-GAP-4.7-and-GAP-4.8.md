@@ -40,7 +40,7 @@ First of all, the GAP development repository is now hosted on GitHub at https://
 
 ### Other fixed bugs:
 
-* 
+* [[781](https://github.com/gap-system/gap/pull/781)] _Several fixes for `Random` on long lists in 64-but GAP._ [Reported by Stefan Kohl] 
 
 ***
 
