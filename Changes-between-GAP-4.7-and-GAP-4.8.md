@@ -10,7 +10,7 @@ First of all, the GAP development repository is now hosted on GitHub at https://
 
 ### New features:
 
-* [[737](https://github.com/gap-system/gap/issues/737)] `bin/BuildPackages.sh` script
+* [[737](https://github.com/gap-system/gap/issues/737)] GAP distribution now includes `bin/BuildPackages.sh` script which should be started from the `pkg` directory via `../bin/BuildPackages.sh` and will attempt to build as much packages as possible. This script replaces the formerly used `InstPackages.sh` script which was not a part of the GAP distribution and had to be downloaded separately from the GAP website.
 
 ### Improved and extended functionality:
 
