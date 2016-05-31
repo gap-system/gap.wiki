@@ -10,7 +10,7 @@ First of all, the GAP development repository is now hosted on GitHub at https://
 
 ### New features:
 
-* `bin/BuildPackages.sh` script
+* [[737](https://github.com/gap-system/gap/issues/737)] `bin/BuildPackages.sh` script
 
 ### Improved and extended functionality:
 
