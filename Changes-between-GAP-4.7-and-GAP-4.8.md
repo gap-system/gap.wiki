@@ -32,9 +32,11 @@ First of all, the GAP development repository is now hosted on GitHub at https://
 
 ### Fixed bugs that could lead to break loops:
 
+* [[679](https://github.com/gap-system/gap/issues/679)] _Break loop using Factorization() on permutation groups._ [Reported by Grahame Erskine]
+
 * [[681](https://github.com/gap-system/gap/issues/681)] _Problem with computation of maximal subgroups in an almost simple group._ [Reported by Ramon Esteban Romero] 
 
-* [[679](https://github.com/gap-system/gap/issues/679)] _Break loop using Factorization() on permutation groups._ [Reported by Grahame Erskine]
+* [[773](https://github.com/gap-system/gap/issues/773)] _Added missing methods for `Intersection2` when one of the arguments is an empty list._ [Reported by Wilf Wilson] 
 
 ### Other fixed bugs:
 
