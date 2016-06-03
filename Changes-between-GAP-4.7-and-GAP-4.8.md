@@ -1,4 +1,4 @@
-This page contains an overview of the most important changes in the coming GAP 4.8.2 release. Later this page will also contain information about subsequent update releases for GAP 4.8. 
+This page contains an overview of the most important changes in the GAP 4.8.x releases.
 
 First of all, the GAP development repository is now hosted on GitHub at https://github.com/gap-system/gap, and GAP 4.8 is the first major GAP release made from this repository. The public issue tracker for the core GAP system is located at https://github.com/gap-system/gap/issues, and you may use appropriate milestones from https://github.com/gap-system/gap/milestones to see all changes that were introduced in corresponding GAP releases. An overview of the most significant ones is provided below.
 
@@ -10,7 +10,7 @@ First of all, the GAP development repository is now hosted on GitHub at https://
 
 ### New features:
 
-* [[737](https://github.com/gap-system/gap/issues/737)] GAP distribution now includes `bin/BuildPackages.sh` script which should be started from the `pkg` directory via `../bin/BuildPackages.sh` and will attempt to build as much packages as possible. This script replaces the formerly used `InstPackages.sh` script which was not a part of the GAP distribution and had to be downloaded separately from the GAP website. The new script simplifies adding new packages with binaries, as it requires no adjustments if the new package supports the standard `./configure; make` build procedure.
+* [[737](https://github.com/gap-system/gap/issues/737)] The GAP distribution now includes `bin/BuildPackages.sh`, a script which can be started from the `pkg` directory via `../bin/BuildPackages.sh` and will attempt to build as many packages as possible. It replaces the `InstPackages.sh` script which was not a part of the GAP distribution and had to be downloaded separately from the GAP website. The new script is more robust and simplifies adding new packages with binaries, as it requires no adjustments if the new package supports the standard `./configure; make` build procedure.
 
 ### Improved and extended functionality:
 
@@ -30,7 +30,7 @@ First of all, the GAP development repository is now hosted on GitHub at https://
 
 *  [[741](https://github.com/gap-system/gap/issues/741)] Fixed an error in the code for partial permutations that occurred on big-endian systems. [Reported by Bill Allombert]
 
-*  [[766](https://github.com/gap-system/gap/pull/766)] Fixed the kernel method for `Remove` with one argument, not reducing the length of the list to the position of the last bound entry. [Reported by Peter Schauenburg]
+*  [[766](https://github.com/gap-system/gap/pull/766)] Fixed the kernel method for `Remove` with one argument, which failed to reduce the length of a list to the position of the last bound entry. [Reported by Peter Schauenburg]
 
 ### Fixed bugs that could lead to break loops:
 
