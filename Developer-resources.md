@@ -5,7 +5,7 @@ Feel free to add more.
 
 * The main GAP repository is <https://github.com/gap-system/gap>
 * The source for GAP website is at <https://github.com/gap-system/GapWWW>
-* Many packages have repositories under <https://github.com/gap-packages> or <https://bitbucket.org/gap-system/>
+* Many packages have repositories under <https://github.com/gap-packages> or <https://bitbucket.org/gap-system/> -- we keep an overview at <http://gap-packages.github.io/>
 
 ## Mailing lists
 
