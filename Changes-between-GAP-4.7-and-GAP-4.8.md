@@ -39,7 +39,7 @@ First of all, the GAP development repository is now hosted on GitHub at https://
 the corresponding system error is shown.
 
 ### Fixed bugs that could lead to break loops:
-* [[#877](https://github.com/gap-system/gap/pull/877) `NaturalHomomorphismByIdeal` was not reducing monomials before forming a quotient ring, causing a break loop for some inputs. [Reported by Dmytro Savchuk]
+* [[#877](https://github.com/gap-system/gap/pull/877)] `NaturalHomomorphismByIdeal` was not reducing monomials before forming a quotient ring, causing a break loop for some inputs. [Reported by Dmytro Savchuk]
 
 * [[#867](https://github.com/gap-system/gap/pull/867)] A bug in `DefaultInfoHandler` causing a break loop on startup with the setting `SetUserPreference( "InfoPackageLoadingLevel", 4 )`. [Reported by Mathieu Dutour]
 
