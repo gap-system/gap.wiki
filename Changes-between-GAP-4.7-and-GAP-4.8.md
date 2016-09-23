@@ -29,7 +29,10 @@ First of all, the GAP development repository is now hosted on GitHub at https://
 ### New features:
 
 ### Improved and extended functionality:
+
 * [[#827](https://github.com/gap-system/gap/issues/827)] The error messages produced when an unexpected `fail` is returned will now explicitly tell that the result should not be boolean or `fail`.
+
+* [[#797](https://github.com/gap-system/gap/issues/797)] For consistency, both `NrTransitiveGroups` and `TransitiveGroup` now disallow the transitive group of degree 1.
 
 ### Fixed bugs that could lead to crashes:
 
@@ -41,6 +44,10 @@ the corresponding system error is shown.
 
 ### Fixed bugs that could lead to break loops:
 * [[#877](https://github.com/gap-system/gap/pull/877) `NaturalHomomorphismByIdeal` was not reducing monomials before forming a quotient ring, causing a break loop for some inputs. [Reported by Dmytro Savchuk]
+
+* [[#867](https://github.com/gap-system/gap/pull/867)] A bug in `DefaultInfoHandler` causing a break loop on startup with the setting `SetUserPreference( "InfoPackageLoadingLevel", 4 )`. [Reported by Mathieu Dutour]
+
+* [[#801](https://github.com/gap-system/gap/pull/801)] The `Iterator` for permutation groups was broken when the `StabChainMutable` of the group was not reduced, which can reasonably happen as the result of various algorithms.
 
 ### Other fixed bugs:
 
