@@ -2,7 +2,7 @@ This page contains an overview of the most important changes in the GAP 4.8.x re
 
 First of all, the GAP development repository is now hosted on GitHub at https://github.com/gap-system/gap, and GAP 4.8 is the first major GAP release made from this repository. The public issue tracker for the core GAP system is located at https://github.com/gap-system/gap/issues, and you may use appropriate milestones from https://github.com/gap-system/gap/milestones to see all changes that were introduced in corresponding GAP releases. An overview of the most significant ones is provided below.
 
-# GAP 4.8.5 (Planned in October 2016)
+# GAP 4.8.6 (Planned in December 2016)
 
 **THIS SECTION IS IN PROGRESS - PLEASE USE THE SAME STYLE AS IN THE RECENT RELEASES, LISTED BELOW**
 
@@ -17,6 +17,30 @@ First of all, the GAP development repository is now hosted on GitHub at https://
 ### Fixed bugs that could lead to incorrect results:
 
 ### Fixed bugs that could lead to break loops:
+
+### Other fixed bugs:
+
+***
+
+# GAP 4.8.5 (Planned in October 2016)
+
+## Changes in the core GAP system introduced in GAP 4.8.5
+
+### New features:
+
+### Improved and extended functionality:
+* [[#827](https://github.com/gap-system/gap/issues/827)] The error messages produced when an unexpected `fail` is returned will now explicitly tell that the result should not be boolean or `fail`.
+
+### Fixed bugs that could lead to crashes:
+
+### Fixed bugs that could lead to incorrect results:
+* [[#869](https://github.com/gap-system/gap/issues/869)] A bug in the code for algebraic field extensions over non-prime fields that may cause, for example, a list of all elements of the extension not being a duplicate-free. [Reported by Huta Gana]
+
+* [[#875](https://github.com/gap-system/gap/pull/875)] So far, `FileString` only wrote files of sizes less than 2G and did not indicate an error in case of larger strings. Now strings of any length can be written and in the case of a failure
+the corresponding system error is shown.
+
+### Fixed bugs that could lead to break loops:
+* [[#877](https://github.com/gap-system/gap/pull/877) `NaturalHomomorphismByIdeal` was not reducing monomials before forming a quotient ring, causing a break loop for some inputs. [Reported by Dmytro Savchuk]
 
 ### Other fixed bugs:
 
