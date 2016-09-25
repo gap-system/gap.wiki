@@ -28,7 +28,7 @@ First of all, the GAP development repository is now hosted on GitHub at https://
 
 ### Improved and extended functionality:
 
-* [[#827](https://github.com/gap-system/gap/issues/827)] The error messages produced when an unexpected `fail` is returned we made more clear by explicitly telling that the result should not be boolean or `fail`.
+* [[#827](https://github.com/gap-system/gap/issues/827)] The error messages produced when an unexpected `fail` is returned were made more clear by explicitly telling that the result should not be boolean or `fail`.
 
 * [[#797](https://github.com/gap-system/gap/issues/797)] For consistency, both `NrTransitiveGroups` and `TransitiveGroup` now disallow the transitive group of degree 1.
 
