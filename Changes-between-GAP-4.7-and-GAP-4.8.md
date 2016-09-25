@@ -22,7 +22,7 @@ First of all, the GAP development repository is now hosted on GitHub at https://
 
 ***
 
-# GAP 4.8.5 (Planned in October 2016)
+# GAP 4.8.5 (Planned in September 2016)
 
 ## Changes in the core GAP system introduced in GAP 4.8.5
 
