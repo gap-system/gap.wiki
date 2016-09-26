@@ -51,9 +51,10 @@ For packages with the test output having neither `########> Diff` markers nor th
 
 | Package name | default packages | no packages | all packages |
 |--------------|---------|-------------|--------------|
-ace | 2 DIFFS | 3 DIFFS | 3 DIFFS
-alnuth | UNCLEAR | UNCLEAR | UNCLEAR
-atlasrep | 30 DIFFS | 30 DIFFS | 30 DIFFS
+ace | PASS | PASS | PASS
+alnuth | 1 DIFFS | 1 DIFFS | 1 DIFFS
+anupq | 2 DIFFS | 2 DIFFS | 2 DIFFS
+atlasrep | 6 DIFFS | 6 DIFFS | 6 DIFFS
 automgrp | PASS | PASS | PASS
 browse | 36 DIFFS | 36 DIFFS | 36 DIFFS
 circle | PASS | PASS | PASS
@@ -63,7 +64,7 @@ crime | UNCLEAR | UNCLEAR | UNCLEAR
 crisp | PASS | PASS | PASS
 ctbllib | 13 DIFFS | 13 DIFFS | 13 DIFFS
 cubefree | PASS | PASS | PASS
-cvec | UNCLEAR | UNCLEAR | UNCLEAR
+cvec | PASS | PASS | PASS
 digraphs | PASS | PASS | PASS
 example | PASS | PASS | PASS
 factint | PASS | PASS | PASS
@@ -71,32 +72,32 @@ fga | UNCLEAR | UNCLEAR | UNCLEAR
 fining | PASS | PASS | PASS
 float | UNCLEAR | UNCLEAR | UNCLEAR
 forms | UNCLEAR | UNCLEAR | UNCLEAR
-fplsa | NOT RUN? | NOT RUN? | NOT RUN?
-fr | UNCLEAR | UNCLEAR | 2 DIFFS
-gbnp | NOT RUN? | NOT RUN? | NOT RUN?
+fplsa | CRASH | CRASH | CRASH
+fr | 2 DIFFS | 2 DIFFS | 4 DIFFS
+gbnp | 1 DIFFS | 1 DIFFS | 3 DIFFS
 gpd | PASS | PASS | PASS
 grape | PASS | PASS | PASS
-guarana | UNCLEAR | UNCLEAR | UNCLEAR
-guava | 11 DIFFS | 11 DIFFS | 11 DIFFS
+guarana | 6 DIFFS | 6 DIFFS | 6 DIFFS
+guava | PASS | PASS | PASS
 hap | 1 DIFFS | 1 DIFFS | 1 DIFFS
 hapcryst | 9 DIFFS | 9 DIFFS | 9 DIFFS
 happrime | 6 DIFFS | 6 DIFFS | 6 DIFFS
 help | UNCLEAR | UNCLEAR | UNCLEAR
 idrel | PASS | PASS | PASS
 intpic | 1 DIFFS | 1 DIFFS | 1 DIFFS
-irredsol | PASS | PASS | PASS
+irredsol | UNCLEAR | UNCLEAR | UNCLEAR
 json | PASS | PASS | PASS
 kan | PASS | PASS | PASS
-laguna | PASS | PASS | PASS
+laguna | 3 DIFFS | 3 DIFFS | 3 DIFFS
 linboxing | NOT LOADED | NOT LOADED | NOT LOADED
-loops | UNCLEAR | UNCLEAR | UNCLEAR
+loops | UNCLEAR | UNCLEAR | 1 DIFFS
 modisom | PASS | PASS | PASS
-normalizinterface | NOT RUN? | NOT RUN? | NOT RUN?
+normalizinterface | PASS | PASS | 18 DIFFS
 nq | PASS | PASS | PASS
 numericalsgps | PASS | PASS | 4 DIFFS
 openmath | PASS | PASS | PASS
 orb | PASS | PASS | PASS
-patternclass | NOT RUN? | NOT RUN? | NOT RUN?
+patternclass | CRASH | CRASH | CRASH
 permut | PASS | PASS | PASS
 polenta | UNCLEAR | UNCLEAR | UNCLEAR
 polycyclic | 9 DIFFS | 9 DIFFS | 9 DIFFS
@@ -106,16 +107,16 @@ qaos | UNCLEAR | UNCLEAR | UNCLEAR
 qpa | PASS | PASS | PASS
 radiroot | UNCLEAR | UNCLEAR | UNCLEAR
 rcwa | PASS | PASS | PASS
-resclasses | UNCLEAR | UNCLEAR | UNCLEAR
+resclasses | PASS | PASS | PASS
 scscp | PASS | PASS | PASS
 semigroups | PASS | PASS | PASS
 simpcomp | PASS | PASS | PASS
-smallsemi | PASS | PASS | PASS
+smallsemi | 418 DIFFS | 418 DIFFS | 409 DIFFS
 spinsym | PASS | PASS | PASS
-tomlib | NOT RUN? | NOT RUN? | NOT RUN?
+tomlib | CRASH | CRASH | CRASH
 unipot | PASS | PASS | 3 DIFFS
 unitlib | PASS | PASS | PASS
 utils | PASS | PASS | PASS
-wedderga | 4 DIFFS | 7 DIFFS | 3 DIFFS
-xmod | PASS | PASS | PASS
+wedderga | 3 DIFFS | 5 DIFFS | 5 DIFFS
+xmod | 2 DIFFS | 2 DIFFS | 2 DIFFS
 xmodalg | PASS | 14 DIFFS | 3 DIFFS
