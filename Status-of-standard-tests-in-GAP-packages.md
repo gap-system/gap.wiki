@@ -1,4 +1,4 @@
-This table reports the status of package standard tests in GAP 4.8.2 distribution.
+This table reports the status of package standard tests in the release candidate for the next minor release.
 
 Please read the following information to ensure that you interpret the table properly.
 
