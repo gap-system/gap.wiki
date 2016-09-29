@@ -3,17 +3,24 @@ Feel free to add more.
 
 ## Version control
 
-* The main GAP repository is <https://github.com/gap-system/gap>
+* The main GAP source code repository is at <https://github.com/gap-system/gap>
 * The source for GAP website is at <https://github.com/gap-system/GapWWW>
-* Many packages have repositories under <https://github.com/gap-packages> or <https://bitbucket.org/gap-system/> -- we keep an overview at <http://gap-packages.github.io/>
+* Various other repositories (e.g. for preparing the GAP distribution) can also be found at <https://github.com/gap-system/>
+* Many packages have repositories under <https://github.com/gap-packages> or <https://bitbucket.org/gap-system/> — we keep an overview at <http://gap-packages.github.io/>
 
 ## Mailing lists
 
-* GAP discussion mailing list  "gap@gap-system.org" -- subscribe at <https://mail.gap-system.org/mailman/listinfo/gap>
-* GAP commit mailing list  "commit@gap-system.org" -- subscribe at <https://mail.gap-system.org/mailman/listinfo/commit>
+* GAP discussion mailing list "gap@gap-system.org" — subscribe at <https://mail.gap-system.org/mailman/listinfo/gap>
+* GAP commit mailing list commit@gap-system.org" — subscribe at <https://mail.gap-system.org/mailman/listinfo/commit>
 
 ## Chat and other communication
 
-* We have an unofficial IRC channel  #gap-system at chat.freenode.net -- see <http://www.freenode.net/>
-* Twitter channel: http://twitter.com/gap_system
-* Twitter channel for commit notifications only: http://twitter.com/gap_commits
+* Unofficial IRC channel #gap-system at <freenode.net> — webchat at <http://webchat.freenode.net>
+* Twitter: http://twitter.com/gap_system
+* Twitter for commit notifications only: http://twitter.com/gap_commits
+
+## Miscellaneous
+
+* [AppVeyor](https://www.appveyor.com/) runs Windows tests on commits and pull requests — see <https://ci.appveyor.com/project/alex-konovalov/gap>
+* [Travis CI](https://travis-ci.org/) runs Linux and Mac OS X tests on commits and pull requests — see <https://travis-ci.org/gap-system/gap>
+* [Codecov](https://codecov.io) reports test coverage — see <https://codecov.io/gh/gap-system/gap>
