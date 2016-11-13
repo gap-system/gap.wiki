@@ -12,6 +12,30 @@ Alexander
 
 ## Manual tests
 
+### Windows checklist
+
+For each of the batch files `gap.bat`, `gapcmd.bat`, `gaprxvt.bat` check:
+* copying and pasting
+* readline functionality (e.g. multiline commands, Ctrl-_ for undoing);
+* scrolling the command line history
+* run testinstall.g
+* run testall.g
+* try that LoadAllPackages() works
+* check GAPInfo.UserGapRoot;
+* check WriteGapIniFile();
+* check user preferences (e.g. UseColorPrompt);
+* is ARCH_IS_WINDOWS properly recognized?
+* does TmpNameAllArchs() produce a valid tmp file name?
+* does `DirectoryTemporary()' create a valid tmp directory? Is it deleted properly when GAP exits?
+* Does `DirectoryHome()' and `DirectoryDesktop()' return the proper folders? (This has languages hard coded)
+* Does Exec work? (Uses cmd.exe to run external binaries)?
+* test that the help system works '''twice''': with and without Browse package
+- with Pager
+- with SetHelpViewer("browser");
+* check that packages with compiled kernel modules work (Browse, cvec, edim, io, orb) 
+* check that text files are converted to have appropriate line endings;
+* test MathJax support in HTML manuals;
+
 # Preparing exe installer for Windows
 
 * https://github.com/gap-system/gap-distribution/tree/master/wininst
