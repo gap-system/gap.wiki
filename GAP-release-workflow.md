@@ -8,5 +8,22 @@ Alexander
 
 # Evaluating release candidate
 
+# Preparing exe installer for Windows
+
+# Publishing main distribution archives
+
+# Recording release in repositories
+
+# Maintaining package update system
+
+# Updating the GAP website
+
+# Updating alternative distributions
+
+# Announcing the release
+
+
+
+
 
  
