@@ -8,6 +8,10 @@ Alexander
 
 # Evaluating release candidate
 
+## Regression tests in Jenkins
+
+## Manual tests
+
 # Preparing exe installer for Windows
 
 # Publishing main distribution archives
