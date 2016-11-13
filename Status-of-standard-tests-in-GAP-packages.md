@@ -102,7 +102,7 @@ permut | PASS | PASS | PASS
 polenta | UNCLEAR | UNCLEAR | UNCLEAR
 polycyclic | 9 DIFFS | 9 DIFFS | 9 DIFFS
 polymaking | 1 DIFFS | 1 DIFFS | 1 DIFFS
-profiling | PASS | PASS | PASS
+profiling | 1 DIFFS | 1 DIFFS | 1 DIFFS
 qaos | UNCLEAR | UNCLEAR | UNCLEAR
 qpa | PASS | PASS | PASS
 radiroot | UNCLEAR | UNCLEAR | UNCLEAR
@@ -111,12 +111,12 @@ resclasses | PASS | PASS | PASS
 scscp | PASS | PASS | PASS
 semigroups | PASS | PASS | PASS
 simpcomp | PASS | PASS | PASS
-smallsemi | 418 DIFFS | 418 DIFFS | 409 DIFFS
+smallsemi | PASS | PASS | PASS
 spinsym | PASS | PASS | PASS
-tomlib | CRASH | CRASH | CRASH
+tomlib | UNCLEAR | UNCLEAR | UNCLEAR
 unipot | PASS | PASS | 3 DIFFS
 unitlib | PASS | PASS | PASS
 utils | PASS | PASS | PASS
-wedderga | 3 DIFFS | 5 DIFFS | 5 DIFFS
-xmod | 2 DIFFS | 2 DIFFS | 2 DIFFS
+wedderga | 2 DIFFS | 5 DIFFS | 5 DIFFS
+xmod | PASS | PASS | PASS
 xmodalg | PASS | 14 DIFFS | 3 DIFFS
