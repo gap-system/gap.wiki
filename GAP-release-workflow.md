@@ -14,13 +14,21 @@ Alexander
 
 # Preparing exe installer for Windows
 
+* https://github.com/gap-system/gap-distribution/tree/master/wininst
+
 # Publishing main distribution archives
 
 # Recording release in repositories
 
+* https://github.com/gap-system/gap-distribution/tree/master/DistributionUpdate
+
 # Maintaining package update system
 
+* https://github.com/gap-system/gap-distribution/tree/master/DistributionUpdate/PackageUpdate
+
 # Updating the GAP website
+
+* https://github.com/gap-system/GapWWW
 
 # Updating alternative distributions
 
