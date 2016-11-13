@@ -45,6 +45,7 @@ For each of the batch files `gap.bat`, `gapcmd.bat`, `gaprxvt.bat` check:
 # Recording release in repositories
 
 * https://github.com/gap-system/gap-distribution/tree/master/DistributionUpdate
+* tag in https://github.com/gap-system/gap
 
 # Maintaining package update system
 
