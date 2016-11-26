@@ -21,7 +21,7 @@ Feel free to add more.
 
 ## Miscellaneous
 
-* [AppVeyor](https://www.appveyor.com/) runs Windows tests on commits and pull requests — see <https://ci.appveyor.com/project/alex-konovalov/gap>
+* [AppVeyor](https://www.appveyor.com/) runs Windows tests on commits and pull requests — see <https://ci.appveyor.com/project/gap-system/gap>
 * [Travis CI](https://travis-ci.org/) runs Linux and Mac OS X tests on commits and pull requests — see <https://travis-ci.org/gap-system/gap>
 * [Codecov](https://codecov.io) reports test coverage — see <https://codecov.io/gh/gap-system/gap>
 * Code coverage report produced with profiling Packages - see <http://gap-coverage.northeurope.cloudapp.azure.com/> (in addition to Codecov, this covers also longer `teststandard.g` test and the test of manual examples).
