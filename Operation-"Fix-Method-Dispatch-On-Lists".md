@@ -7,7 +7,7 @@ Overview
 
 A long-standing problem in GAP is that method dispatch is slow with long lists. This attempts to summarise my understanding of the problem, and how we could fix it.
 
-The main cost is in (I believe) KTNumHomPList and similar methods in plist.c, around line 520, where we have to search a list to find out if it is:
+The main cost is in (I believe) `KTNumHomPList` and similar methods in `plist.c`, around line 520, where we have to search a list to find out if it is:
 
 * Dense (no blanks)
 * Homogeneous (everything has the same type) – and when homogeneous special case FFE or cyclic elements.
@@ -19,7 +19,7 @@ Great efforts are made to cache these things when possible, but finding them is 
 Option 1 - Stop trying to tracking these things
 -----------------------------------------------
 
-We could try to fix this by just removing list's ability to know if they are dense, homogeneous, table and rectangular.  'table' and 'rectangular' are basically uncachable if a list has mutable members (changing a list member of a list breaks it). We could say that mutable lists can't be table, or rectangular, but this is how we do matrices.
+We could try to fix this by just removing list's ability to know if they are dense, homogeneous, table and rectangular.  'table' and 'rectangular' are basically not cacheable if a list has mutable members (changing a list member of a list breaks it). We could say that mutable lists can't be table, or rectangular, but this is how we do matrices.
 
 However, this is probably going to break a lot of stuff. I don't know if it's possible to cache dense and homogeneous better -- they are the two main ones we need, as a list must be dense and homogeneous to be a collection.
 
@@ -61,7 +61,7 @@ Let's try a concrete example, and try comparing `TYPE_LIST_DENSE_NHOM_MUTABLE` a
 
 These matter, because of the following implementations:
 
-```
+```gap
 InstallMethod( ForAllOp,
     "for a list, and a function",
     [ IsList and IsFinite, IsFunction ],
@@ -89,13 +89,13 @@ InstallMethod( ForAllOp,
     return true;
     end );
 ```
-This would be an ideal place for a way to say "If you know the list is dense I'll use that, but don't bother going to figure it out just for me". Also, `ForAllOp` doesn't care about the difference between `TYPE_LIST_DENSE_NHOM_MUTABLE` and `TYPE_LIST_GF2MAT_IMM`, so that's gaining homogeneous (GF2), immutable and matrix. Just checking for dense is actually cheap (just scan list for 0s), so even if we only detected that, that would be very benefical
+This would be an ideal place for a way to say "If you know the list is dense I'll use that, but don't bother going to figure it out just for me". Also, `ForAllOp` doesn't care about the difference between `TYPE_LIST_DENSE_NHOM_MUTABLE` and `TYPE_LIST_GF2MAT_IMM`, so that's gaining homogeneous (GF2), immutable and matrix. Just checking for dense is actually cheap (just scan list for 0s), so even if we only detected that, that would be very beneficial.
 
 **EQ**
 
 EQ fails because of:
 
-```
+```gap
 InstallMethod( EQ,
     "for two small lists",
     IsIdenticalObj,
@@ -113,9 +113,9 @@ We could add a `CheapCheckIdenticalFamily` (bad name) which would try to reject 
 Code
 ====
 
-The following is some code to allow explorning which methods work with which types.
+The following is some code to allow exploring which methods work with which types.
 
-```
+```gap
 # Get a list of all operations
 allops := OPERATIONS{[1,3 .. Length(OPERATIONS)-1]};;
 
