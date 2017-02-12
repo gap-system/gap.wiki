@@ -15,19 +15,16 @@ Next, retrieve the following three repositories from GitHub:
 
     git clone -b hpcgap-default git://github.com/gap-system/gap
     git clone git://github.com/gap-system/ward
-    git clone git://github.com/gap-system/hpcdoc
 
 If you have a GitHub login and have SSH setup so that you can clone via their SSH interface, you can alternatively use the ssh-based URLS, e.g.:
 
     git clone -b hpcgap-default git+ssh://git@github.com/gap-system/gap
     git clone git+ssh://git@github.com/gap-system/ward
-    git clone git+ssh://git@github.com/gap-system/hpcdoc
 
 If you are not interested in contributing/having access to older HPC-GAP versions you can add `--depth 1` which will speed up the download:
 
     git clone --depth 1 -b hpcgap-default git://github.com/gap-system/gap
     git clone --depth 1 git://github.com/gap-system/ward
-    git clone --depth 1 git://github.com/gap-system/hpcdoc
 
 ## Building HPC-GAP
 
@@ -38,22 +35,24 @@ To build it, change to the gap subdirectory into which you cloned the repository
     cd gap
     ./make.hpc
 
-After you are done with this, you can change to the gap directory and use `bin/gap.sh` as usual to start GAP. We recommend to start GAP with `-r` option since your local customisation may not yet be compatible with HPC-GAP.
+After you are done with this, you can change to the gap directory and use `bin/gap.sh` as usual to start GAP. We strongly recommend to start GAP with the `-r` option since your local customisation may not yet be compatible with HPC-GAP.
 
 ## Building the documentation
 
-In order to build the documentation for HPC-GAP, you need a verson of the `ruby` language installed. Assuming you have that, please change back to original hpcgap directory that you created initially, then do the following:
+In order to build the documentation for HPC-GAP, the GAPDoc package needs to be present in the `pkg` subdirectory - which usually is the case.
+If it is not present, you can, for example, create a symlink `pkg` pointing to the `pkg` directory of the installation of the latest GAP release.
 
-    cd hpcdoc
-    make
+Now, please change back to the hpcgap root-directory that you created initially and do the following:
 
-This will create the HPC-GAP documentation in the `hpcdoc` directory as an `hpcdoc.html` file.
+    cd doc/hpc
+    ../../bin/gap.sh makedocrel.g
 
-If you have `pandoc` installed on your system, you can also build a PDF version of the documentation by typing
+This will create both the files `chap0.html` and `manual.pdf` and enable you to use the GAP Help System from within HPC-GAP.
 
-    make pdf
+To make the standard GAP-manuals, you can also change back to the hpcgap root-directory and run the following:
 
-in the same directory. This will create a file called `hpcdoc.pdf`.
+    cd gap
+    make manuals
 
 ## Building packages for use with HPC-GAP
 
