@@ -42,7 +42,7 @@ After you are done with this, you can change to the gap directory and use `bin/g
 In order to build the documentation for HPC-GAP, the GAPDoc package needs to be present in the `pkg` subdirectory - which usually is the case.
 If it is not present, you can, for example, create a symlink `pkg` pointing to the `pkg` directory of the installation of the latest GAP release.
 
-Now, please change back to the hpcgap root-directory that you created initially and do the following:
+Now, from the `hpcgap/gap` directory do the following:
 
     cd doc/hpc
     ../../bin/gap.sh makedocrel.g
