@@ -11,7 +11,7 @@ The directory above can be given any name and it can be anywhere on your system.
 
 ## Downloading the source
 
-Next, retrieve the following three repositories from GitHub:
+Next, retrieve the following two repositories from GitHub:
 
     git clone -b hpcgap-default git://github.com/gap-system/gap
     git clone git://github.com/gap-system/ward
