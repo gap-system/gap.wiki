@@ -1,11 +1,13 @@
 A list of GAP's command line options:
 
-# Broken / useless
+# Broken
 
-* `-U`  Set compiler options
-* `-i`  Set GAP base file (instead of `lib/init.g`)
+* `-U`  Set compiler options (parsed but ignored)
+* `-i`  Set GAP base file (instead of `lib/init.g`) (GAP never loads if used)
 * `-N`                           unused, for backward compatibility only
-* `-X`                           enable/disable CRC checking for compiled modules
+* `-X`                           enable/disable CRC checking for compiled modules (parsed but ignored)
+
+* -p                           enable/disable package output mode -- leads to unreadable corrupted output.
 
 # Investigate if they work
 
@@ -34,7 +36,6 @@ A list of GAP's command line options:
 * -g, --gasinfo                show GASMAN messages (full/all/no garbage
                               collections)
 
-* -p                           enable/disable package output mode
 
 * `-S` ThreadUI
 * `-Z` ThreadUI
