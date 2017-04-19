@@ -57,7 +57,7 @@ Do our memory-related flags need simplifying?
 
 Should we add `--addroot`, to complement `-l/--roots` (instead of requiring using `;`)
 
-# In common use
+# In common use ?
 
 * -h, --help                   print this help and exit
 * -b, --banner                 disable/enable the banner
