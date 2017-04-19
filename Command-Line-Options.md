@@ -16,13 +16,9 @@ A list of GAP's command line options:
 * `-B`    current architecture
 
 
-* `-x`, `--width`      set line width
-* `-y`, `--lines`        set number of lines
 * `-E`, `--readline`               disable/enable use of readline library (if
                               possible)
 
-* -D                           enable/disable debugging the loading of files
-* -M                           disable/enable loading of compiled modules
 
 
 # Undocumented, investigate:
@@ -31,6 +27,13 @@ A list of GAP's command line options:
 * 
 
 # Investigate usefulness
+
+* `-x`, `--width`      set line width
+* `-y`, `--lines`        set number of lines
+
+* -D                           enable/disable debugging the loading of files (prints every file GAP reads)
+* -M                           disable/enable loading of compiled modules (disables loading compiled gap library files)
+
 
 *  `-e`  disable/enable quitting on <ctr>-D
 * -g, --gasinfo                show GASMAN messages (full/all/no garbage
