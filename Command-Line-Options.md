@@ -5,6 +5,7 @@ A list of GAP's command line options:
 * `-U`  Set compiler options
 * `-i`  Set GAP base file (instead of `lib/init.g`)
 * `-N`                           unused, for backward compatibility only
+* `-X`                           enable/disable CRC checking for compiled modules
 
 # Investigate if they work
 
@@ -32,7 +33,7 @@ A list of GAP's command line options:
 *  `-e`  disable/enable quitting on <ctr>-D
 * -g, --gasinfo                show GASMAN messages (full/all/no garbage
                               collections)
-* -X                           enable/disable CRC checking for compiled modules
+
 * -p                           enable/disable package output mode
 
 * `-S` ThreadUI
