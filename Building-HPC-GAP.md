@@ -1,3 +1,5 @@
+# WARNING: THIS DOCUMENTATION IS COMPLETELY OUT-OF-DATE!!!
+
 # Building HPC-GAP
 
 ## Creating an installation point
