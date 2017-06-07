@@ -1,0 +1,39 @@
+This page collects information about the difference between the files in `hpcgap/lib` compared to their `lib` counterparts.
+
+The changes can be grouped into a few categories, depending on the cause of the diff.
+
+
+## Caching code
+
+The following files contain diffs due to the use of some kind of "caching" logic. This typically needs to be handled differently in HPC-GAP. Our plan is to address this by introducing a generic "caching" system which can be used by the code, and which then gets different implementations in GAP versus HPC-GAP (see also the short not on this under [[Unifying GAP4 and HPC GAP]]).
+
+Note that I lump some quite different things together here: Both "transient" caches for things we could potentially throw away if, say, memory was getting tight; and on the other hand data structures that record things that must stay around indefinitely (or perhaps until all objects referencing certain objects or information are gone). Example for the former: `Bernoulli2` stores Bernoulli that were already computed.. Example for the latter: `CATEGORIES_COLLECTIONS`, which stores a map from filters to its "collections category".
+
+* [ ] algsc.gi: `QuaternionAlgebraData`
+* [ ] basis.{gd,gi}: `NiceBasisFiltersInfo` 
+* [ ] coll.{gd,gi}: `CATEGORIES_COLLECTIONS`, `SUBSET_MAINTAINED_INFO`, `ISOMORPHISM_MAINTAINED_INFO`, `FACTOR_MAINTAINED_INFO`
+* [ ] combinat.gi: `Bernoulli2`
+* [ ] ffe.g: `TYPE_FFE`, `TYPE_FFE0`
+* [ ] ffe.{gd,gi}: `GALOIS_FIELDS`, `FAMS_FFE_LARGE`, `GFCACHE`
+* [ ] filter.g: 
+* [ ] fldabnum.{gd,gi}: `CYCLOTOMIC_FIELDS`, `ABELIAN_NUMBER_FIELDS`, 
+* [ ] ...
+
+## Matrix / vector code
+
+The following files contain diffs because their GAP versions use `ConvertToVectorRep` or `ConvertToMatrixRep` or something related. This needs to be changed for HPC-GAP. Here, the plan is to also change this on the GAP side, possibly as byproduct of the "MatrixObj" project. In the meantime, it would already help if e.g. `CopyToVectorRep` was also available in GAP (and if it was less annoying to use, i.e. if it did not force the callers to restrict the input value `q` manually). See also PR #141.
+
+* [ ] algfld.gi
+* [ ] claspcgs.gi
+* [ ] grpfp.gi
+* [ ] grppccom.gi
+* [ ] grppcext.gi
+* [ ] grppcint.gi
+* [ ] grppcnrm.gi
+* [ ] ...
+
+## Others
+
+* [ ] cmdleditx.g
+* [ ] galois.gi: accesses `TRANSSHAPEFREQS` and other parts of the transgrp library/package, and use `atomic` for that 
+* [ ] ...
