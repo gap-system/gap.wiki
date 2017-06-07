@@ -16,7 +16,9 @@ Note that I lump some quite different things together here: Both "transient" cac
 * [ ] ffe.g: `TYPE_FFE`, `TYPE_FFE0`
 * [ ] ffe.{gd,gi}: `GALOIS_FIELDS`, `FAMS_FFE_LARGE`, `GFCACHE`
 * [ ] filter.g: 
-* [ ] fldabnum.{gd,gi}: `CYCLOTOMIC_FIELDS`, `ABELIAN_NUMBER_FIELDS`, 
+* [ ] fldabnum.{gd,gi}: `CYCLOTOMIC_FIELDS`, `ABELIAN_NUMBER_FIELDS`, ...
+* [ ] integer.gi: `Primes2`, `ProbablePrimes2`
+* [ ] upolyirr.gi: `IRR_POLS_OVER_GF_CACHE`
 * [ ] ...
 
 ## Matrix / vector code
@@ -30,10 +32,16 @@ The following files contain diffs because their GAP versions use `ConvertToVecto
 * [ ] grppcext.gi
 * [ ] grppcint.gi
 * [ ] grppcnrm.gi
+* [ ] vec8bit.gi
+* [ ] vecmat.gi
+* [ ] vspcrow.gi
 * [ ] ...
 
 ## Others
 
 * [ ] cmdleditx.g
 * [ ] galois.gi: accesses `TRANSSHAPEFREQS` and other parts of the transgrp library/package, and use `atomic` for that 
+* [ ] helpbase.gi, helpdef.gi: use custom `HELP_REGION` -- this also requires changes to GAPDoc. Can we hide this under some kind of abstraction layer?
+* [ ] info.gi: uses `InfoData` a lot
+* [ ] vecmat.gi
 * [ ] ...
