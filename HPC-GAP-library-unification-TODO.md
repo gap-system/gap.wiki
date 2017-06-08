@@ -18,7 +18,13 @@ Note that I lump some quite different things together here: Both "transient" cac
 * [ ] filter.g: 
 * [ ] fldabnum.{gd,gi}: `CYCLOTOMIC_FIELDS`, `ABELIAN_NUMBER_FIELDS`, ...
 * [ ] integer.gi: `Primes2`, `ProbablePrimes2`
+* [ ] mgmfree.gi: `SHIFTED_CATALAN`
+* [ ] numtheor.gi `PrimeResiduesCache` (actually, this one is currently not being written to, but it clearly fits into the same pattern as e.g. `SHIFTED_CATALAN`)
+* [ ] pcgsperm.gi: `CYCLICACHE`
+* [ ] polyrat.gi: `APPROXROOTS`
+* [ ] primality.gi: `PrimesProofs`, `Primes2`, `ProbablePrimes2`
 * [ ] upolyirr.gi: `IRR_POLS_OVER_GF_CACHE`
+* [ ] zmodnz.gi: `Z_MOD_NZ`
 * [ ] ...
 
 ## Matrix / vector code
@@ -32,9 +38,15 @@ The following files contain diffs because their GAP versions use `ConvertToVecto
 * [ ] grppcext.gi
 * [ ] grppcint.gi
 * [ ] grppcnrm.gi
+* [ ] meatauto.gi
+* [ ] meataxe.gi
+* [ ] modulrow.gi
+* [ ] onecohom.gi
+* [ ] oprt.gi -- here, having an `ImmutableVector` pendant to `ImmutableMatrix` woudl help
+* [ ] polyfinf.gi -- use `ImmutableVector`
 * [ ] vec8bit.gi
 * [ ] vecmat.gi
-* [ ] vspcrow.gi
+* [ ] vspcrow.gi -- use `ImmutableVector`
 * [ ] ...
 
 ## Others
