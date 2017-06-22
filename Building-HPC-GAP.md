@@ -1,5 +1,3 @@
-# WARNING: THIS DOCUMENTATION IS COMPLETELY OUT-OF-DATE!!!
-
 # Building HPC-GAP
 
 In the following, the term `GAPROOT` will always refer to the root directory of your clone of the gap repository.
