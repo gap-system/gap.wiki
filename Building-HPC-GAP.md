@@ -2,59 +2,39 @@
 
 # Building HPC-GAP
 
-## Creating an installation point
-
-First, create a new directory and change to it.
-
-    mkdir hpcgap
-    cd hpcgap
-
-The directory above can be given any name and it can be anywhere on your system.
+In the following, the term `GAPROOT` will always refer to the root directory of your clone of the gap repository.
 
 ## Downloading the source
 
-Next, retrieve the following two repositories from GitHub:
+We need to retrieve two repositories from GitHub:
 
-    git clone -b hpcgap-default git://github.com/gap-system/gap
-    git clone git://github.com/gap-system/ward
+    git clone https://github.com/gap-system/gap
+    cd gap/hpcgap
+    git clone https://github.com/gap-system/ward
 
-If you have a GitHub login and have SSH setup so that you can clone via their SSH interface, you can alternatively use the ssh-based URLS, e.g.:
+## Building ward
 
-    git clone -b hpcgap-default git+ssh://git@github.com/gap-system/gap
-    git clone git+ssh://git@github.com/gap-system/ward
+`ward` is a tool which parses and transforms the GAP C source code for HPC-GAP. We need to build it. So, change into the `ward` directory we just cloned, and run the build script:
 
-If you are not interested in contributing/having access to older HPC-GAP versions you can add `--depth 1` which will speed up the download:
-
-    git clone --depth 1 -b hpcgap-default git://github.com/gap-system/gap
-    git clone --depth 1 git://github.com/gap-system/ward
+    cd GAPROOT/hpcgap/ward
+    ./build.sh
 
 ## Building HPC-GAP
 
-The next step is to build HPC-GAP. You will require a relatively recent installation of Python 2 (not 3) on your system. The command `python --version` should output a version number that is something like `Python 2.7.9`, though the last two digits are not important.
+    cd GAPROOT
+    ./autogen.sh
+    ./configure --enable-hpcgap
+    make
 
-To build it, change to the gap subdirectory into which you cloned the repository and use the `make.hpc` script. Do NOT use the `configure` script in the main directory; that one exists only to make merging with the main branch of gap easier.
-
-    cd gap
-    ./make.hpc
-
-After you are done with this, you can change to the gap directory and use `bin/gap.sh` as usual to start GAP. We strongly recommend to start GAP with the `-r` option since your local customisation may not yet be compatible with HPC-GAP.
+After you are done with this, you can change to the `GAPROOT` directory and use `bin/gap.sh` as usual to start GAP. We strongly recommend to start GAP with the `-r` option since your local customisation may not yet be compatible with HPC-GAP.
 
 ## Building the documentation
 
-In order to build the documentation for HPC-GAP, the GAPDoc package needs to be present in the `pkg` subdirectory - which usually is the case.
-If it is not present, you can, for example, create a symlink `pkg` pointing to the `pkg` directory of the installation of the latest GAP release.
+Currently HPC-GAP does not support workspaces, and for that reason, its `make doc` target does not work, as it uses workspaces.
+However, regular GAP also builds the HPC-GAP manual.
 
-Now, from the `hpcgap/gap` directory do the following:
+ TODO: insert instructions here... e.g. suggest to use out-of-tree builds and share a manual with a plain GAP; or tweak 
 
-    cd doc/hpc
-    ../../bin/gap.sh makedocrel.g
-
-This will create both the files `chap0.html` and `manual.pdf` and enable you to use the GAP Help System from within HPC-GAP.
-
-To make the standard GAP-manuals, you can also change back to the hpcgap root-directory and run the following:
-
-    cd gap
-    make manuals
 
 ## Building packages for use with HPC-GAP
 
