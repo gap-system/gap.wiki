@@ -1,0 +1,31 @@
+Things that need to be done in HPC-GAP. See also:
+[List of open issues with HPC-GAP label](https://github.com/gap-system/gap/issues?q=is%3Aopen+is%3Aissue+label%3AHPC-GAP)
+
+## Unification with GAP
+* [ ] complete kernel unification: issue #1216
+* [ ] complete library unification:
+
+See also:
+* [Related GitHub issues and pull requests](https://github.com/gap-system/gap/labels/HPC-GAP%20unification)
+* [[Unifying GAP4 and HPC-GAP]]
+
+
+## Usability
+* [ ] add readline support (see issue #467)
+* [ ] add color prompt (see issue #39)
+* [ ] improve copy&paste behavior in terminal (it currently can result in messed up visual state)
+* ...
+
+## Backporting code to GAP
+Some code in HPC-GAP could be of interest for "plain" GAP, too, and we should investigate backporting it. That includes adding tests and documentation.
+* [ ] Object sets and maps:
+  [src/objset.c](https://github.com/gap-system/gap/blob/master/src/objset.c).
+  [src/objset.h](https://github.com/gap-system/gap/blob/master/src/objset.h).
+  [lib/objset.g](https://github.com/gap-system/gap/blob/master/libg/objset.g)
+* [ ] Serialization code:
+  [src/hpc/serialize.c](https://github.com/gap-system/gap/blob/master/src/hpc/serialize.c),
+  [src/hpc/serialize.h](https://github.com/gap-system/gap/blob/master/src/hpc/serialize.h)
+* [ ] Object traversal code:
+  [src/hpc/traverse.c](https://github.com/gap-system/gap/blob/master/src/hpc/traverse.c),
+  [src/hpc/traverse.h](https://github.com/gap-system/gap/blob/master/src/hpc/traverse.h)
+* [ ] Boehm Garbage collector: optionally allow compiling GAP with Boehm GC instead of GASMAN (this would help us to understand and improve/reduce the negative impact of Boehm GC on performance in HPC-GAP, as it'd be isolated from any threading related performance issues)
