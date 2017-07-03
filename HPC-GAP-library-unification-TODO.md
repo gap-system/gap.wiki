@@ -31,7 +31,7 @@ Note that I lump some quite different things together here: Both "transient" cac
 
 The following files contain diffs because their GAP versions use `ConvertToVectorRep` or `ConvertToMatrixRep` or something related. This needs to be changed for HPC-GAP. Here, the plan is to also change this on the GAP side, possibly as byproduct of the "MatrixObj" project. In the meantime, it would already help if e.g. `CopyToVectorRep` was also available in GAP (and if it was less annoying to use, i.e. if it did not force the callers to restrict the input value `q` manually). See also PR [#141](https://github.com/gap-system/gap/issues/141).
 
-* [ ] algfld.gi
+* [x] algfld.gi
 * [x] claspcgs.gi
 * [x] grpfp.gi
 * [x] grppccom.gi
