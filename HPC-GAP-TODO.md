@@ -3,7 +3,7 @@ Things that need to be done in HPC-GAP. See also:
 
 ## Unification with GAP
 * [ ] complete kernel unification: issue [#1216](https://github.com/gap-system/gap/issues/1216)
-* [ ] complete library unification: see [[HPC GAP library unification TODO]]
+* [ ] complete library unification: see [[HPC-GAP library unification TODO]]
 
 See also:
 * [Related GitHub issues and pull requests](https://github.com/gap-system/gap/labels/HPC-GAP%20unification)
@@ -14,6 +14,7 @@ See also:
 * [ ] add readline support (see issue [#467](https://github.com/gap-system/gap/issues/467))
 * [ ] add color prompt (see issue [#39](https://github.com/gap-system/gap/issues/39))
 * [ ] improve copy&paste behavior in terminal (it currently can result in messed up visual state)
+* [ ] reduce the performance difference in single threaded mode; right now HPC-GAP is slower than GAP in that mode; one major factor that supposedly is Boehm GC (for details, talk to Reimer, or also to Chris, Markus, Max)
 * ...
 
 ## Backporting code to GAP
@@ -28,4 +29,4 @@ Some code in HPC-GAP could be of interest for "plain" GAP, too, and we should in
 * [ ] Object traversal code:
   [src/hpc/traverse.c](https://github.com/gap-system/gap/blob/master/src/hpc/traverse.c),
   [src/hpc/traverse.h](https://github.com/gap-system/gap/blob/master/src/hpc/traverse.h)
-* [ ] Boehm Garbage collector: optionally allow compiling GAP with Boehm GC instead of GASMAN (this would help us to understand and improve/reduce the negative impact of Boehm GC on performance in HPC-GAP, as it'd be isolated from any threading related performance issues)
+* [ ] Boehm Garbage collector: optionally allow compiling GAP with Boehm GC instead of GASMAN (this would help us to understand and improve/reduce the negative impact of Boehm GC on performance in HPC-GAP, as it would be isolated from any threading related performance issues)
