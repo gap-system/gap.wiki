@@ -38,3 +38,5 @@ Some code in HPC-GAP could be of interest for "plain" GAP, too, and we should in
   * [[HPC-GAP Plan for migration]]
   * [[Status of Packages under HPC-GAP|HPCGAP Status of Packages]]
   * [[HPC-GAP test failures]]
+* Document various global #defines like HPCGAP and WARD_ENABLED in a prominent place
+* ...
