@@ -13,7 +13,7 @@ See also:
 ## Usability
 * [ ] add readline support (see issue [#467](https://github.com/gap-system/gap/issues/467))
 * [ ] add color prompt (see issue [#39](https://github.com/gap-system/gap/issues/39))
-* [ ] improve copy&paste behavior in terminal (it currently can result in messed up visual state)
+* [ ] fix copy&paste in terminal (see issue [#1474](https://github.com/gap-system/gap/issues/1474)]
 * [ ] reduce the performance difference in single threaded mode; right now HPC-GAP is slower than GAP in that mode; one major factor that supposedly is Boehm GC (for details, talk to Reimer, or also to Chris, Markus, Max)
 * ...
 
