@@ -30,3 +30,9 @@ Some code in HPC-GAP could be of interest for "plain" GAP, too, and we should in
   [src/hpc/traverse.c](https://github.com/gap-system/gap/blob/master/src/hpc/traverse.c),
   [src/hpc/traverse.h](https://github.com/gap-system/gap/blob/master/src/hpc/traverse.h)
 * [ ] Boehm Garbage collector: optionally allow compiling GAP with Boehm GC instead of GASMAN (this would help us to understand and improve/reduce the negative impact of Boehm GC on performance in HPC-GAP, as it would be isolated from any threading related performance issues)
+
+
+## Miscellaneous
+* Some related (though possibly outdated or obsolete) references:
+  * [[Unifying GAP4 and HPC-GAP]]
+  * [[HPC-GAP Plan for migration]]
