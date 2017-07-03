@@ -1,5 +1,5 @@
 * FAQ
-  * [FAQ on this Wiki](https://github.com/gap-system/gap/wiki/FAQ) 
+  * [[FAQ on this Wiki|FAQ]]
   * [FAQ on the GAP homepage](http://www.gap-system.org/Faq/faq.html)
 
 * General stuff
@@ -12,9 +12,6 @@
 
 * HPC-GAP specific
   * [[Building HPC-GAP]]
-  * [[HPC GAP debugging hints]]
-  * [[Making the GAP code thread safe]]
-  * [[HPC GAP test failures]]
-  * [[Status of Packages under HPCGAP|HPCGAP Status of Packages]]
-  * [[Unifying GAP4 and HPC GAP]]
-  * [[HPC GAP Plan for migration]]
+  * [[HPC-GAP TODO]]
+  * [[HPC-GAP debugging hints]]
+  * [[Making GAP code thread safe]]
