@@ -36,3 +36,5 @@ Some code in HPC-GAP could be of interest for "plain" GAP, too, and we should in
 * Some related (though possibly outdated or obsolete) references:
   * [[Unifying GAP4 and HPC-GAP]]
   * [[HPC-GAP Plan for migration]]
+  * [[Status of Packages under HPC-GAP|HPCGAP Status of Packages]]
+  * [[HPC-GAP test failures]]
