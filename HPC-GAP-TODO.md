@@ -2,8 +2,8 @@ Things that need to be done in HPC-GAP. See also:
 [List of open issues with HPC-GAP label](https://github.com/gap-system/gap/issues?q=is%3Aopen+is%3Aissue+label%3AHPC-GAP)
 
 ## Unification with GAP
-* [ ] complete kernel unification: issue #1216
-* [ ] complete library unification:
+* [ ] complete kernel unification: issue [#1216](https://github.com/gap-system/gap/issues/1216)
+* [ ] complete library unification: see [[HPC GAP library unification TODO]]
 
 See also:
 * [Related GitHub issues and pull requests](https://github.com/gap-system/gap/labels/HPC-GAP%20unification)
@@ -11,8 +11,8 @@ See also:
 
 
 ## Usability
-* [ ] add readline support (see issue #467)
-* [ ] add color prompt (see issue #39)
+* [ ] add readline support (see issue [#467](https://github.com/gap-system/gap/issues/467))
+* [ ] add color prompt (see issue [#39](https://github.com/gap-system/gap/issues/39))
 * [ ] improve copy&paste behavior in terminal (it currently can result in messed up visual state)
 * ...
 
