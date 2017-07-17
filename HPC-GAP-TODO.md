@@ -15,6 +15,7 @@ See also:
 * [ ] add color prompt (see issue [#39](https://github.com/gap-system/gap/issues/39))
 * [ ] fix copy&paste in terminal (see issue [#1474](https://github.com/gap-system/gap/issues/1474)]
 * [ ] reduce the performance difference in single threaded mode; right now HPC-GAP is slower than GAP in that mode; one major factor that supposedly is Boehm GC (for details, talk to Reimer, or also to Chris, Markus, Max)
+* [ ] make it trivial to compile kernel extensions against HPC-GAP, e.g. from the `io` package (right now, one needs to set custom `CPPFLAGS`, otherwise headers for Boehm GC and libatomic_ops are not found; might also be a problem for GMP headers, if GAP built its own GMP)
 * ...
 
 ## Backporting code to GAP
@@ -39,4 +40,5 @@ Some code in HPC-GAP could be of interest for "plain" GAP, too, and we should in
   * [[Status of Packages under HPC-GAP|HPCGAP Status of Packages]]
   * [[HPC-GAP test failures]]
 * Document various global #defines like HPCGAP and WARD_ENABLED in a prominent place
+* Allow using system wide versions of Boehm GC and libatomic ops (see issue [#1446](https://github.com/gap-system/gap/issues/1466))
 * ...
