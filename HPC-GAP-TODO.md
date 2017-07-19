@@ -41,4 +41,5 @@ Some code in HPC-GAP could be of interest for "plain" GAP, too, and we should in
   * [[HPC-GAP test failures]]
 * Document various global #defines like HPCGAP and WARD_ENABLED in a prominent place
 * Allow using system wide versions of Boehm GC and libatomic ops (see issue [#1446](https://github.com/gap-system/gap/issues/1466))
+* Figure out what to do with the MPI code that HPC-GAP brought along (based on ParGAP); see also the relevant pull requests and discussion on the GAP mailing list
 * ...
