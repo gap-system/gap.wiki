@@ -2,74 +2,73 @@ This table reports the status of package standard tests in the release candidate
 
 | Package name | default packages | no packages | all packages |
 |--------------|---------|-------------|--------------|
-ace | PASS | PASS | NOT STARTED
-alnuth | 12 DIFFS | 12 DIFFS | NOT STARTED
-anupq | 2 DIFFS | 2 DIFFS | NOT STARTED
-atlasrep | 29 DIFFS | 31 DIFFS | NOT STARTED
-automgrp | PASS | PASS | NOT STARTED
+ace | PASS | PASS | PASS
+alnuth | 12 DIFFS | 12 DIFFS | 12 DIFFS
+anupq | 2 DIFFS | 2 DIFFS | 2 DIFFS
+atlasrep | 29 DIFFS | 31 DIFFS | 29 DIFFS
+automgrp | PASS | PASS | PASS
 browse | NOT LOADED | NOT LOADED | NOT LOADED
-circle | PASS | PASS | NOT STARTED
-cohomolo | PASS | PASS | NOT STARTED
-congruence | PASS | PASS | NOT STARTED
-crime | CRASH | CRASH | NOT STARTED
-crisp | PASS | PASS | NOT STARTED
-ctbllib | 29 DIFFS | 29 DIFFS | NOT STARTED
-cubefree | PASS | PASS | NOT STARTED
-cvec | NOT STARTED | NOT STARTED | NOT STARTED
-digraphs | PASS | PASS | NOT STARTED
-example | PASS | PASS | NOT STARTED
-factint | PASS | PASS | NOT STARTED
-fga | UNCLEAR | UNCLEAR | NOT STARTED
-fining | NOT STARTED | NOT STARTED | NOT STARTED
+circle | PASS | PASS | PASS
+cohomolo | PASS | PASS | PASS
+congruence | PASS | PASS | PASS
+crime | CRASH | CRASH | CRASH
+crisp | PASS | PASS | PASS
+ctbllib | 29 DIFFS | 29 DIFFS | 29 DIFFS
+cubefree | PASS | PASS | PASS
+cvec | PASS | PASS | PASS
+digraphs | PASS | PASS | PASS
+example | PASS | PASS | PASS
+factint | PASS | PASS | PASS
+fga | UNCLEAR | UNCLEAR | UNCLEAR
+fining | 1 DIFFS | 1 DIFFS | 1 DIFFS
 float | NOT LOADED | NOT LOADED | NOT LOADED
-forms | UNCLEAR | UNCLEAR | NOT STARTED
-fplsa | CRASH | CRASH | NOT STARTED
-fr | 5 DIFFS | 5 DIFFS | NOT STARTED
-gbnp | 1 DIFFS | 1 DIFFS | NOT STARTED
-gpd | CRASH | CRASH | NOT STARTED
-grape | PASS | PASS | NOT STARTED
-guarana | 11 DIFFS | 11 DIFFS | NOT STARTED
-guava | PASS | PASS | NOT STARTED
-hap | 1 DIFFS | 1 DIFFS | NOT STARTED
-hapcryst | 9 DIFFS | 9 DIFFS | NOT STARTED
-happrime | UNCLEAR | UNCLEAR | NOT STARTED
+forms | UNCLEAR | UNCLEAR | UNCLEAR
+fplsa | CRASH | CRASH | CRASH
+fr | 5 DIFFS | 5 DIFFS | 6 DIFFS
+gbnp | 1 DIFFS | 1 DIFFS | 3 DIFFS
+gpd | PASS | PASS | PASS
+grape | PASS | PASS | PASS
+guarana | 11 DIFFS | 11 DIFFS | 11 DIFFS
+guava | PASS | PASS | PASS
+hap | 1 DIFFS | 1 DIFFS | 1 DIFFS
+hapcryst | 9 DIFFS | 9 DIFFS | 9 DIFFS
+happrime | UNCLEAR | UNCLEAR | UNCLEAR
 help | NOT LOADED | NOT LOADED | NOT LOADED
-idrel | PASS | PASS | NOT STARTED
-intpic | 1 DIFFS | 1 DIFFS | NOT STARTED
-irredsol | UNCLEAR | UNCLEAR | NOT STARTED
-json | PASS | PASS | NOT STARTED
-kan | PASS | PASS | NOT STARTED
-laguna | 6 DIFFS | 6 DIFFS | NOT STARTED
+idrel | 1 DIFFS | 1 DIFFS | 1 DIFFS
+intpic | 1 DIFFS | 1 DIFFS | 1 DIFFS
+irredsol | UNCLEAR | UNCLEAR | UNCLEAR
+json | PASS | PASS | PASS
+kan | PASS | PASS | PASS
+laguna | 6 DIFFS | 6 DIFFS | 6 DIFFS
 linboxing | NOT LOADED | NOT LOADED | NOT LOADED
-loops | UNCLEAR | UNCLEAR | NOT STARTED
-lpres | UNCLEAR | UNCLEAR | NOT STARTED
-modisom | 5 DIFFS | 5 DIFFS | NOT STARTED
+loops | UNCLEAR | UNCLEAR | UNCLEAR
+lpres | UNCLEAR | UNCLEAR | UNCLEAR
+modisom | 5 DIFFS | 5 DIFFS | 5 DIFFS
 normalizinterface | NOT LOADED | NOT LOADED | NOT LOADED
-nq | PASS | PASS | NOT STARTED
-numericalsgps | PASS | PASS | NOT STARTED
-openmath | PASS | PASS | NOT STARTED
-orb | PASS | PASS | NOT STARTED
-patternclass | 34 DIFFS | 34 DIFFS | NOT STARTED
-permut | PASS | PASS | NOT STARTED
-polenta | 26 DIFFS | 26 DIFFS | NOT STARTED
-polycyclic | 9 DIFFS | 9 DIFFS | NOT STARTED
-polymaking | 5 DIFFS | 5 DIFFS | NOT STARTED
-profiling | CRASH | CRASH | NOT STARTED
-qaos | UNCLEAR | UNCLEAR | NOT STARTED
-qpa | PASS | PASS | NOT STARTED
-radiroot | 13 DIFFS | 13 DIFFS | NOT STARTED
-rcwa | 3 DIFFS | 3 DIFFS | NOT STARTED
-resclasses | 1 DIFFS | 1 DIFFS | NOT STARTED
-scscp | PASS | PASS | NOT STARTED
-semigroups | CRASH | CRASH | NOT STARTED
-simpcomp | 1 DIFFS | 1 DIFFS | NOT STARTED
-smallsemi | PASS | PASS | NOT STARTED
-spinsym | PASS | PASS | NOT STARTED
-tomlib | UNCLEAR | UNCLEAR | NOT STARTED
-toric | PASS | PASS | NOT STARTED
-unipot | PASS | PASS | NOT STARTED
-unitlib | CRASH | CRASH | NOT STARTED
-utils | 1 DIFFS | 1 DIFFS | NOT STARTED
-wedderga | 10 DIFFS | 7 DIFFS | NOT STARTED
-xmod | 14 DIFFS | 14 DIFFS | NOT STARTED
-xmodalg | 5 DIFFS | 14 DIFFS | NOT STARTED
+nq | PASS | PASS | PASS
+numericalsgps | PASS | PASS | 4 DIFFS
+openmath | PASS | PASS | PASS
+orb | PASS | PASS | PASS
+patternclass | 34 DIFFS | 34 DIFFS | 34 DIFFS
+permut | PASS | PASS | PASS
+polenta | 26 DIFFS | 26 DIFFS | 26 DIFFS
+polycyclic | 9 DIFFS | 9 DIFFS | 9 DIFFS
+polymaking | 5 DIFFS | 5 DIFFS | 5 DIFFS
+profiling | CRASH | CRASH | CRASH
+qaos | UNCLEAR | UNCLEAR | UNCLEAR
+qpa | PASS | PASS | PASS
+radiroot | 13 DIFFS | 13 DIFFS | 13 DIFFS
+rcwa | 3 DIFFS | 3 DIFFS | 3 DIFFS
+resclasses | 1 DIFFS | 1 DIFFS | 1 DIFFS
+scscp | PASS | PASS | PASS
+simpcomp | 1 DIFFS | 1 DIFFS | 1 DIFFS
+smallsemi | PASS | PASS | PASS
+spinsym | PASS | PASS | PASS
+tomlib | UNCLEAR | UNCLEAR | UNCLEAR
+toric | PASS | PASS | PASS
+unipot | PASS | PASS | 3 DIFFS
+unitlib | CRASH | CRASH | CRASH
+utils | 1 DIFFS | 1 DIFFS | 1 DIFFS
+wedderga | 11 DIFFS | 7 DIFFS | 9 DIFFS
+xmod | 14 DIFFS | 14 DIFFS | 14 DIFFS
+xmodalg | PASS | 14 DIFFS | 3 DIFFS
