@@ -52,11 +52,11 @@ For packages with the test output having neither `########> Diff` markers nor th
 | Package name | default packages | no packages | all packages |
 |--------------|---------|-------------|--------------|
 ace | PASS | PASS | PASS
-alnuth | 1 DIFFS | 1 DIFFS | 1 DIFFS
+alnuth | 12 DIFFS | 12 DIFFS | 12 DIFFS
 anupq | 2 DIFFS | 2 DIFFS | 2 DIFFS
 atlasrep | 6 DIFFS | 6 DIFFS | 6 DIFFS
 automgrp | PASS | PASS | PASS
-browse | 36 DIFFS | 36 DIFFS | 36 DIFFS
+browse | 35 DIFFS | 35 DIFFS | 35 DIFFS
 circle | PASS | PASS | PASS
 cohomolo | PASS | PASS | PASS
 congruence | PASS | PASS | PASS
@@ -70,42 +70,43 @@ example | PASS | PASS | PASS
 factint | PASS | PASS | PASS
 fga | UNCLEAR | UNCLEAR | UNCLEAR
 fining | PASS | PASS | PASS
-float | UNCLEAR | UNCLEAR | UNCLEAR
+float | NOT LOADED | NOT LOADED | NOT LOADED
 forms | UNCLEAR | UNCLEAR | UNCLEAR
 fplsa | CRASH | CRASH | CRASH
-fr | 2 DIFFS | 2 DIFFS | 4 DIFFS
+fr | 4 DIFFS | 4 DIFFS | 6 DIFFS
 gbnp | 1 DIFFS | 1 DIFFS | 3 DIFFS
-gpd | PASS | PASS | PASS
 grape | PASS | PASS | PASS
-guarana | 6 DIFFS | 6 DIFFS | 6 DIFFS
+groupoids | PASS | PASS | PASS
+guarana | 11 DIFFS | 11 DIFFS | 11 DIFFS
 guava | PASS | PASS | PASS
 hap | 1 DIFFS | 1 DIFFS | 1 DIFFS
 hapcryst | 9 DIFFS | 9 DIFFS | 9 DIFFS
-happrime | 6 DIFFS | 6 DIFFS | 6 DIFFS
-help | UNCLEAR | UNCLEAR | UNCLEAR
+happrime | UNCLEAR | UNCLEAR | UNCLEAR
+help | NOT LOADED | NOT LOADED | NOT LOADED
 idrel | PASS | PASS | PASS
 intpic | 1 DIFFS | 1 DIFFS | 1 DIFFS
-irredsol | UNCLEAR | UNCLEAR | UNCLEAR
+irredsol | PASS | PASS | PASS
 json | PASS | PASS | PASS
 kan | PASS | PASS | PASS
 laguna | 3 DIFFS | 3 DIFFS | 3 DIFFS
 linboxing | NOT LOADED | NOT LOADED | NOT LOADED
 loops | UNCLEAR | UNCLEAR | 1 DIFFS
+lpres | UNCLEAR | UNCLEAR | UNCLEAR
 modisom | PASS | PASS | PASS
-normalizinterface | PASS | PASS | 18 DIFFS
+normalizinterface | NOT LOADED | NOT LOADED | NOT LOADED
 nq | PASS | PASS | PASS
 numericalsgps | PASS | PASS | 4 DIFFS
 openmath | PASS | PASS | PASS
 orb | PASS | PASS | PASS
-patternclass | CRASH | CRASH | CRASH
+patternclass | 34 DIFFS | 34 DIFFS | 34 DIFFS
 permut | PASS | PASS | PASS
-polenta | UNCLEAR | UNCLEAR | UNCLEAR
+polenta | 26 DIFFS | 26 DIFFS | 26 DIFFS
 polycyclic | 9 DIFFS | 9 DIFFS | 9 DIFFS
-polymaking | 1 DIFFS | 1 DIFFS | 1 DIFFS
-profiling | 1 DIFFS | 1 DIFFS | 1 DIFFS
+polymaking | 5 DIFFS | 5 DIFFS | 5 DIFFS
+profiling | 4 DIFFS | 4 DIFFS | 4 DIFFS
 qaos | UNCLEAR | UNCLEAR | UNCLEAR
 qpa | PASS | PASS | PASS
-radiroot | UNCLEAR | UNCLEAR | UNCLEAR
+radiroot | 13 DIFFS | 13 DIFFS | 13 DIFFS
 rcwa | PASS | PASS | PASS
 resclasses | PASS | PASS | PASS
 scscp | PASS | PASS | PASS
@@ -114,9 +115,10 @@ simpcomp | PASS | PASS | PASS
 smallsemi | PASS | PASS | PASS
 spinsym | PASS | PASS | PASS
 tomlib | UNCLEAR | UNCLEAR | UNCLEAR
+toric | PASS | PASS | PASS
 unipot | PASS | PASS | 3 DIFFS
-unitlib | PASS | PASS | PASS
+unitlib | CRASH | CRASH | CRASH
 utils | PASS | PASS | PASS
-wedderga | 2 DIFFS | 5 DIFFS | 5 DIFFS
+wedderga | 2 DIFFS | 5 DIFFS | 3 DIFFS
 xmod | PASS | PASS | PASS
 xmodalg | PASS | 14 DIFFS | 3 DIFFS
