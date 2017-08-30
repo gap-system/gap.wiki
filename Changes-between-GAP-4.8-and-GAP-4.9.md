@@ -24,7 +24,7 @@ https://github.com/gap-system/gap/wiki/Changes-between-GAP-4.8-and-GAP-4.9
 
 ### Changed functionality:
 
-* 
+* Withdrawn `CallWithTimeout` and `CallWithTimeoutList`
 
 ### Fixed bugs that could lead to crashes:
 
