@@ -13,6 +13,7 @@ https://github.com/gap-system/gap/wiki/Changes-between-GAP-4.8-and-GAP-4.9
 ### New features:
 
 * [[561](https://github.com/gap-system/gap/pull/561)] New attribute `NormalHallSubgroups`, returning a list of all normal Hall subgroups of a group. 
+* [[1616](https://github.com/gap-system/gap/pull/1616)] New feature `Bitfields` provides efficient support for packing multiple data items into a single word for cache and memory efficiency.
 
 ### Improved and extended functionality:
 
