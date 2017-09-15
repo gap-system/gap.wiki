@@ -37,7 +37,7 @@ https://github.com/gap-system/gap/wiki/Changes-between-GAP-4.8-and-GAP-4.9
 
 ### Fixed bugs that could lead to break loops:
 
-*
+* [[1716](https://github.com/gap-system/gap/pull/1716)] `RadicalOfAlgebra` could run into a break loop for some associative algebras
 
 ### Other fixed bugs:
 
