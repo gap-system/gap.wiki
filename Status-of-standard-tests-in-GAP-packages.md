@@ -1,3 +1,18 @@
+Click on the corresponding badge to see the status and build logs for each package:
+
+## Packages ready for the next releases
+| for branch | status |
+|-------|----|
+| `master` | [![Build Status](https://travis-ci.org/gap-system/gap-docker-pkg-tests-master.svg?branch=master)](https://travis-ci.org/gap-system/gap-docker-pkg-tests-master) |
+| `stable-4.8` | [![Build Status](https://travis-ci.org/gap-system/gap-docker-pkg-tests-stable.svg?branch=master)](https://travis-ci.org/gap-system/gap-docker-pkg-tests-stable) |
+
+## Packages requiring inspection
+
+| for branch | status |
+|------------|--------|
+| `master`   | [![Build Status](https://travis-ci.org/gap-system/gap-docker-pkg-tests-master-staging.svg?branch=master)](https://travis-ci.org/gap-system/gap-docker-pkg-tests-master-staging) |
+| `stable-4.8` | [![Build Status](https://travis-ci.org/gap-system/gap-docker-pkg-tests-stable-staging.svg?branch=master)](https://travis-ci.org/gap-system/gap-docker-pkg-tests-stable-staging) |
+
 This table reports the status of package standard tests in the release candidate for the next minor release.
 
 Please read the following information to ensure that you interpret the table properly.
@@ -48,77 +63,3 @@ For those packages with `.g` test files which already comply with this rule, the
 Please also note that diffs in the package tests does not necessarily mean errors - they may caused by randomised algorithms producing different output in different test cases. If it is too difficult to make the test passing in all configurations, we recommend to package authors at least to adjust the test output to the version seen with default packages loaded. 
 
 For packages with the test output having neither `########> Diff` markers nor the `"#I  No errors detected while testing"` line, it's not clear whether the test passed or crashed. In this case the script that produces the table reports if the packages can not be loaded or tries to guess what happened. 
-
-| Package name | default packages | no packages | all packages |
-|--------------|---------|-------------|--------------|
-ace | PASS | PASS | PASS
-alnuth | 12 DIFFS | 12 DIFFS | 12 DIFFS
-anupq | 2 DIFFS | 2 DIFFS | 2 DIFFS
-atlasrep | 6 DIFFS | 6 DIFFS | 6 DIFFS
-automgrp | PASS | PASS | PASS
-browse | 35 DIFFS | 35 DIFFS | 35 DIFFS
-circle | PASS | PASS | PASS
-cohomolo | PASS | PASS | PASS
-congruence | PASS | PASS | PASS
-crime | UNCLEAR | UNCLEAR | UNCLEAR
-crisp | PASS | PASS | PASS
-ctbllib | 13 DIFFS | 13 DIFFS | 13 DIFFS
-cubefree | PASS | PASS | PASS
-cvec | PASS | PASS | PASS
-digraphs | PASS | PASS | PASS
-example | PASS | PASS | PASS
-factint | PASS | PASS | PASS
-fga | UNCLEAR | UNCLEAR | UNCLEAR
-fining | PASS | PASS | PASS
-float | NOT LOADED | NOT LOADED | NOT LOADED
-forms | UNCLEAR | UNCLEAR | UNCLEAR
-fplsa | CRASH | CRASH | CRASH
-fr | 4 DIFFS | 4 DIFFS | 6 DIFFS
-gbnp | 1 DIFFS | 1 DIFFS | 3 DIFFS
-grape | PASS | PASS | PASS
-groupoids | PASS | PASS | PASS
-guarana | 11 DIFFS | 11 DIFFS | 11 DIFFS
-guava | PASS | PASS | PASS
-hap | 1 DIFFS | 1 DIFFS | 1 DIFFS
-hapcryst | 9 DIFFS | 9 DIFFS | 9 DIFFS
-happrime | UNCLEAR | UNCLEAR | UNCLEAR
-help | NOT LOADED | NOT LOADED | NOT LOADED
-idrel | PASS | PASS | PASS
-intpic | 1 DIFFS | 1 DIFFS | 1 DIFFS
-irredsol | PASS | PASS | PASS
-json | PASS | PASS | PASS
-kan | PASS | PASS | PASS
-laguna | 3 DIFFS | 3 DIFFS | 3 DIFFS
-linboxing | NOT LOADED | NOT LOADED | NOT LOADED
-loops | UNCLEAR | UNCLEAR | 1 DIFFS
-lpres | UNCLEAR | UNCLEAR | UNCLEAR
-modisom | PASS | PASS | PASS
-normalizinterface | NOT LOADED | NOT LOADED | NOT LOADED
-nq | PASS | PASS | PASS
-numericalsgps | PASS | PASS | 4 DIFFS
-openmath | PASS | PASS | PASS
-orb | PASS | PASS | PASS
-patternclass | 34 DIFFS | 34 DIFFS | 34 DIFFS
-permut | PASS | PASS | PASS
-polenta | 26 DIFFS | 26 DIFFS | 26 DIFFS
-polycyclic | 9 DIFFS | 9 DIFFS | 9 DIFFS
-polymaking | 5 DIFFS | 5 DIFFS | 5 DIFFS
-profiling | 4 DIFFS | 4 DIFFS | 4 DIFFS
-qaos | UNCLEAR | UNCLEAR | UNCLEAR
-qpa | PASS | PASS | PASS
-radiroot | 13 DIFFS | 13 DIFFS | 13 DIFFS
-rcwa | PASS | PASS | PASS
-resclasses | PASS | PASS | PASS
-scscp | PASS | PASS | PASS
-semigroups | PASS | PASS | PASS
-simpcomp | PASS | PASS | PASS
-smallsemi | PASS | PASS | PASS
-spinsym | PASS | PASS | PASS
-tomlib | UNCLEAR | UNCLEAR | UNCLEAR
-toric | PASS | PASS | PASS
-unipot | PASS | PASS | 3 DIFFS
-unitlib | CRASH | CRASH | CRASH
-utils | PASS | PASS | PASS
-wedderga | 2 DIFFS | 5 DIFFS | 3 DIFFS
-xmod | PASS | PASS | PASS
-xmodalg | PASS | 14 DIFFS | 3 DIFFS
