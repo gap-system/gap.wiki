@@ -1,6 +1,4 @@
-Package updates report
-
-This table is periodically updated from the logs produced by the package update system. It lists all packages that are currently imported for the redistribution with GAP. 
+This table is periodically updated from the logs produced by the package update system. It lists all packages that are currently imported for the redistribution with GAP and are subject to testing before they will appear in the next minor/major release (for the status of standard tests in GAP packages, check [this page](https://github.com/gap-system/gap/wiki/Status-of-standard-tests-in-GAP-packages)). 
 
 The "Latest" column shows the latest version of the package that is picked up by the GAP package update system and is currently tested. The version of the package that is included in the latest public release of GAP is called *stable*. If the latest version is the stable one, this is indicated by `*` in the "Stable" column. 
 
