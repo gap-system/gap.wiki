@@ -17,7 +17,7 @@ Please read the following information to ensure that you interpret the build log
 
 By the *standard test* of a GAP package we denote the test which is specified in the `TestFile` component of the `PackageInfo.g` file. This usually provides a basic test of the package (for example, to check that it works as expected and/or that the manual examples are correct) and should take not more than several minutes. 
 
-The standard test file can either consist of calls of `TestDirectory` or `Test` (in this case, it is common to call it `testall.g`, or be itself a test file, having an extension `.tst` and supposed to be read via `Test`. It is assumed that the latter case occurs if and only if the file contains the substring
+The standard test file can either consist of calls of `TestDirectory` or `Test` (in this case, it is common to call it `testall.g`), or be itself a test file, having an extension `.tst` and supposed to be read via `Test`. It is assumed that the latter case occurs if and only if the file contains the substring
 
     "gap> START_TEST("
 
