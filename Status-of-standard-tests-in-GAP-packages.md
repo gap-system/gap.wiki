@@ -1,4 +1,4 @@
-Click on the corresponding badge to see the status and build logs for each package:
+Click on the corresponding badge to see the status and build logs for each package in three scenarios: when GAP is started with no packages (except required to run GAP); with default set of packages; and with all available packages loaded.
 
 ## Packages ready for the next releases
 | for branch | status |
@@ -27,10 +27,7 @@ For packages redistributed with GAP, their standard tests are run by the GAP Gro
 
 Packages may contain other test files as well, but those will be not a part of the automated testing. Such tests, which may produce excessive output and/or require substantial runtime, may be placed in some subdirectory (e.g. `extra`) in the `tst` directory of the package, with further instructions on how to run them.
 
-their standard tests are run regularly, as a part of the standard GAP test suite.  
-We run standard tests for GAP packages on several Linux and OS X computers in all possible combinations of builds in 32/64-bit mode and with/without GMP support. This table displays only the status for one of these tests, namely in 64-bit mode with GMP support on an 8-core Ubuntu desktop with many dependencies satisfied. It reports test results for the three configurations: with default packages loaded, with no packages loaded except needed by GAP (i.e. when GAP is started with `-A` command line option) and when all packages are loaded using `LoadAllPackages()`.
-
-Because of different approaches to testing, used by different packages, it is not always easy to identify whether an automated test passed or failed. Presently, automated detection works fine if a package uses a single `.tst` file or uses `TestDirectory` to run a collection of tests. Otherwise, one should follow the convention to output a string of a fixed format to indicate the result of the test in the test script along the following lines:
+Because of different approaches to testing, used by different packages, it is not always easy to identify whether an automated test passed or failed. Presently, automated detection works fine if a package uses a single `.tst` file or uses `TestDirectory` to run a collection of tests. Otherwise, one should follow the convention to output a single string of a fixed format to indicate that the test had been finished, along the following lines:
 
     if testresult then
       Print("#I  No errors detected while testing"\n");
@@ -38,4 +35,5 @@ Because of different approaches to testing, used by different packages, it is no
       Print("#I  Errors detected while testing\n");
     fi;
 
-Otherwise, for packages with the test output having neither `########> Diff` markers nor the `"#I  No errors detected while testing"` line, it's not clear whether the test passed or crashed. 
+If these rules are not followed, for packages with the test output having neither `########> Diff` markers nor the `"#I  No errors detected while testing"` line, it's not clear whether the test passed or crashed.
+
