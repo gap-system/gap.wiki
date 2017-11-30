@@ -35,5 +35,5 @@ Because of different approaches to testing, used by different packages, it is no
       Print("#I  Errors detected while testing\n");
     fi;
 
-If these rules are not followed, for packages with the test output having neither `########> Diff` markers nor the `"#I  No errors detected while testing"` line, it's not clear whether the test passed or crashed.
+If these rules are not followed, for packages with the test output having neither `########> Diff` markers nor the `"#I  No errors detected while testing"` line, it's not clear whether the test passed or crashed (for example, it could happen that its compilation failed or it crashed in the middle of the test).
 
