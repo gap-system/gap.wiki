@@ -42,8 +42,8 @@ In addition to tests on Travis CI (reflecting the status of packages in archives
 Package name | default | no packages | all packages
 | --- | --- | --- | --- |
 ace | PASS | PASS | PASS
-alnuth | 73 DIFFS | 73 DIFFS | 73 DIFFS
-anupq | NOT LOADED | NOT LOADED | NOT LOADED
+alnuth | PASS | PASS | PASS
+anupq | PASS | PASS | PASS
 atlasrep | 35 DIFFS | 37 DIFFS | 35 DIFFS
 automgrp | PASS | PASS | PASS
 browse | 35 DIFFS | 35 DIFFS | 35 DIFFS
@@ -69,7 +69,7 @@ gbnp | 1 DIFFS | 1 DIFFS | 3 DIFFS
 genss | PASS | PASS | PASS
 grape | PASS | PASS | PASS
 groupoids | CRASH | CRASH | CRASH
-guarana | 11 DIFFS | 11 DIFFS | 11 DIFFS
+guarana | 6 DIFFS | 6 DIFFS | 6 DIFFS
 guava | PASS | PASS | PASS
 hap | 1 DIFFS | 1 DIFFS | 1 DIFFS
 hapcryst | 9 DIFFS | 9 DIFFS | 9 DIFFS
@@ -92,14 +92,14 @@ openmath | PASS | PASS | PASS
 orb | PASS | PASS | PASS
 patternclass | PASS | PASS | PASS
 permut | PASS | PASS | PASS
-polenta | 32 DIFFS | 32 DIFFS | 32 DIFFS
+polenta | PASS | PASS | PASS
 polycyclic | 9 DIFFS | 9 DIFFS | 9 DIFFS
 polymaking | 5 DIFFS | 5 DIFFS | 5 DIFFS
 primgrp | PASS | PASS | PASS
 profiling | 6 DIFFS | 6 DIFFS | 6 DIFFS
 qaos | UNCLEAR | UNCLEAR | UNCLEAR
 qpa | PASS | PASS | PASS
-radiroot | 13 DIFFS | 13 DIFFS | 13 DIFFS
+radiroot | UNCLEAR | UNCLEAR | UNCLEAR
 rcwa | 1 DIFFS | 1 DIFFS | 1 DIFFS
 resclasses | 1 DIFFS | 1 DIFFS | 1 DIFFS
 scscp | PASS | PASS | PASS
@@ -119,4 +119,3 @@ wedderga | PASS | 11 DIFFS | 1 DIFFS
 xmod | PASS | PASS | PASS
 xmodalg | 5 DIFFS | 14 DIFFS | 7 DIFFS
 zeromqinterface | PASS | PASS | PASS
-
