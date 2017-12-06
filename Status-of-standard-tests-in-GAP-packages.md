@@ -79,13 +79,13 @@ idrel | PASS | PASS | PASS
 intpic | PASS | PASS | PASS
 irredsol | PASS | PASS | PASS
 json | PASS | PASS | PASS
-kan | PASS | PASS | PASS
+kan | 8 DIFFS | 8 DIFFS | 8 DIFFS
 laguna | PASS | PASS | PASS
 linboxing | NOT LOADED | NOT LOADED | NOT LOADED
 loops | UNCLEAR | UNCLEAR | UNCLEAR
 lpres | UNCLEAR | UNCLEAR | UNCLEAR
 modisom | 5 DIFFS | 5 DIFFS | 5 DIFFS
-normalizinterface | PASS | PASS | 18 DIFFS
+normalizinterface | PASS | PASS | PASS
 nq | PASS | PASS | 3 DIFFS
 numericalsgps | PASS | PASS | PASS
 openmath | PASS | PASS | PASS
@@ -100,8 +100,8 @@ profiling | 6 DIFFS | 6 DIFFS | 6 DIFFS
 qaos | UNCLEAR | UNCLEAR | UNCLEAR
 qpa | PASS | PASS | PASS
 radiroot | UNCLEAR | UNCLEAR | UNCLEAR
-rcwa | 1 DIFFS | 1 DIFFS | 1 DIFFS
-resclasses | 1 DIFFS | 1 DIFFS | 1 DIFFS
+rcwa | PASS | PASS | PASS
+resclasses | PASS | PASS | PASS
 scscp | PASS | PASS | PASS
 semigroups | CRASH | CRASH | CRASH
 sgpviz | PASS | PASS | 5 DIFFS
@@ -113,7 +113,7 @@ tomlib | UNCLEAR | UNCLEAR | UNCLEAR
 toric | PASS | PASS | PASS
 unipot | 10 DIFFS | 10 DIFFS | 10 DIFFS
 unitlib | 1 DIFFS | 1 DIFFS | 1 DIFFS
-utils | 1 DIFFS | 1 DIFFS | 1 DIFFS
+utils | PASS | PASS | PASS
 uuid | 1 DIFFS | 1 DIFFS | 1 DIFFS
 wedderga | PASS | 11 DIFFS | 1 DIFFS
 xmod | PASS | PASS | PASS
