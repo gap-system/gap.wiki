@@ -119,3 +119,81 @@ wedderga | PASS | 11 DIFFS | 1 DIFFS
 xmod | PASS | PASS | PASS
 xmodalg | 5 DIFFS | 14 DIFFS | 7 DIFFS
 zeromqinterface | PASS | PASS | PASS
+
+Another table reports the status of package tests for package versions as in the table [here](https://github.com/gap-system/gap/wiki/Status-of-standard-tests-in-GAP-packages), performed in a 64-bit build of GAP stable-4.8 branch on Linux.
+
+Package name | default | no packages | all packages
+| --- | --- | --- | --- |
+ace | PASS | PASS | PASS
+alnuth | PASS | PASS | PASS
+anupq | PASS | PASS | PASS
+atlasrep | 6 DIFFS | 6 DIFFS | 6 DIFFS
+automgrp | PASS | PASS | PASS
+browse | 35 DIFFS | 35 DIFFS | 35 DIFFS
+circle | PASS | PASS | PASS
+cohomolo | PASS | PASS | PASS
+congruence | PASS | PASS | PASS
+crime | UNCLEAR | UNCLEAR | UNCLEAR
+crisp | PASS | PASS | PASS
+ctbllib | 13 DIFFS | 13 DIFFS | 13 DIFFS
+cubefree | PASS | PASS | PASS
+cvec | PASS | PASS | PASS
+digraphs | PASS | PASS | PASS
+example | PASS | PASS | PASS
+factint | PASS | PASS | PASS
+fga | UNCLEAR | UNCLEAR | UNCLEAR
+fining | PASS | PASS | PASS
+float | PASS | PASS | PASS
+forms | PASS | PASS | PASS
+fplsa | PASS | PASS | PASS
+fr | 3 DIFFS | 3 DIFFS | 4 DIFFS
+gbnp | 1 DIFFS | 1 DIFFS | 3 DIFFS
+genss | PASS | PASS | PASS
+grape | PASS | PASS | PASS
+groupoids | PASS | PASS | PASS
+guarana | 6 DIFFS | 6 DIFFS | 6 DIFFS
+guava | PASS | PASS | PASS
+hap | 1 DIFFS | 1 DIFFS | 1 DIFFS
+hapcryst | 9 DIFFS | 9 DIFFS | 9 DIFFS
+happrime | UNCLEAR | UNCLEAR | UNCLEAR
+help | UNCLEAR | UNCLEAR | UNCLEAR
+idrel | 1 DIFFS | 1 DIFFS | 1 DIFFS
+intpic | PASS | PASS | PASS
+irredsol | PASS | PASS | PASS
+json | PASS | PASS | PASS
+kan | PASS | PASS | PASS
+laguna | PASS | PASS | PASS
+linboxing | NOT LOADED | NOT LOADED | NOT LOADED
+loops | UNCLEAR | UNCLEAR | UNCLEAR
+lpres | UNCLEAR | UNCLEAR | UNCLEAR
+modisom | PASS | PASS | PASS
+normalizinterface | PASS | PASS | PASS
+nq | PASS | PASS | PASS
+numericalsgps | PASS | PASS | PASS
+openmath | PASS | PASS | PASS
+orb | PASS | PASS | PASS
+patternclass | PASS | PASS | PASS
+permut | PASS | PASS | PASS
+polenta | PASS | PASS | PASS
+polycyclic | 9 DIFFS | 9 DIFFS | 9 DIFFS
+polymaking | 5 DIFFS | 5 DIFFS | 5 DIFFS
+profiling | 4 DIFFS | 4 DIFFS | 4 DIFFS
+qaos | UNCLEAR | UNCLEAR | UNCLEAR
+qpa | PASS | PASS | PASS
+radiroot | UNCLEAR | UNCLEAR | UNCLEAR
+rcwa | PASS | PASS | PASS
+resclasses | PASS | PASS | PASS
+scscp | PASS | PASS | PASS
+semigroups | NOT LOADED | NOT LOADED | NOT LOADED
+sgpviz | PASS | PASS | PASS
+simpcomp | PASS | PASS | PASS
+smallsemi | PASS | PASS | PASS
+spinsym | PASS | PASS | PASS
+tomlib | UNCLEAR | UNCLEAR | UNCLEAR
+toric | PASS | PASS | PASS
+unipot | PASS | PASS | 3 DIFFS
+unitlib | PASS | PASS | PASS
+utils | PASS | PASS | PASS
+wedderga | CRASH | CRASH | CRASH
+xmod | PASS | PASS | PASS
+xmodalg | PASS | 14 DIFFS | 3 DIFFS
