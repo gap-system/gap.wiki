@@ -37,6 +37,8 @@ Because of different approaches to testing, used by different packages, it is no
 
 If these rules are not followed, for packages with the test output having neither `########> Diff` markers nor the `"#I  No errors detected while testing"` line, it's not clear whether the test passed or crashed (for example, it could happen that its compilation failed or it crashed in the middle of the test).
 
+# Package tests in the master branch
+
 In addition to tests on Travis CI (reflecting the status of packages in archives `packages-master.tar.gz` and `packages-stable-4.8.tar.gz`), the table below reports the status of package tests for package versions as in the table [here](https://github.com/gap-system/gap/wiki/Status-of-standard-tests-in-GAP-packages), performed in a 64-bit build of GAP master branch on Linux.
 
 Package name | default | no packages | all packages
@@ -71,10 +73,10 @@ grape | PASS | PASS | PASS
 groupoids | CRASH | CRASH | CRASH
 guarana | 6 DIFFS | 6 DIFFS | 6 DIFFS
 guava | PASS | PASS | PASS
-hap | 1 DIFFS | 1 DIFFS | 1 DIFFS
+hap | PASS | PASS | PASS
 hapcryst | 9 DIFFS | 9 DIFFS | 9 DIFFS
 happrime | UNCLEAR | UNCLEAR | UNCLEAR
-help | UNCLEAR | UNCLEAR | UNCLEAR
+help | PASS | PASS | PASS
 idrel | PASS | PASS | PASS
 intpic | PASS | PASS | PASS
 irredsol | PASS | PASS | PASS
@@ -83,7 +85,7 @@ kan | 8 DIFFS | 8 DIFFS | 8 DIFFS
 laguna | PASS | PASS | PASS
 linboxing | NOT LOADED | NOT LOADED | NOT LOADED
 loops | UNCLEAR | UNCLEAR | UNCLEAR
-lpres | UNCLEAR | UNCLEAR | UNCLEAR
+lpres | PASS | PASS | PASS
 modisom | 5 DIFFS | 5 DIFFS | 5 DIFFS
 normalizinterface | PASS | PASS | PASS
 nq | PASS | PASS | 3 DIFFS
@@ -93,7 +95,7 @@ orb | PASS | PASS | PASS
 patternclass | PASS | PASS | PASS
 permut | PASS | PASS | PASS
 polenta | PASS | PASS | PASS
-polycyclic | 9 DIFFS | 9 DIFFS | 9 DIFFS
+polycyclic | UNCLEAR | UNCLEAR | UNCLEAR
 polymaking | 5 DIFFS | 5 DIFFS | 5 DIFFS
 primgrp | PASS | PASS | PASS
 profiling | 6 DIFFS | 6 DIFFS | 6 DIFFS
@@ -118,7 +120,9 @@ uuid | 1 DIFFS | 1 DIFFS | 1 DIFFS
 wedderga | PASS | 11 DIFFS | 1 DIFFS
 xmod | PASS | PASS | PASS
 xmodalg | 5 DIFFS | 14 DIFFS | 7 DIFFS
-zeromqinterface | PASS | PASS | PASS
+zeromqinterface | CRASH | CRASH | CRASH
+
+# Package tests in the stable branch
 
 Another table reports the status of package tests for package versions as in the table [here](https://github.com/gap-system/gap/wiki/Status-of-standard-tests-in-GAP-packages), performed in a 64-bit build of GAP stable-4.8 branch on Linux.
 
@@ -139,11 +143,11 @@ ctbllib | 13 DIFFS | 13 DIFFS | 13 DIFFS
 cubefree | PASS | PASS | PASS
 cvec | PASS | PASS | PASS
 digraphs | PASS | PASS | PASS
-example | PASS | PASS | PASS
+example | CRASH | CRASH | CRASH
 factint | PASS | PASS | PASS
 fga | UNCLEAR | UNCLEAR | UNCLEAR
 fining | PASS | PASS | PASS
-float | PASS | PASS | PASS
+float | NOT LOADED | NOT LOADED | NOT LOADED
 forms | PASS | PASS | PASS
 fplsa | PASS | PASS | PASS
 fr | 3 DIFFS | 3 DIFFS | 4 DIFFS
@@ -156,8 +160,8 @@ guava | PASS | PASS | PASS
 hap | 1 DIFFS | 1 DIFFS | 1 DIFFS
 hapcryst | 9 DIFFS | 9 DIFFS | 9 DIFFS
 happrime | UNCLEAR | UNCLEAR | UNCLEAR
-help | UNCLEAR | UNCLEAR | UNCLEAR
-idrel | 1 DIFFS | 1 DIFFS | 1 DIFFS
+help | PASS | PASS | PASS
+idrel | PASS | PASS | PASS
 intpic | PASS | PASS | PASS
 irredsol | PASS | PASS | PASS
 json | PASS | PASS | PASS
@@ -165,7 +169,7 @@ kan | PASS | PASS | PASS
 laguna | PASS | PASS | PASS
 linboxing | NOT LOADED | NOT LOADED | NOT LOADED
 loops | UNCLEAR | UNCLEAR | UNCLEAR
-lpres | UNCLEAR | UNCLEAR | UNCLEAR
+lpres | PASS | PASS | PASS
 modisom | PASS | PASS | PASS
 normalizinterface | PASS | PASS | PASS
 nq | PASS | PASS | PASS
@@ -194,6 +198,6 @@ toric | PASS | PASS | PASS
 unipot | PASS | PASS | 3 DIFFS
 unitlib | PASS | PASS | PASS
 utils | PASS | PASS | PASS
-wedderga | CRASH | CRASH | CRASH
+wedderga | 3 DIFFS | 13 DIFFS | 3 DIFFS
 xmod | PASS | PASS | PASS
 xmodalg | PASS | 14 DIFFS | 3 DIFFS
