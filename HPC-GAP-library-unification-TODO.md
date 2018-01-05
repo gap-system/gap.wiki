@@ -43,16 +43,16 @@ Here is a list of all files not synced as of the time this is being written, wit
 - [ ] ringpoly.gi
 - [ ] rwspcgrp.gi
 - [ ] stbcbckt.gi
-- [ ] streams.gd
-- [ ] streams.gi
-- [ ] system.g
-- [ ] tuples.gi
-- [ ] type.g
-- [ ] type1.g
-- [ ] upolyirr.gi
+- [ ] streams.gd: other (`InputTextCustom`, `OutputTextCustom`);
+- [ ] streams.gi: other (`InputTextCustom`, `OutputTextCustom`); caching (`InputTextFileStillOpen`, `OutputTextFileStillOpen` -> could probably use an (atomic) record to unify that)
+- [ ] system.g: other (making `GAPInfo` and its contents atomic/immutable/readonly)
+- [ ] tuples.gi: caching (`DIRECT_PRODUCT_ELEMENT_FAMILIES`)
+- [ ] type.g: caching (`CATS_AND_REPS`)
+- [ ] type1.g: caching (`family!.TYPES`)
+- [ ] upolyirr.gi: caches (`IRR_POLS_OVER_GF_CACHE`)
 - [ ] userpref.g
-- [ ] variable.g
-- [ ] vec8bit.gi: `ConvertToVectorRepNC`
+- [ ] variable.g: other (dealing with `InstallValue` etc.)
+- [ ] vec8bit.gi: `ConvertToVectorRepNC`; caches (`TYPES_VEC8BIT`)
 - [ ] vecmat.gi: `ConvertToVectorRepNC`
 - [ ] vspcrow.gi
 - [ ] wordrep.gi
