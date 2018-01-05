@@ -1,59 +1,59 @@
 This page collects information about the difference between the files in `hpcgap/lib` compared to their `lib` counterparts.
 
-The changes can be grouped into a few categories, depending on the cause of the diff.
+The changes can be grouped into a few categories, depending on the cause of the diff:
 
+1. Caching.  Some files contain diffs due to the use of some kind of "caching" logic. This typically needs to be handled differently in HPC-GAP. Our plan is to address this by introducing a generic "caching" system which can be used by the code, and which then gets different implementations in GAP versus HPC-GAP. For details, see [issue #1889](https://github.com/gap-system/gap/issues/1889).
 
-## Caching code
+2. Compressed vectors and matrices. Several diffs are due to the GAP version of some code using `ConvertToVectorRep` or `ConvertToMatrixRep`, which is a no-go for HPC-GAP. Here, the long-term plan is to also avoid these in-place conversion also on the GAP side, possibly as byproduct of the "MatrixObj" project. In the short term, sometimes `ImmutableMatrix` and `ImmutableVector` can be used to unify the code (but beware about performance regression, or of accidentally making things immutable which shouldn't be). It would also help if `CopyToVectorRep` was also available in GAP (and if it was less annoying to use, i.e., if it did not force the callers to restrict the input value `q` manually). See also PR [#141](https://github.com/gap-system/gap/issues/141).
 
-The following files contain diffs due to the use of some kind of "caching" logic. This typically needs to be handled differently in HPC-GAP. Our plan is to address this by introducing a generic "caching" system which can be used by the code, and which then gets different implementations in GAP versus HPC-GAP (see also the short not on this under [[Unifying GAP4 and HPC GAP]]).
+3. Others. There are various other minor issues code can have.
 
-Note that I lump some quite different things together here: Both "transient" caches for things we could potentially throw away if, say, memory was getting tight; and on the other hand data structures that record things that must stay around indefinitely (or perhaps until all objects referencing certain objects or information are gone). Example for the former: `Bernoulli2` stores Bernoulli that were already computed.. Example for the latter: `CATEGORIES_COLLECTIONS`, which stores a map from filters to its "collections category".
+Here is a list of all files not synced as of the time this is being written, with a brief note on each what kind of diffs there are.
 
-* [ ] algsc.gi: `QuaternionAlgebraData`
-* [ ] basis.{gd,gi}: `NiceBasisFiltersInfo` 
-* [ ] coll.{gd,gi}: `CATEGORIES_COLLECTIONS`, `SUBSET_MAINTAINED_INFO`, `ISOMORPHISM_MAINTAINED_INFO`, `FACTOR_MAINTAINED_INFO`
-* [ ] combinat.gi: `Bernoulli2`
-* [ ] ffe.g: `TYPE_FFE`, `TYPE_FFE0`
-* [ ] ffe.{gd,gi}: `GALOIS_FIELDS`, `FAMS_FFE_LARGE`, `GFCACHE`
-* [ ] filter.g: 
-* [ ] fldabnum.{gd,gi}: `CYCLOTOMIC_FIELDS`, `ABELIAN_NUMBER_FIELDS`, ...
-* [ ] integer.gi: `Primes2`, `ProbablePrimes2`
-* [ ] mgmfree.gi: `SHIFTED_CATALAN`
-* [ ] numtheor.gi `PrimeResiduesCache` (actually, this one is currently not being written to, but it clearly fits into the same pattern as e.g. `SHIFTED_CATALAN`)
-* [ ] pcgsperm.gi: `CYCLICACHE`
-* [ ] polyrat.gi: `APPROXROOTS`
-* [ ] primality.gi: `PrimesProofs`, `Primes2`, `ProbablePrimes2`
-* [ ] upolyirr.gi: `IRR_POLS_OVER_GF_CACHE`
-* [ ] zmodnz.gi: `Z_MOD_NZ`
-* [ ] ...
-
-## Matrix / vector code
-
-The following files contain diffs because their GAP versions use `ConvertToVectorRep` or `ConvertToMatrixRep` or something related. This needs to be changed for HPC-GAP. Here, the plan is to also change this on the GAP side, possibly as byproduct of the "MatrixObj" project. In the meantime, it would already help if e.g. `CopyToVectorRep` was also available in GAP (and if it was less annoying to use, i.e. if it did not force the callers to restrict the input value `q` manually). See also PR [#141](https://github.com/gap-system/gap/issues/141).
-
-* [x] algfld.gi
-* [x] claspcgs.gi
-* [x] grpfp.gi
-* [x] grppccom.gi
-* [ ] grppcext.gi
-* [x] grppcint.gi
-* [x] grppcnrm.gi
-* [x] meatauto.gi
-* [x] meataxe.gi
-* [x] modulrow.gi
-* [x] onecohom.gi
-* [x] oprt.gi -- here, having an `ImmutableVector` pendant to `ImmutableMatrix` would help
-* [x] polyfinf.gi -- use `ImmutableVector`, PR [#1409](https://github.com/gap-system/gap/issues/1409)
-* [ ] vec8bit.gi
-* [ ] vecmat.gi
-* [ ] vspcrow.gi -- use `ImmutableVector`
-* [ ] ...
-
-## Others
-
-* [ ] cmdleditx.g
-* [ ] galois.gi: accesses `TRANSSHAPEFREQS` and other parts of the transgrp library/package, and use `atomic` for that 
-* [ ] helpbase.gi, helpdef.gi: use custom `HELP_REGION` -- this also requires changes to GAPDoc. Can we hide this under some kind of abstraction layer?
-* [ ] info.gi: uses `InfoData` a lot
-* [ ] vecmat.gi
-* [ ] ...
+- [ ] algsc.gi: caches (`QuaternionAlgebraData`)
+- [ ] basis.gd: `NiceBasisFiltersInfo`
+- [ ] basis.gi: `NiceBasisFiltersInfo`
+- [ ] cmdleditx.g: other (uses a `CommandLineRegion`)
+- [ ] coll.gd: caches (`CATEGORIES_COLLECTIONS`)
+- [ ] coll.gi: caches (`CATEGORIES_COLLECTIONS`)
+- [ ] error.g: other
+- [ ] ffe.gi: caches
+- [ ] ffeconway.gi: caches
+- [ ] filter.g: caches (`FILTERS`, `IMPLICATIONS`, ...)
+- [ ] filter.gi: caches (`FILTERS`)
+- [ ] fldabnum.gi: caches (`ABELIAN_NUMBER_FIELDS`)
+- [ ] helpbase.gi: use custom `HELP_REGION` -- this also requires changes to GAPDoc. Can we hide this under some kind of abstraction layer?
+- [ ] helpdef.gi: same as helpbase.gi
+- [ ] integer.gi: caches (`Primes2`, `ProbablePrimes2`; see also primality.gi)
+- [ ] mapping.gi: caches (`FamiliesOfGeneralMappingsAndRanges`)
+- [ ] modulrow.gi: `ConvertToVectorRep`
+- [ ] object.gd: other, e.g. `IsInternallyMutable`
+- [ ] object.gi: other: access to `INFO_FILTERS` -> could perhaps become an `AtomicList`?
+- [ ] oper.g: caches?
+- [ ] oper1.g: caches?
+- [ ] package.gi: other
+- [ ] pcgsperm.gi: caches (`CYCLICACHE`, `FamiliesOfGeneralMappingsAndRanges`)
+- [ ] polyconw.gi: caches
+- [ ] polyrat.gi: caches (`APPROXROOTS`)
+- [ ] primality.gi: caches (`Primes2`, `ProbablePrimes2`; see also integer.gi)
+- [ ] profile.g:
+- [ ] random.g
+- [ ] ratfun.gi
+- [ ] ratfun1.gi
+- [ ] ringpoly.gi
+- [ ] rwspcgrp.gi
+- [ ] stbcbckt.gi
+- [ ] streams.gd
+- [ ] streams.gi
+- [ ] system.g
+- [ ] tuples.gi
+- [ ] type.g
+- [ ] type1.g
+- [ ] upolyirr.gi
+- [ ] userpref.g
+- [ ] variable.g
+- [ ] vec8bit.gi: `ConvertToVectorRepNC`
+- [ ] vecmat.gi: `ConvertToVectorRepNC`
+- [ ] vspcrow.gi
+- [ ] wordrep.gi
+- [ ] zmodnz.gi: caches
