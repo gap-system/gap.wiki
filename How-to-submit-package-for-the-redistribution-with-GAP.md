@@ -1,6 +1,6 @@
 To submit the package for the redistribution with GAP:
 
-* Look at checklist for package authors, currently in the Example package's manual [here](http://www.gap-system.org/Manuals/pkg/example/doc/chapA.html#X84619DEB8161417E)
+* Look at checklist for package authors, currently in the Example package's manual [here](http://www.gap-system.org/Manuals/pkg/example/doc/chapA.html#X84619DEB8161417E). In particular, please provide a short (no longer than several minutes) test specified in the `PackageInfo.g` file to allow automated testing that the package works.
 
 * Validate the  `PackageInfo.g` file of the package using the function [`ValidatePackageInfo`](https://www.gap-system.org/Manuals/doc/ref/chap76.html#X79767C2482FF6F55).
 
