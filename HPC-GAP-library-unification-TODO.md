@@ -26,7 +26,7 @@ Here is a list of all files not synced as of the time this is being written, wit
 - [x] helpdef.gi: same as helpbase.gi
 - [ ] integer.gi: caches (`Primes2`, `ProbablePrimes2`; see also primality.gi)
 - [ ] mapping.gi: caches (`FamiliesOfGeneralMappingsAndRanges`)
-- [ ] modulrow.gi: `ConvertToVectorRep`
+- [x] modulrow.gi: `ConvertToVectorRep`
 - [ ] object.gd: other, e.g. `IsInternallyMutable`
 - [ ] object.gi: other: access to `INFO_FILTERS` -> could perhaps become an `AtomicList`?
 - [ ] oper.g: caches?
@@ -54,6 +54,6 @@ Here is a list of all files not synced as of the time this is being written, wit
 - [ ] variable.g: other (dealing with `InstallValue` etc.)
 - [ ] vec8bit.gi: `ConvertToVectorRepNC`; caches (`TYPES_VEC8BIT`)
 - [ ] vecmat.gi: `ConvertToVectorRepNC`
-- [ ] vspcrow.gi
+- [x] vspcrow.gi
 - [ ] wordrep.gi
 - [ ] zmodnz.gi: caches
