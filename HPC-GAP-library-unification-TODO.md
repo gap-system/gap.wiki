@@ -28,9 +28,9 @@ Here is a list of all files not synced as of the time this is being written, wit
 - [ ] mapping.gi: caches (`FamiliesOfGeneralMappingsAndRanges`)
 - [x] modulrow.gi: `ConvertToVectorRep`
 - [ ] object.gd: other, e.g. `IsInternallyMutable`
-- [ ] object.gi: other: access to `INFO_FILTERS` -> could perhaps become an `AtomicList`?
+- [x] object.gi: other: access to `INFO_FILTERS` -> could perhaps become an `AtomicList`?
 - [ ] oper.g: caches?
-- [ ] oper1.g: caches?
+- [x] oper1.g: caches?
 - [ ] package.gi: other
 - [ ] pcgsperm.gi: caches (`CYCLICACHE`, `FamiliesOfGeneralMappingsAndRanges`)
 - [ ] polyconw.gi: caches
@@ -48,7 +48,7 @@ Here is a list of all files not synced as of the time this is being written, wit
 - [ ] system.g: other (making `GAPInfo` and its contents atomic/immutable/readonly)
 - [ ] tuples.gi: caching (`DIRECT_PRODUCT_ELEMENT_FAMILIES`)
 - [ ] type.g: caching (`CATS_AND_REPS`)
-- [ ] type1.g: caching (`family!.TYPES`)
+- [x] type1.g: caching (`family!.TYPES`)
 - [ ] upolyirr.gi: caches (`IRR_POLS_OVER_GF_CACHE`)
 - [ ] userpref.g
 - [ ] variable.g: other (dealing with `InstallValue` etc.)
