@@ -19,7 +19,7 @@ Here is a list of all files not synced as of the time this is being written, wit
 - [ ] error.g: other
 - [ ] ffe.gi: caches
 - [ ] ffeconway.gi: caches
-- [ ] filter.g: caches (`FILTERS`, `IMPLICATIONS`, ...)
+- [x] filter.g: caches (`FILTERS`, `IMPLICATIONS`, ...)
 - [ ] filter.gi: caches (`FILTERS`)
 - [ ] fldabnum.gi: caches (`ABELIAN_NUMBER_FIELDS`)
 - [ ] helpbase.gi: use custom `HELP_REGION` -- this also requires changes to GAPDoc. Can we hide this under some kind of abstraction layer?
@@ -29,7 +29,7 @@ Here is a list of all files not synced as of the time this is being written, wit
 - [x] modulrow.gi: `ConvertToVectorRep`
 - [ ] object.gd: other, e.g. `IsInternallyMutable`
 - [x] object.gi: other: access to `INFO_FILTERS` -> could perhaps become an `AtomicList`?
-- [ ] oper.g: caches?
+- [x] oper.g: caches?
 - [x] oper1.g: caches?
 - [ ] package.gi: other
 - [ ] pcgsperm.gi: caches (`CYCLICACHE`, `FamiliesOfGeneralMappingsAndRanges`)
@@ -47,7 +47,7 @@ Here is a list of all files not synced as of the time this is being written, wit
 - [ ] streams.gi: other (`InputTextCustom`, `OutputTextCustom`); caching (`InputTextFileStillOpen`, `OutputTextFileStillOpen` -> could probably use an (atomic) record to unify that)
 - [ ] system.g: other (making `GAPInfo` and its contents atomic/immutable/readonly)
 - [ ] tuples.gi: caching (`DIRECT_PRODUCT_ELEMENT_FAMILIES`)
-- [ ] type.g: caching (`CATS_AND_REPS`)
+- [x] type.g: caching (`CATS_AND_REPS`)
 - [x] type1.g: caching (`family!.TYPES`)
 - [ ] upolyirr.gi: caches (`IRR_POLS_OVER_GF_CACHE`)
 - [ ] userpref.g
