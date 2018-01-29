@@ -5,9 +5,9 @@
 * General stuff
   * [[Developer resources]]
   * [[Building main GAP manuals]]
-  * [[Release notes for GAP 4.8]]
-  * [[Release notes for GAP 4.9]]
-  * [[Release notes for GAP 4.10]]
+  * [[GAP 4.8 release notes]]
+  * [[GAP 4.9 release notes]]
+  * [[GAP 4.10 release notes]]
   * [[Package updates status]]
   * [[Operation "Fix Method Dispatch On Lists"]]
 
