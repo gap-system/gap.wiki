@@ -1,0 +1,1 @@
+This is a page to collect most important changes to appear in GAP 4.10
