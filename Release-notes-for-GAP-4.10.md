@@ -20,3 +20,4 @@ https://github.com/gap-system/gap/pulls?utf8=%E2%9C%93&q=is%3Apr+-label%3A%22not
 
 # Other fixed bugs:
 
+# Removed or obsolete functionality
