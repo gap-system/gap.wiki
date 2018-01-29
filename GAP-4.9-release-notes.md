@@ -131,9 +131,7 @@
 * [#2021](https://github.com/gap-system/gap/pull/2021) Method for PositionsProperty on non-dense Lists
 * [#2037](https://github.com/gap-system/gap/pull/2037) Provide TrivialGroupCons for IsFpGroup
 * [#2098](https://github.com/gap-system/gap/pull/2098) ObjectifyWithAttributes: return the new object
-
 * groups that already have a generating set of size 2
-* ...
 * Countless other tweaks, improvements, fixes were applied to the GAP library, kernel and manual
 * Improved GAP testing infrastructure, extended GAP test suite, and increased code coverage
 
@@ -225,7 +223,6 @@
       and several corner cases, e.g. `QuotientMod(0,0,m)` now work correctly.
 * [#2056](https://github.com/gap-system/gap/pull/2056) Fix PositionProperty with from < 1
 * [#2058](https://github.com/gap-system/gap/pull/2058) Fix inefficiency when dealing with certain algebra modules
-* ...
 
 ## Removed or obsolete functionality
 * [#512](https://github.com/gap-system/gap/pull/512) Make SetUserPreferences obsolete
