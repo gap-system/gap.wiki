@@ -4,6 +4,7 @@ This is a page to collect most important changes planned to appear in GAP 4.10.
 
 # Improved and extended functionality:
 * [#2086](https://github.com/gap-system/gap/pull/2086) Speed up GcdInt, PValuation, SmallestRootInt, IsPrimePowerInt
+* [#2091](https://github.com/gap-system/gap/pull/2091) Refactor DeclareAttribute and NewAttribute 
 
 # Fixed bugs that could lead to crashes:
 
