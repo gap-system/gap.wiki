@@ -7,6 +7,7 @@ https://github.com/gap-system/gap/pulls?utf8=%E2%9C%93&q=is%3Apr+-label%3A%22not
 
 # Improved and extended functionality:
 * [#2041](https://github.com/gap-system/gap/pull/2041) Teach FrattiniSubgroup methods to check for solvability 
+* [#2053](https://github.com/gap-system/gap/pull/2053) Compute modular inverses of integers faster
 * [#2086](https://github.com/gap-system/gap/pull/2086) Speed up GcdInt, PValuation, SmallestRootInt, IsPrimePowerInt
 * [#2091](https://github.com/gap-system/gap/pull/2091) Refactor DeclareAttribute and NewAttribute 
 
