@@ -101,7 +101,6 @@ To check if there are new pull requests that have to be added to these release n
 * [#1163](https://github.com/gap-system/gap/pull/1163) Remove Itanium support
 * [#1314](https://github.com/gap-system/gap/pull/1314) Adding two strings now shows a more helpful error
 * [#1331](https://github.com/gap-system/gap/pull/1331) Replace RecFields by RecNames, mark it as obsolete
-* [#1333](https://github.com/gap-system/gap/pull/1333) Add MakeImm and Imm
 * [#1334](https://github.com/gap-system/gap/pull/1334) Suppress 'Unbound global variable' warning in `IsBound`
 * [#1363](https://github.com/gap-system/gap/pull/1363) Increase warning level for Conway polynomial
 * [#1390](https://github.com/gap-system/gap/pull/1390) Performance improvements to maximal and intermediate subgroups, fix of RepresentativeAction
