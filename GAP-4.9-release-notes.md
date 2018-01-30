@@ -226,6 +226,7 @@ To check if there are new pull requests that have to be added to these release n
       and several corner cases, e.g. `QuotientMod(0,0,m)` now work correctly.
 * [#2056](https://github.com/gap-system/gap/pull/2056) Fix PositionProperty with from < 1
 * [#2058](https://github.com/gap-system/gap/pull/2058) Fix inefficiency when dealing with certain algebra modules
+* [#2064](https://github.com/gap-system/gap/pull/2064) Restrict capacity of plain lists to 2^28 in 32-bit and 2^60 in 64-bit builds
 
 ## Removed or obsolete functionality
 * [#512](https://github.com/gap-system/gap/pull/512) Make SetUserPreferences obsolete
