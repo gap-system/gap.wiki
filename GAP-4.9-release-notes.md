@@ -101,7 +101,6 @@ To check if there are new pull requests that have to be added to these release n
 * [#1192](https://github.com/gap-system/gap/pull/1192), [#1265](https://github.com/gap-system/gap/pull/1265), [#1421](https://github.com/gap-system/gap/pull/1421), [#1448](https://github.com/gap-system/gap/pull/1448) Remove command line options `-c`, `-U`, `-i` and `-X`, add `--quitonbreak`
 * [#1163](https://github.com/gap-system/gap/pull/1163) Remove Itanium support
 * [#1314](https://github.com/gap-system/gap/pull/1314) Adding two strings now shows a more helpful error
-* [#1331](https://github.com/gap-system/gap/pull/1331) Replace `RecFields` by `RecNames`, mark it as obsolete
 * [#1334](https://github.com/gap-system/gap/pull/1334) Suppress 'Unbound global variable' warning in `IsBound`
 * [#1363](https://github.com/gap-system/gap/pull/1363) Increase warning level for Conway polynomial
 * [#1390](https://github.com/gap-system/gap/pull/1390) Performance improvements to maximal and intermediate subgroups, fix of `RepresentativeAction`
@@ -230,6 +229,7 @@ To check if there are new pull requests that have to be added to these release n
 * [#1113](https://github.com/gap-system/gap/pull/1113) Remove unused and undocumented `Randomizer` and `CheapRandomizer`
 * [#1305](https://github.com/gap-system/gap/pull/1305) Remove `install-tools.sh` script and documentation mentioning it
 * [#1324](https://github.com/gap-system/gap/pull/1324) Withdraw `CallWithTimeout` and `CallWithTimeoutList`
+* [#1331](https://github.com/gap-system/gap/pull/1331) Make `RecFields` obsolete (use `RecNames` instead)
 * [#1374](https://github.com/gap-system/gap/pull/1374) Remove undocumented `SuPeRfail` and `READ_COMMAND`
 * [#1765](https://github.com/gap-system/gap/pull/1765) Remove unused oldmatint.gi (old methods for functions that compute Hermite and Smith normal forms of integer matrices)
 * [#1852](https://github.com/gap-system/gap/pull/1852) Make `TRANSDEGREES` obsolete
