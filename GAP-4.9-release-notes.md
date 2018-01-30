@@ -7,17 +7,24 @@ To check if there are new pull requests that have to be added to these release n
 ## Major changes
 
 * Merged HPC-GAP into GAP. For details, please refer to the HPC-GAP section at the end of these release notes.
+
 * GAP has a new build system, which resolves many quirks and issues with the old system, and will be easier to maintain.
   For regular users, the usual `./configure && make` should work fine as before. If you are interested in technical details
   on the new build system, take a look at `README.buildsys.md`.
-* [#484](https://github.com/gap-system/gap/pull/484) Moved the guidelines for developing GAP packages from the Example package to the reference manual
-* [#490](https://github.com/gap-system/gap/pull/490) Add multiple argument lambda functions: You can now write `{a,b} -> a+b` as a shorthand for `function(a,b) return a+b; end`.
-   For details, see TODO:sectionXYZ of the GAP reference manual.
-* [#1650](https://github.com/gap-system/gap/pull/1650), [#1714](https://github.com/gap-system/gap/pull/1714): Split the small/prim/trans group libraries into three separate packages [PrimgGrp](http://gap-packages.github.io/primgrp/), [SmallGrp](https://gap-packages.github.io/smallgrp/) and [TransGrp](http://www.math.colostate.edu/~hulpke/transgrp/). For backwards compatibility, these are required packages in GAP 4.9 (i.e., GAP will not start without them). We plan to change this for GAP 4.10, once all packages which currently implicitly rely on these new packages had time to add explicit dependencies on them.
-* Removed our old home-grown big integer code, and instead always use the GMP based big integer code. This also means that the GMP library now is a required dependency, not just an optional one.
-* [#609](https://github.com/gap-system/gap/pull/609) The performance of GAP's sorting functions (such as `Sort`, `SortParallel`, ...) has been substantially improved. As a side effect, the result of sorting lists with equal entries may produce different answers compared to previous GAP versions. If you would like to make your code independant of the exact employed sorting algorithm, you can use the newly added `StableSort`, `StableSortBy` and `StableSortParallel`.
 
-* A number of improvements have been made to `Random`. These may lead to different sequences of numbers being created. Many more `Random` method (and other `RandomXYZ` operations) now optionally take an explicit `RandomSource` as first argument:
+* The guidelines for developing GAP packages where moved from the Example package to TODO:link-to-sectionXYZ of the GAP reference manual (TODO: still need link to [#484](https://github.com/gap-system/gap/pull/484)  ???)
+
+* In addition to supporting single argument lamdba functions like `a -> a+1`, GAP now supports lambdas with fewer or more than one argument, or even an arbitrary number. E.g. `{a,b} -> a+b` is a shorthand for `function(a,b) return a+b; end`. For details, see TODO:link-to-sectionXYZ of the GAP reference manual. (For technical details, e.g. why we did not choose the syntax `(a,b) -> a+b`, see [#490](https://github.com/gap-system/gap/pull/490))
+
+* Function calls, list accesses and records now can be nested. For example, you can now write `y := f().x;` (essentially equivalent to `y := f();; y := y.x;`), which previously would have resulted in an error (see [#457](https://github.com/gap-system/gap/issues/457) and [#462](https://github.com/gap-system/gap/pull/462))
+
+* The libraries of small, primitive and transitive groups which previously were an integral part of GAP were split into three separate packages [PrimgGrp](http://gap-packages.github.io/primgrp/), [SmallGrp](https://gap-packages.github.io/smallgrp/) and [TransGrp](http://www.math.colostate.edu/~hulpke/transgrp/). For backwards compatibility, these are required packages in GAP 4.9 (i.e., GAP will not start without them). We plan to change this for GAP 4.10, once all packages which currently implicitly rely on these new packages had time to add explicit dependencies on them. (TODO: still need to link to [#1650](https://github.com/gap-system/gap/pull/1650), [#1714](https://github.com/gap-system/gap/pull/1714) ???)
+
+* The performance of GAP's sorting functions (such as `Sort`, `SortParallel`, ...) has been substantially improved, in some examples by more than a factor of four (as a silly example, compare the timing for `Sort([1..100000000] * 0);`). As a side effect, the result of sorting lists with equal entries may produce different answers compared to previous GAP versions. If you would like to make your code independant of the exact employed sorting algorithm, you can use the newly added `StableSort`, `StableSortBy` and `StableSortParallel`. (For some technical details, see [#609](https://github.com/gap-system/gap/pull/609))
+
+* We removed our old home-grown big integer code, and instead always use the GMP based big integer code. This means that the GMP library now is a required dependency, not just an optional one.
+
+* A number of improvements have been made to `Random`. These may lead to different sequences of numbers being created. On the up side, many more `Random` methods (and other `RandomXYZ` operations) now optionally take an explicit `RandomSource` as first argument (but not yet all: help with this is welcome). Some relevant pull requests:
     * [#1165](https://github.com/gap-system/gap/pull/1165) Allow creating random permutations using a random source
     * [#1168](https://github.com/gap-system/gap/pull/1168) let more `Random` methods use an alternative source
     * [#810](https://github.com/gap-system/gap/pull/810) Help `Random` methods to use `RandomSource`
@@ -34,11 +41,9 @@ To check if there are new pull requests that have to be added to these release n
     * [#1808](https://github.com/gap-system/gap/pull/1808) Allow profiling of memory usage
     * [#1913](https://github.com/gap-system/gap/pull/1913) Remove profiling limit on files with <= 2^16 lines
 
-* [#469](https://github.com/gap-system/gap/pull/469), [#755](https://github.com/gap-system/gap/pull/755), [#1058](https://github.com/gap-system/gap/pull/1058), ...: In many cases GAP now outputs the filename and location of functions in helpful places, e.g. in backtraces or when displaying compiled functions. We also try to always use the format `FILENAME:LINE`, which various utilities already know how to parse (e.g. in iTerm2, cmd-clicking on such a string can be configured to open an editor for the file at the indicated line).
+* In many cases GAP now outputs the filename and location of functions in helpful places, e.g. in backtraces or when displaying compiled functions. We also try to always use the format `FILENAME:LINE`, which various utilities already know how to parse (e.g. in iTerm2, cmd-clicking on such a string can be configured to open an editor for the file at the indicated line). For some technical details, see [#469](https://github.com/gap-system/gap/pull/469), [#755](https://github.com/gap-system/gap/pull/755), [#1058](https://github.com/gap-system/gap/pull/1058).
 
-* [#462](https://github.com/gap-system/gap/pull/462) GAP now allows function calls, list accesses and records to be nested, for example `f().x`
-
-* [#1682](https://github.com/gap-system/gap/pull/1682), [#1770](https://github.com/gap-system/gap/pull/1770) GAP now supports constant variables, whose value cannot change anymore during runtime; code using such constants can then be slightly optimized by GAP. E.g. if `foo` is turned into a constant variable bound to the value `false`, then GAP can optimize away `if foo then ... fi;` blocks completely away. For details, see TODO:sectionXYZ of the GAP reference manual.
+* [#1682](https://github.com/gap-system/gap/pull/1682), [#1770](https://github.com/gap-system/gap/pull/1770) GAP now supports constant variables, whose value cannot change anymore during runtime; code using such constants can then be slightly optimized by GAP. E.g. if `foo` is turned into a constant variable bound to the value `false`, then GAP can optimize away `if foo then ... fi;` blocks completely away. For details, see TODO:link-to-sectionXYZ of the GAP reference manual.
 
 ## Other changes
 
