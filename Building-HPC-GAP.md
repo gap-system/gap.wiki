@@ -37,3 +37,6 @@ TODO:
 ## Building packages for use with HPC-GAP
 
 Some of the GAP packages may run well in the main execution thread, but can not be used from other threads. For now, only the IO and orb packages are known to be somewhat compatible with HPC-GAP.
+
+# Troubleshooting
+If any of the above instructions do not work or are in any way unclear, please contact [ssiccha](https://github.com/ssiccha) via [email](mailto:sergio.siccha@gmail.com).
