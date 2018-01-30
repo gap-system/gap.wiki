@@ -1,6 +1,6 @@
 # GAP 4.9 release notes
 
-This is a page to collect most important changes planned to appear in GAP 4.9. 
+This is a page to collect most important changes planned to appear in GAP 4.9.
 
 To check if there are new pull requests that have to be added to these release notes, use the following query: [`is:pr -label:"not for release notes" -label:"added to release notes" is:closed merged:>=2017-12-01 is:merged  base:stable-4.9`](https://github.com/gap-system/gap/pulls?utf8=%E2%9C%93&q=is%3Apr+-label%3A%22not+for+release+notes%22+-label%3A%22added+to+release+notes%22+is%3Aclosed+merged%3A%3E%3D2017-12-01+is%3Amerged++base%3Astable-4.9). For each pull request there, decide what to do with it: if it should be mentioned in these release notes, then add it in the appropriate place below, and afterwards give it the "added to release notes" label. Otherwise, add the "not for release notes" label. In either case, it will be removed from the list shown by the query.
 
@@ -48,15 +48,14 @@ To check if there are new pull requests that have to be added to these release n
 
 ## Other changes
 
-* [#379](https://github.com/gap-system/gap/pull/379) Enhance `DirectFactorsOfGroup` for faster `StructureDescription` by rewriting the core algorithm to work for infinite abelian groups, as well. Further, it became faster by quickly finding abelian direct factors and recognizing several cases where the group is direct indecomposable.
+* [#379](https://github.com/gap-system/gap/pull/379), [#763](https://github.com/gap-system/gap/pull/763), [#985](https://github.com/gap-system/gap/pull/985) Enhance `StructureDescription` with a major rewrite, enhancing `DirectFactorsOfGroup` and adding `SemidirectDecompositions`; the core algorithm now also works for infinite abelian groups,. Further, it became faster by quickly finding abelian direct factors and recognizing several cases where the group is direct indecomposable.
 * [#400](https://github.com/gap-system/gap/pull/400) Mark `FittingSubgroup` and `FrattiniSubgroup` as nilpotent
 * [#402](https://github.com/gap-system/gap/pull/402) Add method for `Socle` for finite nilpotent groups
 * [#438](https://github.com/gap-system/gap/pull/438), [#880](https://github.com/gap-system/gap/pull/880), [#882](https://github.com/gap-system/gap/pull/882): The `ViewString` and `String` methods for various inverse semigroups and monoids are changed
-* [#439](https://github.com/gap-system/gap/pull/439) Enhancements: Matrix group products, Performance Improvements, RootFFE
 * [#442](https://github.com/gap-system/gap/pull/442) Enhance some nilpotent and p-group attributes
 * [#444](https://github.com/gap-system/gap/pull/444) Improve `Union` for a list with many ranges
 * [#447](https://github.com/gap-system/gap/pull/447) Add `UserHomeExpand`, a function to expand '~' in filenames.
-* [#460](https://github.com/gap-system/gap/pull/460) Extra hint in "No Method Found" if one of the arguments is 'fail' 
+* [#460](https://github.com/gap-system/gap/pull/460) Extra hint in "No Method Found" if one of the arguments is 'fail'
 * [#469](https://github.com/gap-system/gap/pull/469) Change syntax errors/warnings to use FILE:LINE format
 * [#529](https://github.com/gap-system/gap/pull/529) Tell Sylow subgroups of natural An or Sn their size when we make them
 * [#535](https://github.com/gap-system/gap/pull/535) Some small enhancements on Sylow and Hall subgroup computations, mostly for nilpotent groups.
@@ -71,7 +70,6 @@ To check if there are new pull requests that have to be added to these release n
 * [#720](https://github.com/gap-system/gap/pull/720) and [#1027](https://github.com/gap-system/gap/pull/1027): Various speed improvements to polynomial factorization and the GAP meataxe
 * [#727](https://github.com/gap-system/gap/pull/727) and [#732](https://github.com/gap-system/gap/pull/732): The code and documentation for transformations is improved and corrected in many instances
 * [#761](https://github.com/gap-system/gap/pull/761) ENHANCE: RootFFE as 3-argument function with field first.
-* [#763](https://github.com/gap-system/gap/pull/763) Add SemidirectDecompositions and enhance/change StructureDescription
 * [#777](https://github.com/gap-system/gap/pull/777) `Permanent` is changed from a global function to an attribute
 * [#824](https://github.com/gap-system/gap/pull/824) Add `CallListFuncWrap`, which wraps return value to allow distinguishing between functions which return and functions which don't.
 * [#835](https://github.com/gap-system/gap/pull/835) allow repeated use of same DeclareSynonym call
@@ -87,6 +85,7 @@ To check if there are new pull requests that have to be added to these release n
 * [#952](https://github.com/gap-system/gap/pull/952) Add `LowercaseChar`/`UppercaseChar`, document and add tests
 * [#956](https://github.com/gap-system/gap/pull/956) Add `PositionMaximum` and `PositionMinimum`
 * [#960](https://github.com/gap-system/gap/pull/960) Switching default command history length from infinity to 1000
+* [#961](https://github.com/gap-system/gap/pull/961) Allow conversion of `-infinity` to float via `NewFloat` and `MakeFloat`
 * [#986](https://github.com/gap-system/gap/pull/986) ENHANCE: Option `NoPrecomputedData` to avoid use of data libraries
 * [#1026](https://github.com/gap-system/gap/pull/1026) Improve zmodnz code
 * [#1033](https://github.com/gap-system/gap/pull/1033) enable large file / inode support
@@ -98,6 +97,7 @@ To check if there are new pull requests that have to be added to these release n
 * [#1066](https://github.com/gap-system/gap/pull/1066) Enhance `HasXXFactorGroup`
 * [#1072](https://github.com/gap-system/gap/pull/1072) Remove GAP4stones from tests
 * [#1112](https://github.com/gap-system/gap/pull/1112) `AsMonoid` and `AsSemigroup` are now operations, and various bugs were resolved related to isomorphisms of semigroups and monoids
+* [#1116](https://github.com/gap-system/gap/pull/1116) Mark isomorphisms between trivial groups as bijective
 * [#1141](https://github.com/gap-system/gap/pull/1141) Speed up `RootMod` and `RootsMod` for moduli with large prime factors; also add `IS_PROBAB_PRIME_INT` kernel function
 * [#1144](https://github.com/gap-system/gap/pull/1144) The search for the documentation of system setters and testers now returns corresponding attributes and properties
 * [#1192](https://github.com/gap-system/gap/pull/1192), [#1265](https://github.com/gap-system/gap/pull/1265), [#1421](https://github.com/gap-system/gap/pull/1421), [#1448](https://github.com/gap-system/gap/pull/1448) Remove command line options `-c`, `-U`, `-i` and `-X`, add `--quitonbreak`
@@ -123,15 +123,15 @@ To check if there are new pull requests that have to be added to these release n
 * [#1665](https://github.com/gap-system/gap/pull/1665) New 'AlgebraicExtensionNC' operation.
 * [#1657](https://github.com/gap-system/gap/pull/1657) Add `NumberColumns` and `NumberRows` to `MatrixObj` interface
 * [#1755](https://github.com/gap-system/gap/pull/1755) `MinimalGeneratingSet` returns an answer for non-cyclic
-* [#1762](https://github.com/gap-system/gap/pull/1762) Add GetWithDefault 
+* [#1762](https://github.com/gap-system/gap/pull/1762) Add GetWithDefault
 * [#1770](https://github.com/gap-system/gap/pull/1770) Improve performance of Info, and add BindConstant
 * [#1773](https://github.com/gap-system/gap/pull/1773) Fast method for ElmsBlist when positions are a range with increment 1
-* [#1831](https://github.com/gap-system/gap/pull/1831) Make permutations remember their inverses 
+* [#1831](https://github.com/gap-system/gap/pull/1831) Make permutations remember their inverses
 * [#1874](https://github.com/gap-system/gap/pull/1874) Add invariant forms for GU(1,q) and SU(1,q)
-* Speeded up some functions for integer arithmetics by providing their kernel implementations: 
+* Speeded up some functions for integer arithmetics by providing their kernel implementations:
     * [#1969](https://github.com/gap-system/gap/pull/1969) Add kernel implementation FACTORIAL_INT of Factorial
-    * [#1921](https://github.com/gap-system/gap/pull/1921) Add kernel implementation of Binomial() 
-    * [#2019](https://github.com/gap-system/gap/pull/2019) Introduce kernel-level LCM_INT 
+    * [#1921](https://github.com/gap-system/gap/pull/1921) Add kernel implementation of Binomial()
+    * [#2019](https://github.com/gap-system/gap/pull/2019) Introduce kernel-level LCM_INT
 * [#1990](https://github.com/gap-system/gap/pull/1990) Implement StandardAssociate(Unit) for ZmodnZ, tweak documentation for IsEuclideanRing
 * [#2016](https://github.com/gap-system/gap/pull/2016) Improve float documentation and interface
 * [#2021](https://github.com/gap-system/gap/pull/2021) Method for PositionsProperty on non-dense Lists
@@ -144,101 +144,96 @@ To check if there are new pull requests that have to be added to these release n
 
 ## Bug fixes
 
-* [#433](https://github.com/gap-system/gap/pull/433) Bug fixes in `NormalSubgroups` and `PrintCSV`
-* [#559](https://github.com/gap-system/gap/pull/559) Fix nice monomorphism dispatch for `HallSubgroup`
-* [#581](https://github.com/gap-system/gap/pull/581) Check properly for permutations whose degree would exceed the internal limit. Document the limit.
+* [#433](https://github.com/gap-system/gap/pull/433) Fix bugs in `NormalSubgroups` and `PrintCSV`
+* [#559](https://github.com/gap-system/gap/pull/559) Fix nice monomorphism dispatch for `HallSubgroup` (e.g. fixes `HallSubgroup(GL(3,4), [2,3])`)
+* [#581](https://github.com/gap-system/gap/pull/581) Check for permutations whose degree would exceed the internal limit, and document that limit.
 * [#709](https://github.com/gap-system/gap/pull/709) Fix segfault after quitting from the break loop in certain cases; fixes [#397](https://github.com/gap-system/gap/issues/397)
-* [#711](https://github.com/gap-system/gap/pull/711) Fix rankings for Socle and MinimalNormalSubgroups
-* [#714](https://github.com/gap-system/gap/pull/714) make key and attribute values immutable
+* [#711](https://github.com/gap-system/gap/pull/711) Fix rankings for `Socle` and `MinimalNormalSubgroups`
+* [#714](https://github.com/gap-system/gap/pull/714) Make key and attribute values immutable
 * [#718](https://github.com/gap-system/gap/pull/718) Make `OnTuples([-1], (1,2))` return an error
-* [#719](https://github.com/gap-system/gap/pull/719) fix bug in NewmanInfinityCriterion 
+* [#719](https://github.com/gap-system/gap/pull/719) Fix bug in `NewmanInfinityCriterion` which could corrupt the `PCentralSeries` attribute
 * [#731](https://github.com/gap-system/gap/pull/731) The length of the list returned by `OnSetsPerm` is now properly set
 * [#766](https://github.com/gap-system/gap/pull/766) Fix `Remove` misbehaving when last member of list with gaps in it is removed.
 * [#768](https://github.com/gap-system/gap/pull/768), [#1676](https://github.com/gap-system/gap/pull/1676) Fix bugs in various methods for Rees (0-)matrix semigroups: `IsFinite`, `IsOne`, `Enumerator`, `IsReesMatrixSemigroup`, and `IsReesZeroMatrixSemigroup`
-* [#769](https://github.com/gap-system/gap/pull/769) `IsFullTransformationSemigroup` now works correctly for the full transformation semigroup of degree `0`
+* [#769](https://github.com/gap-system/gap/pull/769) Fix `IsFullTransformationSemigroup` to work correctly for the full transformation semigroup of degree `0`
 * [#782](https://github.com/gap-system/gap/pull/782) Fix printing very large (> 2^28 points) permutations
 * [#854](https://github.com/gap-system/gap/pull/854) Fix `Intersection([])`
-* [#876](https://github.com/gap-system/gap/pull/876) Fix `IsKernelFunction` crashing on some functions
-* [#892](https://github.com/gap-system/gap/pull/892) Fix bug in `IsomorphismFpGroupByGenerators`
-* [#941](https://github.com/gap-system/gap/pull/941) Fix ShortestVector
-* [#948](https://github.com/gap-system/gap/pull/948) Fixed a bug that could cause segfaults for methods involving partial perms
+* [#876](https://github.com/gap-system/gap/pull/876) Fix crash in `IsKernelFunction` for some inputs
+* [#941](https://github.com/gap-system/gap/pull/941) Fix bug in `ShortestVector` which could cause `OrthogonalEmbeddings` to enter a break loop
+* [#948](https://github.com/gap-system/gap/pull/948) Fix crash in some methods involving partial perms
 * [#950](https://github.com/gap-system/gap/pull/950) `FreeMonoid(0)` no longer satisfies `IsGroup`
-* [#961](https://github.com/gap-system/gap/pull/961) Add missing methods for -infinity
-* [#985](https://github.com/gap-system/gap/pull/985) StructureDescriptions fix
-* [#1009](https://github.com/gap-system/gap/pull/1009) Stop arbitrary lists being passed to weak Pointer functions
-* [#1015](https://github.com/gap-system/gap/pull/1015) Quit evaluator if first symbol had syntax error 
-* [#1029](https://github.com/gap-system/gap/pull/1029), [#1059](https://github.com/gap-system/gap/pull/1059), [#1573](https://github.com/gap-system/gap/pull/1573) Fix several bugs and crashes in `Z(p,d)`, e.g. `Z(4,5)`, `Z(6,3)`
-* [#1034](https://github.com/gap-system/gap/pull/1034) Previously, `NrFixedPoints` and `FixedPointsOfPartialPerm`, for a partial perm and a partial perm semigroup, respectively, returned the moved points rather than the fixed points
+* [#1009](https://github.com/gap-system/gap/pull/1009) Fix crash when invoking weak pointer functions on invalid arguments
+* [#1015](https://github.com/gap-system/gap/pull/1015) Fix a bug parsing character constants
+* [#1029](https://github.com/gap-system/gap/pull/1029), [#1059](https://github.com/gap-system/gap/pull/1059), [#1383](https://github.com/gap-system/gap/pull/1383), [#1573](https://github.com/gap-system/gap/pull/1573) Fix several bugs and crashes in `Z(p,d)` for invalid arguments, e.g. `Z(4,5)`, `Z(6,3)`
+* [#1034](https://github.com/gap-system/gap/pull/1034) Fix `NrFixedPoints` and `FixedPointsOfPartialPerm` for a partial perm and a partial perm semigroup (they used to return the moved points rather than the fixed points)
 * [#1035](https://github.com/gap-system/gap/pull/1035) Fix `MeetOfPartialPerms` when given a collection of 1 or 0 partial perms
 * [#1036](https://github.com/gap-system/gap/pull/1036) The behaviour of `AsPartialPerm` for a transformation and a list is corrected
 * [#1038](https://github.com/gap-system/gap/pull/1038) `IsomorphismReesZeroMatrixSemigroup` for a 0-simple semigroup is now defined on the zero of the source and range semigroups
 * [#1039](https://github.com/gap-system/gap/pull/1039) Fix isomorphisms from finitely-presented monoids to finitely-presented semigroups, and allow isomorphisms from semigroups to fp-monoids
-* [#1040](https://github.com/gap-system/gap/pull/1040) Fix incorrect results that could be obtained from `One` for a partial perm semigroup without generators
-* [#1044](https://github.com/gap-system/gap/pull/1044) lib: fix MemoryUsage for positional and component objects
-* [#1096](https://github.com/gap-system/gap/pull/1096) Fix PlainString loosing immutabilty of strings, and fix sort tests
-* [#1116](https://github.com/gap-system/gap/pull/1116) Fix: Isomorphisms of trivial groups are bijective
-* [#1124](https://github.com/gap-system/gap/pull/1124) kernel: fix support for sparc64
+* [#1040](https://github.com/gap-system/gap/pull/1040) Fix `One` for a partial perm semigroup without generators
+* [#1044](https://github.com/gap-system/gap/pull/1044) Fix `MemoryUsage` for positional and component objects
+* [#1096](https://github.com/gap-system/gap/pull/1096) Fix `PlainString` causing immutable strings to become mutable
+* [#1124](https://github.com/gap-system/gap/pull/1124) Restore support for sparc64
 * [#1130](https://github.com/gap-system/gap/pull/1130) Fix a problem with `<` for transformations, which could give incorrect results
-* [#1151](https://github.com/gap-system/gap/pull/1151) Fix crash when comparing recursive data structures
-* [#1247](https://github.com/gap-system/gap/pull/1247) Ensure TrivialGroup(IsPermGroup) has zero generators
-* [#1259](https://github.com/gap-system/gap/pull/1259) Fix issue #1258 (Inconsistent behaviour of IsomorphismFpSemigroup)
+* [#1151](https://github.com/gap-system/gap/pull/1151) Fix crash when comparing recursive data structures such as `[~] = [~]`
+* [#1247](https://github.com/gap-system/gap/pull/1247) Ensure output of `TrivialGroup(IsPermGroup)` has zero generators
+* [#1259](https://github.com/gap-system/gap/pull/1259) Fix for applying the `InverseGeneralMapping` of an `IsomorphismFpSemigroup`
 * [#1294](https://github.com/gap-system/gap/pull/1294) Collection of improvements and fixes
-    * A fix for quotient rings of rings by structure constatnst
+    * A fix for quotient rings of rings by structure constants
     * Generic routine for transformation matrix to rational canonical form
     * Speed improvements to block homomorphisms
     * New routines for conjugates or subgroups with desired containment
     * Performance improvement for conjugacy classes in groups with a huge number of classes, giving significant improvements to:
-        * IntermediateSubgroups (e.g. 7-Sylow subgroup in PSL(7,2)), ascending chain and thus in turn double coset calculations 
+        * IntermediateSubgroups (e.g. 7-Sylow subgroup in PSL(7,2)), ascending chain and thus in turn double coset calculations
           and further routines that rely on it
-* [#1370](https://github.com/gap-system/gap/pull/1370) Fix a bug in `EqFloat` where `false` was sometimes incorrectly returned
-* [#1383](https://github.com/gap-system/gap/pull/1383) kernel: prevent out-of-bound access creating finite fields
-* [#1417](https://github.com/gap-system/gap/pull/1417) Various changes, including fixes for CallFuncList
-* [#1432](https://github.com/gap-system/gap/pull/1432) Better define the result of MappingPermListList
+* [#1370](https://github.com/gap-system/gap/pull/1370) Fix `EqFloat` to return correct results, instead of always returning `false`
+* [#1417](https://github.com/gap-system/gap/pull/1417) Various changes, including fixes for `CallFuncList`
+* [#1432](https://github.com/gap-system/gap/pull/1432) Better define the result of `MappingPermListList`
 * [#1435](https://github.com/gap-system/gap/pull/1435) Check the arguments to `IsInjectiveListTrans` to prevent crashes
-* [#1488](https://github.com/gap-system/gap/pull/1488) Change BlownUpMat to return fail for certain invalid inputs
+* [#1488](https://github.com/gap-system/gap/pull/1488) Change `BlownUpMat` to return fail for certain invalid inputs
 * [#1492](https://github.com/gap-system/gap/pull/1492), [#1771](https://github.com/gap-system/gap/pull/1771) Fixes for creating Green's classes of semigroups
-* [#1504](https://github.com/gap-system/gap/pull/1504) Fix DoImmutableMatrix for finite fields (revised)
+* [#1504](https://github.com/gap-system/gap/pull/1504) Fix `DoImmutableMatrix` for finite fields
 * [#1514](https://github.com/gap-system/gap/pull/1514) Make structural copy handle Blists properly.
 * [#1569](https://github.com/gap-system/gap/pull/1569) Minimal fix for Algebraic Extensions over finite fields of order > 256.
 * [#1669](https://github.com/gap-system/gap/pull/1669) Fix for computing quotients of certain algebra modules
-* [#1672](https://github.com/gap-system/gap/pull/1672) fixed an error in the default method for PositionNot
+* [#1672](https://github.com/gap-system/gap/pull/1672) Fix an error in the default method for `PositionNot`
 * [#1676](https://github.com/gap-system/gap/pull/1676) Improvements to reesmat code and new tests
 * [#1679](https://github.com/gap-system/gap/pull/1679) Fix `CodePcGroup` for the trivial polycyclic group
-* [#1697](https://github.com/gap-system/gap/pull/1697) Fix FroidurePinExtendedAlg for partial perm monoids 
-* [#1701](https://github.com/gap-system/gap/pull/1701) radical of a zero dimensional assoc. algebra
-* [#1716](https://github.com/gap-system/gap/pull/1716) fixed a bug in `RadicalOfAlgebra` which could cause a break loop for some associative algebras
-* [#1753](https://github.com/gap-system/gap/pull/1753) Recursion fix to correctly reset RecursionDepth whenever a longjmp occurs
+* [#1697](https://github.com/gap-system/gap/pull/1697) Fix `FroidurePinExtendedAlg` for partial perm monoids
+* [#1701](https://github.com/gap-system/gap/pull/1701) Fix computing the radical of a zero dimensional associative algebra
+* [#1716](https://github.com/gap-system/gap/pull/1716) Fix a bug in `RadicalOfAlgebra` which could cause a break loop for some associative algebras
+* [#1753](https://github.com/gap-system/gap/pull/1753) Fix a recursion depth trap error when repeatedly calling `Test`
 * [#1754](https://github.com/gap-system/gap/pull/1754) Fix bugs in `PrimePGroup` for direct products of p-groups
-* [#1780](https://github.com/gap-system/gap/pull/1780) Fix UpEnv, some other lvars tweaks
-* [#1784](https://github.com/gap-system/gap/pull/1784) Fix IsomorphismPartialPermSemigroup and Monoid for perm groups with 0 generators
-* [#1785](https://github.com/gap-system/gap/pull/1785) Fix DisplaySemigroup for transformation semigroups
+* [#1780](https://github.com/gap-system/gap/pull/1780) Fix `UpEnv` (available in break loops) when at the bottom of the backtrace
+* [#1784](https://github.com/gap-system/gap/pull/1784) Fix `IsomorphismPartialPermSemigroup` and Monoid for perm groups with 0 generators
+* [#1785](https://github.com/gap-system/gap/pull/1785) Fix `DisplaySemigroup` for transformation semigroups
 * [#1798](https://github.com/gap-system/gap/pull/1798) Fix MagmaWith[One|Inverses] "no method found" errors
 * [#1809](https://github.com/gap-system/gap/pull/1809) Fix an error computing kernel of group homomorphism from fp group into permutation group
 * [#1809](https://github.com/gap-system/gap/pull/1809) Fix an error in MTC losing components when copying a new augmented coset table
-* [#1814](https://github.com/gap-system/gap/pull/1814) Move `SET_BRK_CALL_TO()`s in `funcs.c` to resolve issue #917
+* [#1814](https://github.com/gap-system/gap/pull/1814) Fix output of `Where()` in a break loop, which pointed at the wrong code line in some cases
 * [#1851](https://github.com/gap-system/gap/pull/1851) Fix the interaction of signals in GAP and the IO package
-* [#1856](https://github.com/gap-system/gap/pull/1856) Make line editing resilient to LineEditKeyHandler failure
-* [#1867](https://github.com/gap-system/gap/pull/1867) Omit non-characters from `PermChars` results 
-* [#1872](https://github.com/gap-system/gap/pull/1872) Fixed bug when exterior power is 0-dimensional 
+* [#1856](https://github.com/gap-system/gap/pull/1856) Make line editing resilient to LineEditKeyHandler failure (in particular, don't crash)
+* [#1867](https://github.com/gap-system/gap/pull/1867) Omit non-characters from `PermChars` results
+* [#1872](https://github.com/gap-system/gap/pull/1872) Fix `ExteriorPower` when exterior power is 0-dimensional (used to return a 1-dimensional result)
 * [#1884](https://github.com/gap-system/gap/pull/1884) Fix recursion depth trap and other improvements for quotients of fp groups
 * [#1907](https://github.com/gap-system/gap/pull/1907) Fix a bug in the computation of a permutation group isomorphic to a group of automorphisms
-* [#1920](https://github.com/gap-system/gap/pull/1920) Fix bug in InstallFlushableValueFromFunction 
+* [#1920](https://github.com/gap-system/gap/pull/1920) Fix bug in `InstallFlushableValueFromFunction`
 * [#1937](https://github.com/gap-system/gap/pull/1937) Fix `ONanScottType` and introduce `RestrictedInverseGeneralMapping`
-* [#1991](https://github.com/gap-system/gap/pull/1991) Fix QuotientMod docs, and the integer implementation
-    * This partially reverts changes made in 2013. The documentation is now correct (resp. consistent again), 
+* [#1991](https://github.com/gap-system/gap/pull/1991) Fix `QuotientMod` documentation, and the integer implementation
+    * This partially reverts changes made in 2013. The documentation is now correct (resp. consistent again),
       and several corner cases, e.g. `QuotientMod(0,0,m)` now work correctly.
-* [#2056](https://github.com/gap-system/gap/pull/2056) Fix PositionProperty with from < 1
+* [#2056](https://github.com/gap-system/gap/pull/2056) Fix `PositionProperty` with from < 1
 * [#2058](https://github.com/gap-system/gap/pull/2058) Fix inefficiency when dealing with certain algebra modules
 * [#2064](https://github.com/gap-system/gap/pull/2064) Restrict capacity of plain lists to 2^28 in 32-bit and 2^60 in 64-bit builds
 
 ## Removed or obsolete functionality
-* [#512](https://github.com/gap-system/gap/pull/512) Make `SetUserPreferences` obsolete
-* [#597](https://github.com/gap-system/gap/pull/597) Remove `NameIsomorphismClass`
+* [#512](https://github.com/gap-system/gap/pull/512) Make `SetUserPreferences` obsolete (use `SetUserPreference` instead)
+* [#597](https://github.com/gap-system/gap/pull/597) Remove undocumented `NameIsomorphismClass`
 * [#886](https://github.com/gap-system/gap/pull/886) Remove unused code for rational classes of permutation groups
-* [#1113](https://github.com/gap-system/gap/pull/1113) Remove unused `Randomizer`
+* [#1113](https://github.com/gap-system/gap/pull/1113) Remove unused and undocumented `Randomizer` and `CheapRandomizer`
 * [#1305](https://github.com/gap-system/gap/pull/1305) Remove `install-tools.sh` script and documentation mentioning it
 * [#1324](https://github.com/gap-system/gap/pull/1324) Withdraw `CallWithTimeout` and `CallWithTimeoutList`
-* [#1374](https://github.com/gap-system/gap/pull/1374) Remove `SuPeRfail` and `READ_COMMAND`
+* [#1374](https://github.com/gap-system/gap/pull/1374) Remove undocumented `SuPeRfail` and `READ_COMMAND`
 * [#1765](https://github.com/gap-system/gap/pull/1765) Remove unused oldmatint.gi (old methods for functions that compute Hermite and Smith normal forms of integer matrices)
 * [#1852](https://github.com/gap-system/gap/pull/1852) Make `TRANSDEGREES` obsolete
 
