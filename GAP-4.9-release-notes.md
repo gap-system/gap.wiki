@@ -94,9 +94,9 @@ To check if there are new pull requests that have to be added to these release n
 * [#1040](https://github.com/gap-system/gap/pull/1040) Partial perms now have a `MultiplicativeZero` rather than a `Zero`, since they are multiplicative rather than additive elements
 * [#1046](https://github.com/gap-system/gap/pull/1046) Enhancements: Solvable permutation groups and others
 * [#1053](https://github.com/gap-system/gap/pull/1053) New tests for group constructors and some fixes
-* [#1062](https://github.com/gap-system/gap/pull/1062) Make HasSolvableFactorGroup slightly more efficient
-* [#1066](https://github.com/gap-system/gap/pull/1066) Enhance HasXXFactorGroup
-* [#1072](https://github.com/gap-system/gap/pull/1072) Remove GAP stones from tests
+* [#1062](https://github.com/gap-system/gap/pull/1062) Make `HasSolvableFactorGroup` slightly more efficient
+* [#1066](https://github.com/gap-system/gap/pull/1066) Enhance `HasXXFactorGroup`
+* [#1072](https://github.com/gap-system/gap/pull/1072) Remove GAP4stones from tests
 * [#1112](https://github.com/gap-system/gap/pull/1112) `AsMonoid` and `AsSemigroup` are now operations, and various bugs were resolved related to isomorphisms of semigroups and monoids
 * [#1141](https://github.com/gap-system/gap/pull/1141) Speed up `RootMod` and `RootsMod` for moduli with large prime factors; also add `IS_PROBAB_PRIME_INT` kernel function
 * [#1144](https://github.com/gap-system/gap/pull/1144) The search for the documentation of system setters and testers now returns corresponding attributes and properties
@@ -215,7 +215,7 @@ To check if there are new pull requests that have to be added to these release n
 * [#1798](https://github.com/gap-system/gap/pull/1798) Fix MagmaWith[One|Inverses] "no method found" errors
 * [#1809](https://github.com/gap-system/gap/pull/1809) Fix an error computing kernel of group homomorphism from fp group into permutation group
 * [#1809](https://github.com/gap-system/gap/pull/1809) Fix an error in MTC losing components when copying a new augmented coset table
-* [#1814](https://github.com/gap-system/gap/pull/1814) Move SET_BRK_CALL_TO()s in funcs.c to resolve issue #917
+* [#1814](https://github.com/gap-system/gap/pull/1814) Move `SET_BRK_CALL_TO()`s in `funcs.c` to resolve issue #917
 * [#1851](https://github.com/gap-system/gap/pull/1851) Fix the interaction of signals in GAP and the IO package
 * [#1856](https://github.com/gap-system/gap/pull/1856) Make line editing resilient to LineEditKeyHandler failure
 * [#1867](https://github.com/gap-system/gap/pull/1867) Omit non-characters from `PermChars` results 
@@ -232,15 +232,15 @@ To check if there are new pull requests that have to be added to these release n
 * [#2064](https://github.com/gap-system/gap/pull/2064) Restrict capacity of plain lists to 2^28 in 32-bit and 2^60 in 64-bit builds
 
 ## Removed or obsolete functionality
-* [#512](https://github.com/gap-system/gap/pull/512) Make SetUserPreferences obsolete
-* [#597](https://github.com/gap-system/gap/pull/597) Remove NameIsomorphismClass
-* [#886](https://github.com/gap-system/gap/pull/886) Remove unused code (rational classes of perm groups)
-* [#1113](https://github.com/gap-system/gap/pull/1113) Remove unused 'Randomizer'
-* [#1305](https://github.com/gap-system/gap/pull/1305) Remove install-tools.sh and documentation mentioning it
-* [#1324](https://github.com/gap-system/gap/pull/1324) Withdrawn `CallWithTimeout` and `CallWithTimeoutList`
-* [#1374](https://github.com/gap-system/gap/pull/1374) Remove SuPeRfail and READ_COMMAND
+* [#512](https://github.com/gap-system/gap/pull/512) Make `SetUserPreferences` obsolete
+* [#597](https://github.com/gap-system/gap/pull/597) Remove `NameIsomorphismClass`
+* [#886](https://github.com/gap-system/gap/pull/886) Remove unused code for rational classes of permutation groups
+* [#1113](https://github.com/gap-system/gap/pull/1113) Remove unused `Randomizer`
+* [#1305](https://github.com/gap-system/gap/pull/1305) Remove `install-tools.sh` script and documentation mentioning it
+* [#1324](https://github.com/gap-system/gap/pull/1324) Withdraw `CallWithTimeout` and `CallWithTimeoutList`
+* [#1374](https://github.com/gap-system/gap/pull/1374) Remove `SuPeRfail` and `READ_COMMAND`
 * [#1765](https://github.com/gap-system/gap/pull/1765) Remove unused oldmatint.gi (old methods for functions that compute Hermite and Smith normal forms of integer matrices)
-* [#1852](https://github.com/gap-system/gap/pull/1852) Add TRANSDEGREES to obsoletes (used by CTblLib)
+* [#1852](https://github.com/gap-system/gap/pull/1852) Make `TRANSDEGREES` obsolete
 
 ## Notes on HPC-GAP
 
@@ -248,4 +248,4 @@ TODO: write this; explain briefly what HPC-GAP is and where to learn more; add c
 
 TODO: document the `if IsBound(HPCGAP)` trick somewhere?
 
-TODO: mention OBJ_SET and OBJ_MAP? Probably not, as they are undocumented for now
+TODO: mention `OBJ_SET` and `OBJ_MAP`? Probably not, as they are undocumented for now
