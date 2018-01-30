@@ -12,7 +12,10 @@ To check if there are new pull requests that have to be added to these release n
     * [#1951](https://github.com/gap-system/gap/pull/1951) Teach GAP executable to find itself (replaces PR #802)
 * [#484](https://github.com/gap-system/gap/pull/484) Moved the guidelines for developing GAP packages from the Example package to the Reference manual
 * [#490](https://github.com/gap-system/gap/pull/490) Multiple argument lambda functions
-* ... split Small/Prim/Trans groups libraries into packages (see [#1650](https://github.com/gap-system/gap/pull/1650), [#1714](https://github.com/gap-system/gap/pull/1714))
+* Split small/prim/trans group libraries into packages (see [#1650](https://github.com/gap-system/gap/pull/1650), [#1714](https://github.com/gap-system/gap/pull/1714)):
+    * [PrimgGrp](http://gap-packages.github.io/primgrp/)
+    * [SmallGrp](https://gap-packages.github.io/smallgrp/)
+    * [TransGrp](http://www.math.colostate.edu/~hulpke/transgrp/)
 * ... GMP library turned into a dependency
 * [#609](https://github.com/gap-system/gap/pull/609) The performance of GAP's sort has been substantially improved. The result of sorting lists with equal entries may produce different answers. Added StableSort.
 
