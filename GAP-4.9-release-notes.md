@@ -12,13 +12,13 @@ To check if there are new pull requests that have to be added to these release n
   For regular users, the usual `./configure && make` should work fine as before. If you are interested in technical details
   on the new build system, take a look at `README.buildsys.md`.
 
-* The guidelines for developing GAP packages where moved from the Example package to TODO:link-to-sectionXYZ of the GAP reference manual (TODO: still need link to [#484](https://github.com/gap-system/gap/pull/484)  ???)
+* The guidelines for developing GAP packages where revised and moved from the Example package to Chapter 76 "Using and Developing GAP Packages" of the GAP reference manual (if you are interested in the details of the discussion, see [#484](https://github.com/gap-system/gap/pull/484))
 
-* In addition to supporting single argument lamdba functions like `a -> a+1`, GAP now supports lambdas with fewer or more than one argument, or even an arbitrary number. E.g. `{a,b} -> a+b` is a shorthand for `function(a,b) return a+b; end`. For details, see TODO:link-to-sectionXYZ of the GAP reference manual. (For technical details, e.g. why we did not choose the syntax `(a,b) -> a+b`, see [#490](https://github.com/gap-system/gap/pull/490))
+* In addition to supporting single argument lamdba functions like `a -> a+1`, GAP now supports lambdas with fewer or more than one argument, or even an arbitrary number. E.g. `{a,b} -> a+b` is a shorthand for `function(a,b) return a+b; end`. For details, see Section 4.23 "Function" of the GAP reference manual. (For technical details, e.g. why we did not choose the syntax `(a,b) -> a+b`, see [#490](https://github.com/gap-system/gap/pull/490))
 
 * Function calls, list accesses and records now can be nested. For example, you can now write `y := f().x;` (essentially equivalent to `y := f();; y := y.x;`), which previously would have resulted in an error (see [#457](https://github.com/gap-system/gap/issues/457) and [#462](https://github.com/gap-system/gap/pull/462))
 
-* The libraries of small, primitive and transitive groups which previously were an integral part of GAP were split into three separate packages [PrimgGrp](http://gap-packages.github.io/primgrp/), [SmallGrp](https://gap-packages.github.io/smallgrp/) and [TransGrp](http://www.math.colostate.edu/~hulpke/transgrp/). For backwards compatibility, these are required packages in GAP 4.9 (i.e., GAP will not start without them). We plan to change this for GAP 4.10, once all packages which currently implicitly rely on these new packages had time to add explicit dependencies on them. (TODO: still need to link to [#1650](https://github.com/gap-system/gap/pull/1650), [#1714](https://github.com/gap-system/gap/pull/1714) ???)
+* The libraries of small, primitive and transitive groups which previously were an integral part of GAP were split into three separate packages [PrimgGrp](http://gap-packages.github.io/primgrp/), [SmallGrp](https://gap-packages.github.io/smallgrp/) and [TransGrp](http://www.math.colostate.edu/~hulpke/transgrp/). For backwards compatibility, these are required packages in GAP 4.9 (i.e., GAP will not start without them). We plan to change this for GAP 4.10, once all packages which currently implicitly rely on these new packages had time to add explicit dependencies on them. (For some technical details, see [#1650](https://github.com/gap-system/gap/pull/1650), [#1714](https://github.com/gap-system/gap/pull/1714) ???)
 
 * The performance of GAP's sorting functions (such as `Sort`, `SortParallel`, ...) has been substantially improved, in some examples by more than a factor of four (as a silly example, compare the timing for `Sort([1..100000000] * 0);`). As a side effect, the result of sorting lists with equal entries may produce different answers compared to previous GAP versions. If you would like to make your code independant of the exact employed sorting algorithm, you can use the newly added `StableSort`, `StableSortBy` and `StableSortParallel`. (For some technical details, see [#609](https://github.com/gap-system/gap/pull/609))
 
@@ -43,7 +43,7 @@ To check if there are new pull requests that have to be added to these release n
 
 * In many cases GAP now outputs the filename and location of functions in helpful places, e.g. in backtraces or when displaying compiled functions. We also try to always use the format `FILENAME:LINE`, which various utilities already know how to parse (e.g. in iTerm2, cmd-clicking on such a string can be configured to open an editor for the file at the indicated line). For some technical details, see [#469](https://github.com/gap-system/gap/pull/469), [#755](https://github.com/gap-system/gap/pull/755), [#1058](https://github.com/gap-system/gap/pull/1058).
 
-* [#1682](https://github.com/gap-system/gap/pull/1682), [#1770](https://github.com/gap-system/gap/pull/1770) GAP now supports constant variables, whose value cannot change anymore during runtime; code using such constants can then be slightly optimized by GAP. E.g. if `foo` is turned into a constant variable bound to the value `false`, then GAP can optimize away `if foo then ... fi;` blocks completely away. For details, see TODO:link-to-sectionXYZ of the GAP reference manual.
+* [#1682](https://github.com/gap-system/gap/pull/1682), [#1770](https://github.com/gap-system/gap/pull/1770) GAP now supports constant variables, whose value cannot change anymore during runtime; code using such constants can then be slightly optimized by GAP. E.g. if `foo` is turned into a constant variable bound to the value `false`, then GAP can optimize away `if foo then ... fi;` blocks completely away. For details, see `MakeConstantGlobal` in Section 4.9 "More About Global Variables" of the GAP reference manual.
 
 ## Other changes
 
@@ -236,7 +236,7 @@ To check if there are new pull requests that have to be added to these release n
 
 ## Notes on HPC-GAP
 
-TODO: write this; explain briefly what HPC-GAP is and where to learn more; add caveats about its limitations and status; etc.
+TODO: write this; explain briefly what HPC-GAP is and where to learn more; add caveats about its limitations and status; etc. (use https://github.com/gap-system/gap/pull/2130 when it will be merged).
 
 TODO: document the `if IsBound(HPCGAP)` trick somewhere?
 
