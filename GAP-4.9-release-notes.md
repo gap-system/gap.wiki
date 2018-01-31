@@ -6,7 +6,7 @@ To check if there are new pull requests that have to be added to these release n
 
 ## Towards the beta release of GAP 4.9
 
-We are currently working on the beta release of GAP 4.9 for package authors.
+We are currently working on the beta release of GAP 4.9.
 When it will become available, we will complete and distribute the following announcement.
 
 Dear package authors, GAP users and developers,
