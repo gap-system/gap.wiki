@@ -35,9 +35,9 @@ To check if there are new pull requests that have to be added to these release n
 
 * The output and behaviour of the profiling system has been substantially improved.
     * [#1069](https://github.com/gap-system/gap/pull/1069) Make profiling correctly handle the same file being opened multiple times
-    * [#1073](https://github.com/gap-system/gap/pull/1073) Do not profile the 'return' statements inserted into the end of functions
+    * [#1073](https://github.com/gap-system/gap/pull/1073) Do not profile the `return` statements inserted into the end of functions
     * [#1164](https://github.com/gap-system/gap/pull/1164) Ensure we reset `OutputtedFilenameList` in profiling when a workspace is restored
-    * [#1806](https://github.com/gap-system/gap/pull/1806) Better Tracking of amounts of memory allocated and time spent in the garbage collector
+    * [#1806](https://github.com/gap-system/gap/pull/1806) Better tracking of amounts of memory allocated and time spent in the garbage collector
     * [#1808](https://github.com/gap-system/gap/pull/1808) Allow profiling of memory usage
     * [#1913](https://github.com/gap-system/gap/pull/1913) Remove profiling limit on files with <= 2^16 lines
 
@@ -47,17 +47,17 @@ To check if there are new pull requests that have to be added to these release n
 
 ## Other changes
 
-* [#379](https://github.com/gap-system/gap/pull/379), [#763](https://github.com/gap-system/gap/pull/763), [#985](https://github.com/gap-system/gap/pull/985) Enhance `StructureDescription` with a major rewrite, enhancing `DirectFactorsOfGroup` and adding `SemidirectDecompositions`; the core algorithm now also works for infinite abelian groups,. Further, it became faster by quickly finding abelian direct factors and recognizing several cases where the group is direct indecomposable.
+* [#379](https://github.com/gap-system/gap/pull/379), [#763](https://github.com/gap-system/gap/pull/763), [#985](https://github.com/gap-system/gap/pull/985) Enhance `StructureDescription` with a major rewrite, enhancing `DirectFactorsOfGroup` and adding `SemidirectDecompositions`; the core algorithm now also works for infinite abelian groups. Further, it became faster by quickly finding abelian direct factors and recognizing several cases where the group is direct indecomposable.
 * [#400](https://github.com/gap-system/gap/pull/400) Mark `FittingSubgroup` and `FrattiniSubgroup` as nilpotent
 * [#402](https://github.com/gap-system/gap/pull/402) Add method for `Socle` for finite nilpotent groups
-* [#438](https://github.com/gap-system/gap/pull/438), [#880](https://github.com/gap-system/gap/pull/880), [#882](https://github.com/gap-system/gap/pull/882): Change `ViewString` and `String` methods for various inverse semigroups and monoids
+* [#438](https://github.com/gap-system/gap/pull/438), [#880](https://github.com/gap-system/gap/pull/880), [#882](https://github.com/gap-system/gap/pull/882) Change `ViewString` and `String` methods for various inverse semigroups and monoids
 * [#442](https://github.com/gap-system/gap/pull/442) Enhance some nilpotent and p-group attributes
 * [#444](https://github.com/gap-system/gap/pull/444) Improve `Union` for a list with many ranges
-* [#447](https://github.com/gap-system/gap/pull/447) Add `UserHomeExpand`, a function to expand '~' in filenames.
-* [#460](https://github.com/gap-system/gap/pull/460) Extra hint in "No Method Found" if one of the arguments is 'fail'
+* [#447](https://github.com/gap-system/gap/pull/447) Add `UserHomeExpand`, a function to expand `~` in filenames.
+* [#460](https://github.com/gap-system/gap/pull/460) Extra hint in "No Method Found" if one of the arguments is `fail`
 * [#529](https://github.com/gap-system/gap/pull/529) Tell Sylow subgroups of natural An or Sn their size when we make them
 * [#535](https://github.com/gap-system/gap/pull/535) Some small enhancements on Sylow and Hall subgroup computations, mostly for nilpotent groups.
-* [#540](https://github.com/gap-system/gap/pull/540) Remove .zoo archive related stuff
+* [#540](https://github.com/gap-system/gap/pull/540) Remove .zoo archive related tools
 * [#552](https://github.com/gap-system/gap/pull/552), [#583](https://github.com/gap-system/gap/pull/583), [#606](https://github.com/gap-system/gap/pull/606) Add new `FrattiniSubgroup`, `MaximalNormalSubgroups`, `MinimalNormalSubgroups` and `Socle` methods for abelian and/or solvable groups, even infinite ones. The new methods are only triggered if the group already knows that it is abelian and/or solvable.
 * [#561](https://github.com/gap-system/gap/pull/561) New attribute `NormalHallSubgroups`, returning a list of all normal Hall subgroups of a group.
 * [#563](https://github.com/gap-system/gap/pull/563) Add `ComplementClassesRepresentatives` fallback method for arbitrary groups
@@ -101,7 +101,7 @@ To check if there are new pull requests that have to be added to these release n
 * [#1192](https://github.com/gap-system/gap/pull/1192), [#1265](https://github.com/gap-system/gap/pull/1265), [#1421](https://github.com/gap-system/gap/pull/1421), [#1448](https://github.com/gap-system/gap/pull/1448) Remove command line options `-c`, `-U`, `-i` and `-X`, add `--quitonbreak`
 * [#1163](https://github.com/gap-system/gap/pull/1163) Remove Itanium support
 * [#1314](https://github.com/gap-system/gap/pull/1314) Adding two strings now shows a more helpful error
-* [#1334](https://github.com/gap-system/gap/pull/1334) Suppress 'Unbound global variable' warning in `IsBound`
+* [#1334](https://github.com/gap-system/gap/pull/1334) Suppress "Unbound global variable" warning in `IsBound`
 * [#1363](https://github.com/gap-system/gap/pull/1363) Increase warning level for Conway polynomial
 * [#1390](https://github.com/gap-system/gap/pull/1390) Performance improvements to maximal and intermediate subgroups, fix of `RepresentativeAction`
 * [#1441](https://github.com/gap-system/gap/pull/1441) Revise Chapter 52 of the reference manual (fp semigroups and monoids)
