@@ -7,7 +7,7 @@ These manuals are written in GAPDoc format, provided by the [GAPDoc package](htt
 
 The official GAP distribution includes all documentation, so there is no need to build it after GAP installation. However, if you need to build the development version of main GAP manuals from this repository, you need to perform the following steps:
 * build GAP by calling `./autogen.sh; ./configure; make`
-* ensure that the GAPDoc package is present in the `pkg` subdirectory (e.g. you can call `make bootstrap-pkg-minimal`).
+* ensure that the GAPDoc package is present in the `pkg` subdirectory (you can call `make bootstrap-pkg-minimal` to download it).
 * build manuals by calling `make doc`
 
 This will build all manuals. Each of them will be built twice to ensure that cross-references between manuals are resolved. 
