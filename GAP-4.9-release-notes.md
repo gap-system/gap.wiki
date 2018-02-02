@@ -11,16 +11,21 @@ When it will become available, we will complete and distribute the following ann
 
 Dear package authors, GAP users and developers,
 
-This is to announce GAP 4.9.0 (the beta release of GAP 4.9), which may be downloaded from 
+This is to announce GAP 4.9.0 (the beta release of GAP 4.9), which may be downloaded from
+https://www.gap-system.org/pub/gap/gap-4.9/beta/. 
 
-* http://www.gap-system.org/pub/gap/gap49/beta/...
+For Linux and macOS, use one of the following archives, which have the same content and 
+only differ by the archive format:
 
-for Linux and macOS, and from
+* https://www.gap-system.org/pub/gap/gap-4.9/beta/gap-4.9.0.tar.bz2
+* https://www.gap-system.org/pub/gap/gap-4.9/beta/gap-4.9.0.tar.gz
+* https://www.gap-system.org/pub/gap/gap-4.9/beta/gap-4.9.0.zip
 
-* http://www.gap-system.org/pub/gap/gap49/beta/...
+For Windows, use one of the following archives:
 
-for Windows (with GAP binaries compiled with and without readline support, and 
-with the experimental 64-bit version, respectively).
+* standard 32-bit version: https://www.gap-system.org/pub/gap/gap-4.9/beta/gap-4.9.0-win.zip
+* without readline support (to use in case of any techinical problems with the standard version): https://www.gap-system.org/pub/gap/gap-4.9/beta/gap-4.9.0-noreadline-win.zip
+* experimental 64-bit version: https://www.gap-system.org/pub/gap/gap-4.9/beta/gap-4.9.0-win64.zip
 
 The changes in GAP 4.9 are documented on this Wiki page, which contains links
 to actual pull requests and related discussions:
