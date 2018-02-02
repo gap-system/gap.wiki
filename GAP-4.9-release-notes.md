@@ -1,10 +1,4 @@
-# GAP 4.9 release notes
-
-This is a page to collect most important changes planned to appear in GAP 4.9.
-
-To check if there are new pull requests that have to be added to these release notes, use the following query: [`is:pr -label:"not for release notes" -label:"added to release notes" is:closed merged:>=2017-12-01 is:merged  base:stable-4.9`](https://github.com/gap-system/gap/pulls?utf8=%E2%9C%93&q=is%3Apr+-label%3A%22not+for+release+notes%22+-label%3A%22added+to+release+notes%22+is%3Aclosed+merged%3A%3E%3D2017-12-01+is%3Amerged++base%3Astable-4.9). For each pull request there, decide what to do with it: if it should be mentioned in these release notes, then add it in the appropriate place below, and afterwards give it the "added to release notes" label. Otherwise, add the "not for release notes" label. In either case, it will be removed from the list shown by the query.
-
-## Beta release of GAP 4.9
+# Beta release of GAP 4.9
 
 On February 2nd, 2018 we published GAP 4.9.0 (the beta release of GAP 4.9), which may be downloaded from
 https://www.gap-system.org/pub/gap/gap-4.9/beta/. 
