@@ -24,7 +24,7 @@ only differ by the archive format:
 For Windows, use one of the following archives:
 
 * standard 32-bit version: https://www.gap-system.org/pub/gap/gap-4.9/beta/gap-4.9.0-win.zip
-* without readline support (to use in case of any techinical problems with the standard version): https://www.gap-system.org/pub/gap/gap-4.9/beta/gap-4.9.0-noreadline-win.zip
+* 32-bit version without readline support (to use in case of any techinical problems with the standard version): https://www.gap-system.org/pub/gap/gap-4.9/beta/gap-4.9.0-noreadline-win.zip
 * experimental 64-bit version: https://www.gap-system.org/pub/gap/gap-4.9/beta/gap-4.9.0-win64.zip
 
 The changes in GAP 4.9 are documented on this Wiki page, which contains links
