@@ -6,10 +6,12 @@ https://github.com/gap-system/gap/pulls?utf8=%E2%9C%93&q=is%3Apr+-label%3A%22not
 ## New features:
 
 ## Improved and extended functionality:
-* [#2041](https://github.com/gap-system/gap/pull/2041) Teach FrattiniSubgroup methods to check for solvability 
-* [#2053](https://github.com/gap-system/gap/pull/2053) Compute modular inverses of integers faster
-* [#2061](https://github.com/gap-system/gap/pull/2061),[#2086](https://github.com/gap-system/gap/pull/2086) Speed up GcdInt, PValuation, RootInt, SmallestRootInt, IsPrimePowerInt
-* [#2091](https://github.com/gap-system/gap/pull/2091) Refactor DeclareAttribute and NewAttribute 
+* [#2041](https://github.com/gap-system/gap/pull/2041) Teach `FrattiniSubgroup` methods to check for solvability 
+* [#2053](https://github.com/gap-system/gap/pull/2053) Faster computation of modular inverses of integers
+* [#2061](https://github.com/gap-system/gap/pull/2061),[#2086](https://github.com/gap-system/gap/pull/2086) Speed up `GcdInt`, `PValuation`, `RootInt`, `SmallestRootInt`, `IsPrimePowerInt`
+* [#2063](https://github.com/gap-system/gap/pull/2063) Teach GAP that BPSW pseudo primes < 2^64 are all known to be prime (the previous limit was 10^13)
+* [#2091](https://github.com/gap-system/gap/pull/2091) Refactor `DeclareAttribute` and `NewAttribute` (arguments are now verified stricter)
+
 
 ## Fixed bugs that could lead to crashes:
 
