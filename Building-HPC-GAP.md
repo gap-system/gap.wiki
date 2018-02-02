@@ -22,7 +22,7 @@ We need to retrieve repositories `gap-system/gap` and `gap-system/ward` from Git
     ./configure --enable-hpcgap
     make
 
-After you are done with this, you can change to the `GAPROOT` directory and use `bin/gap.sh` as usual to start GAP. We strongly recommend to start GAP with the `-r` option since your local customisation may not yet be compatible with HPC-GAP.
+After you are done with this, you can use `bin/gap.sh` as usual to start GAP. We strongly recommend to start GAP with the `-r` option since your local customisation may not yet be compatible with HPC-GAP.
 
 ## Building packages for use with HPC-GAP
 
