@@ -13,6 +13,10 @@ Feel free to add more.
 * GAP discussion mailing list "gap@gap-system.org" — subscribe at <https://mail.gap-system.org/mailman/listinfo/gap>
 * GAP commit mailing list commit@gap-system.org" — subscribe at <https://mail.gap-system.org/mailman/listinfo/commit>
 
+## Contributing
+
+* For information on how to contribute see the [CONTRIBUTING.md](https://github.com/gap-system/gap/blob/master/CONTRIBUTING.md).
+
 ## Chat and other communication
 
 * Unofficial IRC channel #gap-system at <freenode.net> — webchat at <http://webchat.freenode.net>
