@@ -1,11 +1,13 @@
 # TODO: Updates between GAP 4.9.0 and GAP 4.9.1
 
-* [#2158](https://github.com/gap-system/gap/pull/2158) Various changes:
+* [#2166](https://github.com/gap-system/gap/pull/2166) Fix crashes with very large heaps (> 2 GB) on 32 bit systems, and work around a bug in `memmove` in 32-bit glibc versions which could corrupt memory (affects most current Linux distributions)
+* [#2167](https://github.com/gap-system/gap/pull/2167) Fix name of the `reversed` option in `LoadAllPackages` documentation
+* [#2202](https://github.com/gap-system/gap/pull/2202) Removed a never released undocumented HPC-GAP syntax extension which allowed to use a backtick/backquote as alias for `MakeImmutable`.
+* [#2253](https://github.com/gap-system/gap/pull/2253) Various changes:
+  * Improve performance and memory usage of `ImageKernelBlockHomomorphism`
   * Document `LowIndexSubgroups`
   * Correct `ClassesSolvableGroup` documentation to clarify that it requires, but does not test membership
   * fix `IsNaturalGL` for trivial matrix groups with empty generating set
-* [#2166](https://github.com/gap-system/gap/pull/2166) Fix crashes with very large heaps (> 2 GB) on 32 bit systems, and work around a bug in `memmove` in 32-bit glibc versions which could corrupt memory (affects most current Linux distributions)
-* [#2202](https://github.com/gap-system/gap/pull/2202) Removed a never released undocumented HPC-GAP syntax extension which allowed to use a backtick/backquote as alias for `MakeImmutable`.
 * [#2259](https://github.com/gap-system/gap/pull/2259) Make it possible to interrupt `repeat continue; until false;` and similar tight loops with ctrl-C
 * [#2260](https://github.com/gap-system/gap/pull/2260) Fix `TriangulizedMat([])` to return an empty list instead of producing an error
 
