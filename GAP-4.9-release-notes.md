@@ -1,5 +1,7 @@
 # TODO: Updates between GAP 4.9.0 and GAP 4.9.1
 
+TODO: query for more updates/PRs: [is:pr milestone:"GAP 4.9.1" is:closed -label:"not for release notes" -label:"added to release notes" is:merged ](https://github.com/gap-system/gap/pulls?utf8=✓&q=is%3Apr+milestone%3A%22GAP+4.9.1%22+is%3Aclosed+-label%3A%22not+for+release+notes%22+-label%3A%22added+to+release+notes%22+is%3Amerged)
+
 * [#2166](https://github.com/gap-system/gap/pull/2166) Fix crashes with very large heaps (> 2 GB) on 32 bit systems, and work around a bug in `memmove` in 32-bit glibc versions which could corrupt memory (affects most current Linux distributions)
 * [#2167](https://github.com/gap-system/gap/pull/2167) Fix name of the `reversed` option in `LoadAllPackages` documentation
 * [#2202](https://github.com/gap-system/gap/pull/2202) Removed a never released undocumented HPC-GAP syntax extension which allowed to use a backtick/backquote as alias for `MakeImmutable`.
