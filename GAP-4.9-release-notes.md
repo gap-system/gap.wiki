@@ -56,7 +56,7 @@ after that.
 
 * The guidelines for developing GAP packages where revised and moved from the Example package to Chapter 76 "Using and Developing GAP Packages" of the GAP reference manual (if you are interested in the details of the discussion, see [#484](https://github.com/gap-system/gap/pull/484))
 
-* In addition to supporting single argument lamdba functions like `a -> a+1`, GAP now supports lambdas with fewer or more than one argument, or even an arbitrary number. E.g. `{a,b} -> a+b` is a shorthand for `function(a,b) return a+b; end`. For details, see Section 4.23 "Function" of the GAP reference manual. (For technical details, e.g. why we did not choose the syntax `(a,b) -> a+b`, see [#490](https://github.com/gap-system/gap/pull/490))
+* In addition to supporting single argument lambda functions like `a -> a+1`, GAP now supports lambdas with fewer or more than one argument, or even an arbitrary number. E.g. `{a,b} -> a+b` is a shorthand for `function(a,b) return a+b; end`. For details, see Section 4.23 "Function" of the GAP reference manual. (For technical details, e.g. why we did not choose the syntax `(a,b) -> a+b`, see [#490](https://github.com/gap-system/gap/pull/490))
 
 * Function calls, list accesses and records now can be nested. For example, you can now write `y := f().x;` (essentially equivalent to `y := f();; y := y.x;`), which previously would have resulted in an error (see [#457](https://github.com/gap-system/gap/issues/457) and [#462](https://github.com/gap-system/gap/pull/462))
 
