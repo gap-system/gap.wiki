@@ -23,8 +23,9 @@ https://github.com/gap-system/gap/pulls?utf8=%E2%9C%93&q=is%3Apr+-label%3A%22not
 * [#2196](https://github.com/gap-system/gap/pull/2196) Fix crash in `HasKeyBag` on SPARC Solaris 11
 
 ## Fixed bugs that could lead to incorrect results:
-* [#2085](https://github.com/gap-system/gap/pull/2085) Fix a bug in `JenningsLieAlgebra` and `PCentralLieAlgebra`
+* [#2085](https://github.com/gap-system/gap/pull/2085) Fix bugs in `JenningsLieAlgebra` and `PCentralLieAlgebra` that could e.g. lead to incorrect `LieLowerCentralSeries` results
 * [#2183](https://github.com/gap-system/gap/pull/2183) Fix bug in `ValueMolienSeries` that could lead to `ValueMolienSeries(m,0)` not being 1
+* [#2198](https://github.com/gap-system/gap/pull/2198) Make multiplication of larger integers by tiny floats commutative (e.g. now 10.^-300 * 10^400 and 10^400 * 10.^-300 both give infinity, while before 10^400 * 10.^-300 gave 1.e+100); also ensure various strange inputs, like `rec() ^ 1;`, produce an error (instead of setting `a^1 = a` and `1*a = a` for almost any kind of object)
 * [#2275](https://github.com/gap-system/gap/pull/2275),
   [#2280](https://github.com/gap-system/gap/pull/2280) Fix `IsFinitelyGeneratedGroup` and `IsFinitelyGeneratedMonoid` to not (incorrectly) assume that a given infinite generating set implies that there is no finite generating set
 
