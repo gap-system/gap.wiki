@@ -13,7 +13,9 @@ https://github.com/gap-system/gap/pulls?utf8=%E2%9C%93&q=is%3Apr+-label%3A%22not
   [#2159](https://github.com/gap-system/gap/pull/2159) Speed up `GcdInt`, `LcmInt`, `PValuation`, `RootInt`, `SmallestRootInt`, `IsPrimePowerInt`
 * [#2063](https://github.com/gap-system/gap/pull/2063) Teach GAP that BPSW pseudo primes < 2^64 are all known to be prime (the previous limit was 10^13)
 * [#2091](https://github.com/gap-system/gap/pull/2091) Refactor `DeclareAttribute` and `NewAttribute` (arguments are now verified stricter)
-* [#2204](https://github.com/gap-system/gap/pull/2204) Allow optionally passing a random source to `RandomList`, and to `Random` for collections
+* [#2115](https://github.com/gap-system/gap/pull/2115),
+  [#2204](https://github.com/gap-system/gap/pull/2204),
+  [#2272](https://github.com/gap-system/gap/pull/2272) Allow (optionally) passing a random source to many more `Random` methods than before, and also to `RandomList`
 
 
 ## Fixed bugs that could lead to crashes:
@@ -21,7 +23,8 @@ https://github.com/gap-system/gap/pulls?utf8=%E2%9C%93&q=is%3Apr+-label%3A%22not
 * [#2196](https://github.com/gap-system/gap/pull/2196) Fix crash in `HasKeyBag` on SPARC Solaris 11
 
 ## Fixed bugs that could lead to incorrect results:
-* [#2085](https://github.com/gap-system/gap/pull/2085) Fix a bug in JenningsLieAlgebra and PCentralLieAlgebra
+* [#2085](https://github.com/gap-system/gap/pull/2085) Fix a bug in `JenningsLieAlgebra` and `PCentralLieAlgebra`
+* [#](https://github.com/gap-system/gap/pull/2183) Fix bug in `ValueMolienSeries` that could lead to `ValueMolienSeries(m,0)` not being 1.
 
 ## Fixed bugs that could lead to break loops:
 
