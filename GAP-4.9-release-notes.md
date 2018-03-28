@@ -12,6 +12,9 @@ TODO: query for more updates/PRs: [is:pr milestone:"GAP 4.9.1" is:closed -label:
   * fix `IsNaturalGL` for trivial matrix groups with empty generating set
 * [#2259](https://github.com/gap-system/gap/pull/2259) Make it possible to interrupt `repeat continue; until false;` and similar tight loops with ctrl-C
 * [#2260](https://github.com/gap-system/gap/pull/2260) Fix `TriangulizedMat([])` to return an empty list instead of producing an error
+* [#2313](https://github.com/gap-system/gap/pull/2313),
+  [#2320](https://github.com/gap-system/gap/pull/2320),
+  [#2321](https://github.com/gap-system/gap/pull/2321) Fix several potential (albeit rare) crashes related to garbage collection
 
 
 # Beta release of GAP 4.9
