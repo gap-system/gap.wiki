@@ -17,10 +17,6 @@ https://github.com/gap-system/gap/pulls?utf8=%E2%9C%93&q=is%3Apr+-label%3A%22not
 
 ## Fixed bugs that could lead to crashes:
 
-* [#2313](https://github.com/gap-system/gap/pull/2313),
-  [#2320](https://github.com/gap-system/gap/pull/2320),
-  [#2321](https://github.com/gap-system/gap/pull/2321) Fix many potential (although rare) crashes related to garbage collection
-
 ## Fixed bugs that could lead to incorrect results:
 * [#2085](https://github.com/gap-system/gap/pull/2085) Fix a bug in JenningsLieAlgebra and PCentralLieAlgebra
 
