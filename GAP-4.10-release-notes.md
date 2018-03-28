@@ -13,9 +13,12 @@ https://github.com/gap-system/gap/pulls?utf8=%E2%9C%93&q=is%3Apr+-label%3A%22not
   [#2159](https://github.com/gap-system/gap/pull/2159) Speed up `GcdInt`, `LcmInt`, `PValuation`, `RootInt`, `SmallestRootInt`, `IsPrimePowerInt`
 * [#2063](https://github.com/gap-system/gap/pull/2063) Teach GAP that BPSW pseudo primes < 2^64 are all known to be prime (the previous limit was 10^13)
 * [#2091](https://github.com/gap-system/gap/pull/2091) Refactor `DeclareAttribute` and `NewAttribute` (arguments are now verified stricter)
+* [#2204](https://github.com/gap-system/gap/pull/2204) Allow optionally passing a random source to `RandomList`, and to `Random` for collections
 
 
 ## Fixed bugs that could lead to crashes:
+
+* [#2196](https://github.com/gap-system/gap/pull/2196) Fix crash in `HasKeyBag` on SPARC Solaris 11
 
 ## Fixed bugs that could lead to incorrect results:
 * [#2085](https://github.com/gap-system/gap/pull/2085) Fix a bug in JenningsLieAlgebra and PCentralLieAlgebra
