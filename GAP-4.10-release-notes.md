@@ -8,12 +8,18 @@ https://github.com/gap-system/gap/pulls?utf8=%E2%9C%93&q=is%3Apr+-label%3A%22not
 ## Improved and extended functionality:
 * [#2041](https://github.com/gap-system/gap/pull/2041) Teach `FrattiniSubgroup` methods to check for solvability 
 * [#2053](https://github.com/gap-system/gap/pull/2053) Faster computation of modular inverses of integers
-* [#2061](https://github.com/gap-system/gap/pull/2061),[#2086](https://github.com/gap-system/gap/pull/2086), [#2159](https://github.com/gap-system/gap/pull/2159) Speed up `GcdInt`, `LcmInt`, `PValuation`, `RootInt`, `SmallestRootInt`, `IsPrimePowerInt`
+* [#2061](https://github.com/gap-system/gap/pull/2061),
+  [#2086](https://github.com/gap-system/gap/pull/2086),
+  [#2159](https://github.com/gap-system/gap/pull/2159) Speed up `GcdInt`, `LcmInt`, `PValuation`, `RootInt`, `SmallestRootInt`, `IsPrimePowerInt`
 * [#2063](https://github.com/gap-system/gap/pull/2063) Teach GAP that BPSW pseudo primes < 2^64 are all known to be prime (the previous limit was 10^13)
 * [#2091](https://github.com/gap-system/gap/pull/2091) Refactor `DeclareAttribute` and `NewAttribute` (arguments are now verified stricter)
 
 
 ## Fixed bugs that could lead to crashes:
+
+* [#2313](https://github.com/gap-system/gap/pull/2313),
+  [#2320](https://github.com/gap-system/gap/pull/2320),
+  [#2321](https://github.com/gap-system/gap/pull/2321) Fix many potential (although rare) crashes related to garbage collection
 
 ## Fixed bugs that could lead to incorrect results:
 * [#2085](https://github.com/gap-system/gap/pull/2085) Fix a bug in JenningsLieAlgebra and PCentralLieAlgebra
