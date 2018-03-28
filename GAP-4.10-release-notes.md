@@ -16,7 +16,9 @@ https://github.com/gap-system/gap/pulls?utf8=%E2%9C%93&q=is%3Apr+-label%3A%22not
 * [#2115](https://github.com/gap-system/gap/pull/2115),
   [#2204](https://github.com/gap-system/gap/pull/2204),
   [#2272](https://github.com/gap-system/gap/pull/2272) Allow (optionally) passing a random source to many more `Random` methods than before, and also to `RandomList`
-
+* [#2224](https://github.com/gap-system/gap/pull/2224),
+  [#2243](https://github.com/gap-system/gap/pull/2243) Improve `ShowImpliedFilters` output
+* [#2274](https://github.com/gap-system/gap/pull/2274) Ensure uniform printing of macfloats nan, inf, -inf across different operating systems
 
 ## Fixed bugs that could lead to crashes:
 
@@ -32,5 +34,7 @@ https://github.com/gap-system/gap/pulls?utf8=%E2%9C%93&q=is%3Apr+-label%3A%22not
 ## Fixed bugs that could lead to break loops:
 
 ## Other fixed bugs:
+
+* [#2315](https://github.com/gap-system/gap/pull/2315) Prevent creation of groups of floats, just like we prevent creation of groups of cyclotomics
 
 ## Removed or obsolete functionality
