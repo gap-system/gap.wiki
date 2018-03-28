@@ -24,7 +24,9 @@ https://github.com/gap-system/gap/pulls?utf8=%E2%9C%93&q=is%3Apr+-label%3A%22not
 
 ## Fixed bugs that could lead to incorrect results:
 * [#2085](https://github.com/gap-system/gap/pull/2085) Fix a bug in `JenningsLieAlgebra` and `PCentralLieAlgebra`
-* [#](https://github.com/gap-system/gap/pull/2183) Fix bug in `ValueMolienSeries` that could lead to `ValueMolienSeries(m,0)` not being 1.
+* [#2183](https://github.com/gap-system/gap/pull/2183) Fix bug in `ValueMolienSeries` that could lead to `ValueMolienSeries(m,0)` not being 1
+* [#2275](https://github.com/gap-system/gap/pull/2275),
+  [#2280](https://github.com/gap-system/gap/pull/2280) Fix `IsFinitelyGeneratedGroup` and `IsFinitelyGeneratedMonoid` to not (incorrectly) assume that a given infinite generating set implies that there is no finite generating set
 
 ## Fixed bugs that could lead to break loops:
 
