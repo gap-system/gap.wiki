@@ -1,6 +1,10 @@
 # TODO: Updates between GAP 4.9.0 and GAP 4.9.1
 
-TODO: query for more updates/PRs: [is:pr milestone:"GAP 4.9.1" is:closed -label:"not for release notes" -label:"added to release notes" is:merged ](https://github.com/gap-system/gap/pulls?utf8=✓&q=is%3Apr+milestone%3A%22GAP+4.9.1%22+is%3Aclosed+-label%3A%22not+for+release+notes%22+-label%3A%22added+to+release+notes%22+is%3Amerged)
+TODO: queries for more updates/PRs: 
+1. [is:pr milestone:"GAP 4.9.1" is:closed -label:"not for release notes" -label:"added to release notes" is:merged ](https://github.com/gap-system/gap/pulls?utf8=✓&q=is%3Apr+milestone%3A%22GAP+4.9.1%22+is%3Aclosed+-label%3A%22not+for+release+notes%22+-label%3A%22added+to+release+notes%22+is%3Amerged)
+2. [is:pr is:closed is:merged -label:"not for release notes" -label:"added to release notes" label:backport-to-4.9](https://github.com/gap-system/gap/pulls?utf8=✓&q=is%3Apr++is%3Aclosed+is%3Amerged+-label%3A%22not+for+release+notes%22+-label%3A%22added+to+release+notes%22+label%3Abackport-to-4.9+)
+
+Changes, ordered by id
 
 * [#2166](https://github.com/gap-system/gap/pull/2166) Fix crashes with very large heaps (> 2 GB) on 32 bit systems, and work around a bug in `memmove` in 32-bit glibc versions which could corrupt memory (affects most current Linux distributions)
 * [#2167](https://github.com/gap-system/gap/pull/2167) Fix name of the `reversed` option in `LoadAllPackages` documentation
