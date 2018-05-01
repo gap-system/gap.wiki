@@ -61,7 +61,7 @@ after that.
   For regular users, the usual `./configure && make` should work fine as before. If you are interested in technical details
   on the new build system, take a look at `README.buildsys.md`.
 
-* The guidelines for developing GAP packages where revised and moved from the Example package to Chapter 76 "Using and Developing GAP Packages" of the GAP reference manual (if you are interested in the details of the discussion, see [#484](https://github.com/gap-system/gap/pull/484))
+* The guidelines for developing GAP packages were revised and moved from the Example package to Chapter 76 "Using and Developing GAP Packages" of the GAP reference manual (if you are interested in the details of the discussion, see [#484](https://github.com/gap-system/gap/pull/484))
 
 * In addition to supporting single argument lambda functions like `a -> a+1`, GAP now supports lambdas with fewer or more than one argument, or even an arbitrary number. E.g. `{a,b} -> a+b` is a shorthand for `function(a,b) return a+b; end`. For details, see Section 4.23 "Function" of the GAP reference manual. (For technical details, e.g. why we did not choose the syntax `(a,b) -> a+b`, see [#490](https://github.com/gap-system/gap/pull/490))
 
