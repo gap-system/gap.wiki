@@ -92,7 +92,7 @@ after that.
 
 * In many cases GAP now outputs the filename and location of functions in helpful places, e.g. in error messages or when displaying compiled functions. We also try to always use the format `FILENAME:LINE`, which various utilities already know how to parse (e.g. in iTerm2, cmd-clicking on such a string can be configured to open an editor for the file at the indicated line). For some technical details, see [#469](https://github.com/gap-system/gap/pull/469), [#755](https://github.com/gap-system/gap/pull/755), [#1058](https://github.com/gap-system/gap/pull/1058).
 
-* [#1682](https://github.com/gap-system/gap/pull/1682), [#1770](https://github.com/gap-system/gap/pull/1770) GAP now supports constant variables, whose value cannot change anymore during runtime; code using such constants can then be slightly optimized by GAP. E.g. if `foo` is turned into a constant variable bound to the value `false`, then GAP can optimize away `if foo then ... fi;` blocks completely away. For details, see `MakeConstantGlobal` in Section 4.9 "More About Global Variables" of the GAP reference manual.
+* [#1682](https://github.com/gap-system/gap/pull/1682), [#1770](https://github.com/gap-system/gap/pull/1770) GAP now supports constant variables, whose value cannot change anymore during runtime; code using such constants can then be slightly optimized by GAP. E.g. if `foo` is turned into a constant variable bound to the value `false`, then GAP can optimize `if foo then ... fi;` blocks completely away. For details, see `MakeConstantGlobal` in Section 4.9 "More About Global Variables" of the GAP reference manual.
 
 ## Other changes
 
