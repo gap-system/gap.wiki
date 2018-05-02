@@ -27,7 +27,7 @@ On February 2nd, 2018 we published GAP 4.9.0 (the beta release of GAP 4.9), whic
 https://www.gap-system.org/pub/gap/gap-4.9/beta/. 
 
 For Linux and macOS, use one of the following archives, which have the same content and only differ by the archive format:
-
+backt
 * https://www.gap-system.org/pub/gap/gap-4.9/beta/gap-4.9.0.tar.bz2
 * https://www.gap-system.org/pub/gap/gap-4.9/beta/gap-4.9.0.tar.gz
 * https://www.gap-system.org/pub/gap/gap-4.9/beta/gap-4.9.0.zip
@@ -90,7 +90,7 @@ after that.
     * [#1808](https://github.com/gap-system/gap/pull/1808) Allow profiling of memory usage
     * [#1913](https://github.com/gap-system/gap/pull/1913) Remove profiling limit on files with <= 2^16 lines
 
-* In many cases GAP now outputs the filename and location of functions in helpful places, e.g. in backtraces or when displaying compiled functions. We also try to always use the format `FILENAME:LINE`, which various utilities already know how to parse (e.g. in iTerm2, cmd-clicking on such a string can be configured to open an editor for the file at the indicated line). For some technical details, see [#469](https://github.com/gap-system/gap/pull/469), [#755](https://github.com/gap-system/gap/pull/755), [#1058](https://github.com/gap-system/gap/pull/1058).
+* In many cases GAP now outputs the filename and location of functions in helpful places, e.g. in error messages or when displaying compiled functions. We also try to always use the format `FILENAME:LINE`, which various utilities already know how to parse (e.g. in iTerm2, cmd-clicking on such a string can be configured to open an editor for the file at the indicated line). For some technical details, see [#469](https://github.com/gap-system/gap/pull/469), [#755](https://github.com/gap-system/gap/pull/755), [#1058](https://github.com/gap-system/gap/pull/1058).
 
 * [#1682](https://github.com/gap-system/gap/pull/1682), [#1770](https://github.com/gap-system/gap/pull/1770) GAP now supports constant variables, whose value cannot change anymore during runtime; code using such constants can then be slightly optimized by GAP. E.g. if `foo` is turned into a constant variable bound to the value `false`, then GAP can optimize away `if foo then ... fi;` blocks completely away. For details, see `MakeConstantGlobal` in Section 4.9 "More About Global Variables" of the GAP reference manual.
 
