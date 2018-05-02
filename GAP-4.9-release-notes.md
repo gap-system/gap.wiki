@@ -71,7 +71,7 @@ after that.
 
 * The performance of GAP's sorting functions (such as `Sort`, `SortParallel`, ...) has been substantially improved, in some examples by more than a factor of four (as a silly example, compare the timing for `Sort([1..100000000] * 0);`). As a side effect, the result of sorting lists with equal entries may produce different answers compared to previous GAP versions. If you would like to make your code independant of the exact employed sorting algorithm, you can use the newly added `StableSort`, `StableSortBy` and `StableSortParallel`. (For some technical details, see [#609](https://github.com/gap-system/gap/pull/609))
 
-* We removed our old home-grown big integer code, and instead always use the GMP based big integer code. This means that the GMP library now is a required dependency, not just an optional one.
+* We removed our old home-grown big integer code, and instead always use the GMP based big integer code. This means that the GMP library now is a required dependency, not just an optional one. Note that GAP has been using GMP big integer arithmetic for a long time by default, and we also have been bundling GMP with GAP. So this change mostly removed code that was never in use for most users.
 
 * A number of improvements have been made to `Random`. These may lead to different sequences of numbers being created. On the up side, many more `Random` methods (and other `RandomXYZ` operations) now optionally take an explicit `RandomSource` as first argument (but not yet all: help with this is welcome). Some relevant pull requests:
     * [#1165](https://github.com/gap-system/gap/pull/1165) Allow creating random permutations using a random source
