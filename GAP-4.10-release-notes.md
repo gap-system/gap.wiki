@@ -20,8 +20,10 @@ https://github.com/gap-system/gap/pulls?utf8=%E2%9C%93&q=is%3Apr+-label%3A%22not
 * [#2185](https://github.com/gap-system/gap/pull/2185) Implement `IsCentral(M,x)`, where `M` is a magma, monoid, group, ring, algebra, ... and `x` an element of `M` (the documentation already claimed that these exist for a long time) 
 * [#2223](https://github.com/gap-system/gap/pull/2223) Added a global function `PositionsBound` which returns the set of all bound positions in a given list
 * [#2224](https://github.com/gap-system/gap/pull/2224),
-  [#2243](https://github.com/gap-system/gap/pull/2243) Improve `ShowImpliedFilters` output
+  [#2243](https://github.com/gap-system/gap/pull/2243),
+  [#2340](https://github.com/gap-system/gap/pull/2340) Improve `ShowImpliedFilters` output
 * [#2274](https://github.com/gap-system/gap/pull/2274) Ensure uniform printing of macfloats nan, inf, -inf across different operating systems
+* [#2308](https://github.com/gap-system/gap/pull/2308) The method selection code was rewritten from GAP to C
 
 ## Fixed bugs that could lead to crashes:
 
