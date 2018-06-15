@@ -9,6 +9,7 @@ https://github.com/gap-system/gap/pulls?utf8=✓&q=is%3Apr+-label%3A%22not+for+r
 
 We now provide a semi-official way to allow 3rd party code to link GAP as a library; this is based on the `libGAP` code by [SageMath](http://www.sagemath.org), but different. We hope that a future version of SageMath can drop its custom modifications for GAP and use this interface instead.
 * [#1609](https://github.com/gap-system/gap/pull/1690) Add a callback to FuncJUMP_TO_CATCH
+* [#2528](https://github.com/gap-system/gap/pull/2528) Added IsLIBGAP constant
 
 
 ## Improved and extended functionality:
