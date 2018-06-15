@@ -5,6 +5,12 @@ https://github.com/gap-system/gap/pulls?utf8=✓&q=is%3Apr+-label%3A%22not+for+r
 
 ## New features:
 
+## libGAP (WIP)
+
+We now provide a semi-official way to allow 3rd party code to link GAP as a library; this is based on the `libGAP` code by [SageMath](http://www.sagemath.org), but different. We hope that a future version of SageMath can drop its custom modifications for GAP and use this interface instead.
+* [#1609](https://github.com/gap-system/gap/pull/1690) Add a callback to FuncJUMP_TO_CATCH
+
+
 ## Improved and extended functionality:
 * [#2041](https://github.com/gap-system/gap/pull/2041) Teach `FrattiniSubgroup` methods to check for solvability 
 * [#2053](https://github.com/gap-system/gap/pull/2053) Faster computation of modular inverses of integers
