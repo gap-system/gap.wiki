@@ -3,14 +3,18 @@ This is a page to collect most important changes planned to appear in GAP 4.10.
 To check if there are new pull requests that have to be added to these release notes, use the following query: [`is:pr -label:"not for release notes" -label:"added to release notes" is:closed merged:>=2017-12-19 base:master is:merged -label:backport-to-4.9`](
 https://github.com/gap-system/gap/pulls?utf8=✓&q=is%3Apr+-label%3A%22not+for+release+notes%22+-label%3A%22added+to+release+notes%22+is%3Aclosed+merged%3A%3E%3D2017-12-19+base%3Amaster+is%3Amerged+-label%3Abackport-to-4.9+). For each pull request there, decide what to do with it: if it should be mentioned in these release notes, then add it in the appropriate place below, and afterwards give it the "added to release notes" label. Otherwise, add the "not for release notes" label. In either case, it will be removed from the list shown by the query.
 
-## New features:
+## New features and major changes
 
-## libGAP (WIP)
+### libGAP (WIP)
 
 We now provide a semi-official way to allow 3rd party code to link GAP as a library; this is based on the `libGAP` code by [SageMath](http://www.sagemath.org), but different. We hope that a future version of SageMath can drop its custom modifications for GAP and use this interface instead.
 * [#1609](https://github.com/gap-system/gap/pull/1690) Add a callback to FuncJUMP_TO_CATCH
 * [#2528](https://github.com/gap-system/gap/pull/2528) Added IsLIBGAP constant
 
+### Reduce impact of immediate methods
+
+TODO: write some text for this
+* [#2522](https://github.com/gap-system/gap/pull/2522)
 
 ## Improved and extended functionality:
 * [#2041](https://github.com/gap-system/gap/pull/2041) Teach `FrattiniSubgroup` methods to check for solvability 
@@ -31,6 +35,7 @@ We now provide a semi-official way to allow 3rd party code to link GAP as a libr
   [#2340](https://github.com/gap-system/gap/pull/2340) Improve `ShowImpliedFilters` output
 * [#2274](https://github.com/gap-system/gap/pull/2274) Ensure uniform printing of macfloats nan, inf, -inf across different operating systems
 * [#2308](https://github.com/gap-system/gap/pull/2308) The method selection code was rewritten from GAP to C
+* [#2383](https://github.com/gap-system/gap/pull/2383) Speed improvements for automorphism groups
 
 ## Fixed bugs that could lead to crashes:
 
