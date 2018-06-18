@@ -16,6 +16,12 @@ We now provide a semi-official way to allow 3rd party code to link GAP as a libr
 TODO: write some text for this
 * [#2522](https://github.com/gap-system/gap/pull/2522)
 
+TODO: Together with [#2383  Speed improvements for automorphism groups](https://github.com/gap-system/gap/pull/2383), this speeds up the following example by a factor of 4-5:
+```gap
+G:=PcGroupCode( 741231213963541373679312045151639276850536621925972119311,11664);;
+IsomorphismGroups(G,PcGroupCode(CodePcGroup(G),Size(G)))<>fail;
+```
+
 ## Improved and extended functionality:
 * [#2041](https://github.com/gap-system/gap/pull/2041) Teach `FrattiniSubgroup` methods to check for solvability 
 * [#2053](https://github.com/gap-system/gap/pull/2053) Faster computation of modular inverses of integers
