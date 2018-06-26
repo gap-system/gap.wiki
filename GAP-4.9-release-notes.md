@@ -1,8 +1,17 @@
 # TODO: Updates between GAP 4.9.0 and GAP 4.9.1
 
-TODO: queries for more updates/PRs: 
-1. [is:pr milestone:"GAP 4.9.1" is:closed -label:"not for release notes" -label:"added to release notes" is:merged ](https://github.com/gap-system/gap/pulls?utf8=✓&q=is%3Apr+milestone%3A%22GAP+4.9.1%22+is%3Aclosed+-label%3A%22not+for+release+notes%22+-label%3A%22added+to+release+notes%22+is%3Amerged)
+Queries for more updates/PRs: 
+1. [is:pr milestone:"GAP 4.9.2" is:closed -label:"not for release notes" -label:"added to release notes" is:merged ](https://github.com/gap-system/gap/pulls?utf8=✓&q=is%3Apr+milestone%3A%22GAP+4.9.2%22+is%3Aclosed+-label%3A%22not+for+release+notes%22+-label%3A%22added+to+release+notes%22+is%3Amerged)
 2. [is:pr is:closed is:merged -label:"not for release notes" -label:"added to release notes" label:backport-to-4.9](https://github.com/gap-system/gap/pulls?utf8=✓&q=is%3Apr++is%3Aclosed+is%3Amerged+-label%3A%22not+for+release+notes%22+-label%3A%22added+to+release+notes%22+label%3Abackport-to-4.9+)
+
+Changes, ordered by id
+* [#2421](https://github.com/gap-system/gap/pull/2421) Fixed a bug in iterating over an empty cartesian product [Reported by @isadofschi]
+* [#2444](https://github.com/gap-system/gap/pull/2444) Profiling correctly handles calls to `longjmp` and allows to generate profiles using version 2.0.1 of the `Profiling` package.
+* [#2449](https://github.com/gap-system/gap/pull/2449) Fixed a crash after entering `return;` in a "method not found" break loop.
+* [#2465](https://github.com/gap-system/gap/pull/2465) The `bin/gap.sh` script now respect the `GAP_DIR` environment var [Contributed by RussWoodroofe]
+* [#2475](https://github.com/gap-system/gap/pull/2475) The `bin/BuildPackages.sh` script now properly builds binaries for the `simpcomp` package
+
+# Updates between GAP 4.9.0 and GAP 4.9.1
 
 Changes, ordered by id
 
@@ -19,7 +28,6 @@ Changes, ordered by id
 * [#2313](https://github.com/gap-system/gap/pull/2313),
   [#2320](https://github.com/gap-system/gap/pull/2320),
   [#2321](https://github.com/gap-system/gap/pull/2321) Fix several potential (albeit rare) crashes related to garbage collection
-
 
 # Beta release of GAP 4.9
 
