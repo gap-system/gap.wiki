@@ -10,6 +10,7 @@ Changes, ordered by id
 * [#2449](https://github.com/gap-system/gap/pull/2449) Fixed a crash after entering `return;` in a "method not found" break loop.
 * [#2465](https://github.com/gap-system/gap/pull/2465) The `bin/gap.sh` script now respect the `GAP_DIR` environment var [Contributed by RussWoodroofe]
 * [#2475](https://github.com/gap-system/gap/pull/2475) The `bin/BuildPackages.sh` script now properly builds binaries for the `simpcomp` package
+* [#2488](https://github.com/gap-system/gap/pull/2488) Fix a bug in computing maximal subgroups, which broke other things (e.g. computing intermediate subgroups). [Reported by Seyed Hassan Alavi]
 * [#2578](https://github.com/gap-system/gap/pull/2578) Fix calling `AtExit` methods after loading a workspace
 
 # Updates between GAP 4.9.0 and GAP 4.9.1
