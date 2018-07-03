@@ -12,6 +12,7 @@ Changes, ordered by id
 * [#2475](https://github.com/gap-system/gap/pull/2475) The `bin/BuildPackages.sh` script now properly builds binaries for the `simpcomp` package
 * [#2488](https://github.com/gap-system/gap/pull/2488) Fix a bug in computing maximal subgroups, which broke other things (e.g. computing intermediate subgroups). [Reported by Seyed Hassan Alavi]
 * [#2578](https://github.com/gap-system/gap/pull/2578) Fix calling `AtExit` methods after loading a workspace
+* [#2596](https://github.com/gap-system/gap/pull/2596) Fix a crash when an error occurs and `OutputLog` points to a stream which uses a stream
 
 # Updates between GAP 4.9.0 and GAP 4.9.1
 
