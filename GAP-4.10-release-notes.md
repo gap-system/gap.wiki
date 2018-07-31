@@ -8,8 +8,8 @@ https://github.com/gap-system/gap/pulls?utf8=✓&q=is%3Apr+-label%3A%22not+for+r
 ### libGAP (WIP)
 
 We now provide a semi-official way to allow 3rd party code to link GAP as a library; this is based on the `libGAP` code by [SageMath](http://www.sagemath.org), but different. We hope that a future version of SageMath can drop its custom modifications for GAP and use this interface instead.
-* [#1609](https://github.com/gap-system/gap/pull/1690) Add a callback to FuncJUMP_TO_CATCH
-* [#2528](https://github.com/gap-system/gap/pull/2528) Added IsLIBGAP constant
+* [#1609](https://github.com/gap-system/gap/pull/1690) Add a callback to `FuncJUMP_TO_CATCH`
+* [#2528](https://github.com/gap-system/gap/pull/2528) Add `IsLIBGAP` constant
 
 ### Reduce impact of immediate methods
 
@@ -36,23 +36,27 @@ IsomorphismGroups(G,PcGroupCode(CodePcGroup(G),Size(G)))<>fail;
   [#2272](https://github.com/gap-system/gap/pull/2272) Allow (optionally) passing a random source to many more `Random` methods than before, and also to `RandomList`
 * [#2181](https://github.com/gap-system/gap/pull/2181) Implement `Union(X,Y)`, where `X` and `Y` are in `PositiveIntegers, NonnegativeIntegers, Integers, GaussianIntegers, Rationals, GaussianRationals, Cyclotomics`, at least where a suitable output object exists (we already provided `Intersection(X,Y)` for a long time)
 * [#2185](https://github.com/gap-system/gap/pull/2185) Implement `IsCentral(M,x)`, where `M` is a magma, monoid, group, ring, algebra, ... and `x` an element of `M` (the documentation already claimed that these exist for a long time) 
-* [#2223](https://github.com/gap-system/gap/pull/2223) Added a global function `PositionsBound` which returns the set of all bound positions in a given list
+* [#2223](https://github.com/gap-system/gap/pull/2223) Add global function `PositionsBound` which returns the set of all bound positions in a given list
 * [#2224](https://github.com/gap-system/gap/pull/2224),
   [#2243](https://github.com/gap-system/gap/pull/2243),
   [#2340](https://github.com/gap-system/gap/pull/2340) Improve `ShowImpliedFilters` output
+* [#2242](https://github.com/gap-system/gap/pull/2242) Add global function `CyclesFromList`
 * [#2274](https://github.com/gap-system/gap/pull/2274) Ensure uniform printing of macfloats nan, inf, -inf across different operating systems
-* [#2308](https://github.com/gap-system/gap/pull/2308) The method selection code was rewritten from GAP to C
+* [#2308](https://github.com/gap-system/gap/pull/2308) Method selection code was rewritten from GAP to C
+* [#2360](https://github.com/gap-system/gap/pull/2360) Document `DecomPoly` and `NormalizerViaRadical `
 * [#2383](https://github.com/gap-system/gap/pull/2383) Speed improvements for automorphism groups
 * [#2496](https://github.com/gap-system/gap/pull/2496) Finite groups of order not divisible by 4 are solvable
 
 ## Fixed bugs that could lead to crashes:
 
 * [#2154](https://github.com/gap-system/gap/pull/2154),
+  [#2242](https://github.com/gap-system/gap/pull/2242),
   [#2294](https://github.com/gap-system/gap/pull/2294),
   [#2344](https://github.com/gap-system/gap/pull/2344),
   [#2353](https://github.com/gap-system/gap/pull/2353)
   Fix several potential (albeit rare) crashes related to garbage collection
 * [#2196](https://github.com/gap-system/gap/pull/2196) Fix crash in `HasKeyBag` on SPARC Solaris 11
+* [#2305](https://github.com/gap-system/gap/pull/2305) Fix crash in `PartialPerm([1,2,8],[3,4,1,2]);`
 * [#2477](https://github.com/gap-system/gap/pull/2477) Fix crash if `~` is used to modify list
 * [#2601](https://github.com/gap-system/gap/pull/2601) Fix crash in `MakeImmutable(rec(x:=~));`
 * [#2665](https://github.com/gap-system/gap/pull/2665) Fix crash when empty filename is passed
@@ -67,12 +71,17 @@ IsomorphismGroups(G,PcGroupCode(CodePcGroup(G),Size(G)))<>fail;
 
 ## Fixed bugs that could lead to break loops:
 
+* [#2582](https://github.com/gap-system/gap/pull/2582) Fix `ExtendedVectors` for trivial vector spaces
+* [#2617](https://github.com/gap-system/gap/pull/2617) Fix `HighestWeightModule` for Lie algebras in certain cases
+
 ## Other fixed bugs:
 
+* [#2269](https://github.com/gap-system/gap/pull/2269),
+  [#2660](https://github.com/gap-system/gap/pull/2660) Fix some issues with the interface between GAP and xgap (or other similar frontends for GAP)
 * [#2315](https://github.com/gap-system/gap/pull/2315) Prevent creation of groups of floats, just like we prevent creation of groups of cyclotomics
 
 ## Removed or obsolete functionality
 
-* We removed several undocumented internal functions. No code should have been using them, but if you were, you may extract it from a previous GAP release that still contained it.
-* [#2335](https://github.com/gap-system/gap/pull/2335) Removed several functions and variables that were deprecated for a long time: `DiagonalizeIntMatNormDriven`, `DeclarePackageDocumentation`, `KERNEL_VERSION`, `GAP_ROOT_PATHS`, `LOADED_PACKAGES`, `PACKAGES_VERSIONS`, `IsTuple`, `StateRandom`, `RestoreStateRandom`, `StatusRandom`, `FactorCosetOperation`, `ShrinkCoeffs`, `ExcludeFromAutoload`, `CharacterTableDisplayPrintLegendDefault`, `ConnectGroupAndCharacterTable`, `IsSemilatticeAsSemigroup`, `CreateCompletionFiles`, `PositionFirstComponent`, `ViewLength`
+* Remov multiple undocumented internal functions. Nobody should have been using them, but if you were, you may extract it from a previous GAP release that still contained it.
+* [#2335](https://github.com/gap-system/gap/pull/2335) Remov several functions and variables that were deprecated for a long time: `DiagonalizeIntMatNormDriven`, `DeclarePackageDocumentation`, `KERNEL_VERSION`, `GAP_ROOT_PATHS`, `LOADED_PACKAGES`, `PACKAGES_VERSIONS`, `IsTuple`, `StateRandom`, `RestoreStateRandom`, `StatusRandom`, `FactorCosetOperation`, `ShrinkCoeffs`, `ExcludeFromAutoload`, `CharacterTableDisplayPrintLegendDefault`, `ConnectGroupAndCharacterTable`, `IsSemilatticeAsSemigroup`, `CreateCompletionFiles`, `PositionFirstComponent`, `ViewLength`
 * [#2502](https://github.com/gap-system/gap/pull/2502) Various kernel functions now validate their inputs more carefully (making it harder to produce bad effects by accidentally passing bad data to them)
