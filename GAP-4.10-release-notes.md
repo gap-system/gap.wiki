@@ -27,7 +27,8 @@ IsomorphismGroups(G,PcGroupCode(CodePcGroup(G),Size(G)))<>fail;
 * [#2053](https://github.com/gap-system/gap/pull/2053) Faster computation of modular inverses of integers
 * [#2061](https://github.com/gap-system/gap/pull/2061),
   [#2086](https://github.com/gap-system/gap/pull/2086),
-  [#2159](https://github.com/gap-system/gap/pull/2159) Speed up `GcdInt`, `LcmInt`, `PValuation`, `RootInt`, `SmallestRootInt`, `IsPrimePowerInt`
+  [#2159](https://github.com/gap-system/gap/pull/2159),
+  [#2306](https://github.com/gap-system/gap/pull/2306) Speed up `GcdInt`, `LcmInt`, `PValuation`, `RootInt`, `SmallestRootInt`, `IsPrimePowerInt`
 * [#2063](https://github.com/gap-system/gap/pull/2063) Teach GAP that BPSW pseudo primes < 2^64 are all known to be prime (the previous limit was 10^13)
 * [#2091](https://github.com/gap-system/gap/pull/2091) Refactor `DeclareAttribute` and `NewAttribute` (arguments are now verified stricter)
 * [#2115](https://github.com/gap-system/gap/pull/2115),
@@ -42,14 +43,22 @@ IsomorphismGroups(G,PcGroupCode(CodePcGroup(G),Size(G)))<>fail;
 * [#2274](https://github.com/gap-system/gap/pull/2274) Ensure uniform printing of macfloats nan, inf, -inf across different operating systems
 * [#2308](https://github.com/gap-system/gap/pull/2308) The method selection code was rewritten from GAP to C
 * [#2383](https://github.com/gap-system/gap/pull/2383) Speed improvements for automorphism groups
+* [#2496](https://github.com/gap-system/gap/pull/2496) Finite groups of order not divisible by 4 are solvable
 
 ## Fixed bugs that could lead to crashes:
 
+* [#2154](https://github.com/gap-system/gap/pull/2154),
+  [#2294](https://github.com/gap-system/gap/pull/2294),
+  [#2344](https://github.com/gap-system/gap/pull/2344),
+  [#2353](https://github.com/gap-system/gap/pull/2353)
+  Fix several potential (albeit rare) crashes related to garbage collection
 * [#2196](https://github.com/gap-system/gap/pull/2196) Fix crash in `HasKeyBag` on SPARC Solaris 11
-* [#2294](https://github.com/gap-system/gap/pull/2294) Fix several potential (albeit rare) crashes related to garbage collection
-* [#2477](https://github.com/gap-system/gap/pull/2477) Fix crash if ~ is used to modify list
+* [#2477](https://github.com/gap-system/gap/pull/2477) Fix crash if `~` is used to modify list
+* [#2601](https://github.com/gap-system/gap/pull/2601) Fix crash in `MakeImmutable(rec(x:=~));`
+* [#2665](https://github.com/gap-system/gap/pull/2665) Fix crash when empty filename is passed
 
 ## Fixed bugs that could lead to incorrect results:
+
 * [#2085](https://github.com/gap-system/gap/pull/2085) Fix bugs in `JenningsLieAlgebra` and `PCentralLieAlgebra` that could e.g. lead to incorrect `LieLowerCentralSeries` results
 * [#2183](https://github.com/gap-system/gap/pull/2183) Fix bug in `ValueMolienSeries` that could lead to `ValueMolienSeries(m,0)` not being 1
 * [#2198](https://github.com/gap-system/gap/pull/2198) Make multiplication of larger integers by tiny floats commutative (e.g. now 10.^-300 * 10^400 and 10^400 * 10.^-300 both give infinity, while before 10^400 * 10.^-300 gave 1.e+100); also ensure various strange inputs, like `rec() ^ 1;`, produce an error (instead of setting `a^1 = a` and `1*a = a` for almost any kind of object)
