@@ -64,4 +64,6 @@ IsomorphismGroups(G,PcGroupCode(CodePcGroup(G),Size(G)))<>fail;
 
 ## Removed or obsolete functionality
 
-* [#2502](https://github.com/gap-system/gap/pull/2502) Various kernel functions now validate their inputs more carefully (making it harder to produce bad effects by accidentally passing bad data to them).
+* We removed several undocumented internal functions. No code should have been using them, but if you were, you may extract it from a previous GAP release that still contained it.
+* [#2335](https://github.com/gap-system/gap/pull/2335) Removed several functions and variables that were deprecated for a long time: `DiagonalizeIntMatNormDriven`, `DeclarePackageDocumentation`, `KERNEL_VERSION`, `GAP_ROOT_PATHS`, `LOADED_PACKAGES`, `PACKAGES_VERSIONS`, `IsTuple`, `StateRandom`, `RestoreStateRandom`, `StatusRandom`, `FactorCosetOperation`, `ShrinkCoeffs`, `ExcludeFromAutoload`, `CharacterTableDisplayPrintLegendDefault`, `ConnectGroupAndCharacterTable`, `IsSemilatticeAsSemigroup`, `CreateCompletionFiles`, `PositionFirstComponent`, `ViewLength`
+* [#2502](https://github.com/gap-system/gap/pull/2502) Various kernel functions now validate their inputs more carefully (making it harder to produce bad effects by accidentally passing bad data to them)
