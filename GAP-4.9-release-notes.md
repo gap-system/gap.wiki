@@ -1,8 +1,11 @@
-# TODO: Updates between GAP 4.9.1 and GAP 4.9.2
-
 Queries for more updates/PRs: 
-1. [is:pr milestone:"GAP 4.9.2" is:closed -label:"release notes: not needed" -label:"release notes: added" is:merged ](https://github.com/gap-system/gap/pulls?utf8=✓&q=is%3Apr+milestone%3A%22GAP+4.9.2%22+is%3Aclosed+-label%3A%22release+notes%3A+not+needed%22+-label%3A%22release+notes%3A+added%22+is%3Amerged)
+1. [is:pr milestone:"GAP 4.9.3" is:closed -label:"release notes: not needed" -label:"release notes: added" is:merged ](https://github.com/gap-system/gap/pulls?utf8=✓&q=is%3Apr+milestone%3A%22GAP+4.9.3%22+is%3Aclosed+-label%3A%22release+notes%3A+not+needed%22+-label%3A%22release+notes%3A+added%22+is%3Amerged)
 2. [is:pr is:closed is:merged -label:"release notes: not needed" -label:"release notes: added" label:backport-to-4.9](https://github.com/gap-system/gap/pulls?utf8=✓&q=is%3Apr++is%3Aclosed+is%3Amerged+-label%3A%22release+notes%3A+not+needed%22+-label%3A%22release+notes%3A+added%22+label%3Abackport-to-4.9+)
+
+# TODO: Updates between GAP 4.9.2 and GAP 4.9.3
+* [#2617](https://github.com/gap-system/gap/pull/2617) Fix HighestWeightModule for Lie algebras in certain cases
+
+# Updates between GAP 4.9.1 and GAP 4.9.2
 
 Changes, ordered by id
 * [#2421](https://github.com/gap-system/gap/pull/2421) Fixed a bug in iterating over an empty cartesian product [Reported by @isadofschi]
