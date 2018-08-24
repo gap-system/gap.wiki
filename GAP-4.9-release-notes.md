@@ -4,6 +4,7 @@ Queries for more updates/PRs:
 
 # TODO: Updates between GAP 4.9.2 and GAP 4.9.3
 * [#2617](https://github.com/gap-system/gap/pull/2617) Fix HighestWeightModule for Lie algebras in certain cases
+* [#2691](https://github.com/gap-system/gap/pull/2691) kernel: fix GAP_STATIC_ASSERT fallback code
 
 # Updates between GAP 4.9.1 and GAP 4.9.2
 
