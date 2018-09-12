@@ -59,7 +59,8 @@ It is now possible to use the garbage collector of the [Julia language](https://
   [#2242](https://github.com/gap-system/gap/pull/2242),
   [#2294](https://github.com/gap-system/gap/pull/2294),
   [#2344](https://github.com/gap-system/gap/pull/2344),
-  [#2353](https://github.com/gap-system/gap/pull/2353)
+  [#2353](https://github.com/gap-system/gap/pull/2353),
+  [#2736](https://github.com/gap-system/gap/pull/2736)
   Fix several potential (albeit rare) crashes related to garbage collection
 * [#2196](https://github.com/gap-system/gap/pull/2196) Fix crash in `HasKeyBag` on SPARC Solaris 11
 * [#2305](https://github.com/gap-system/gap/pull/2305) Fix crash in `PartialPerm([1,2,8],[3,4,1,2]);`
@@ -89,6 +90,6 @@ It is now possible to use the garbage collector of the [Julia language](https://
 
 ## Removed or obsolete functionality
 
-* Remov multiple undocumented internal functions. Nobody should have been using them, but if you were, you may extract it from a previous GAP release that still contained it.
+* Remove multiple undocumented internal functions. Nobody should have been using them, but if you were, you may extract it from a previous GAP release that still contained it. ([#2670](https://github.com/gap-system/gap/pull/2670), [#2781](https://github.com/gap-system/gap/pull/2781/files) and more)
 * [#2335](https://github.com/gap-system/gap/pull/2335) Remov several functions and variables that were deprecated for a long time: `DiagonalizeIntMatNormDriven`, `DeclarePackageDocumentation`, `KERNEL_VERSION`, `GAP_ROOT_PATHS`, `LOADED_PACKAGES`, `PACKAGES_VERSIONS`, `IsTuple`, `StateRandom`, `RestoreStateRandom`, `StatusRandom`, `FactorCosetOperation`, `ShrinkCoeffs`, `ExcludeFromAutoload`, `CharacterTableDisplayPrintLegendDefault`, `ConnectGroupAndCharacterTable`, `IsSemilatticeAsSemigroup`, `CreateCompletionFiles`, `PositionFirstComponent`, `ViewLength`
 * [#2502](https://github.com/gap-system/gap/pull/2502) Various kernel functions now validate their inputs more carefully (making it harder to produce bad effects by accidentally passing bad data to them)
