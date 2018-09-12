@@ -7,9 +7,11 @@ https://github.com/gap-system/gap/pulls?utf8=✓&q=is%3Apr+-label%3A%22release+n
 
 ### libGAP (WIP)
 
-We now provide a semi-official way to allow 3rd party code to link GAP as a library; this is based on the `libGAP` code by [SageMath](http://www.sagemath.org), but different. We hope that a future version of SageMath can drop its custom modifications for GAP and use this interface instead.
+We now provide a semi-official way to allow 3rd party code to link GAP as a library; this is based on the `libGAP` code by [SageMath](http://www.sagemath.org), but different. We hope that a future version of SageMath can drop its custom modifications for GAP and use this interface instead. If you are interested in this kind of interface, please get in touch with us to help us improve it. See also [this email](https://mail.gap-system.org/pipermail/gap/2018-August/001123.html).
 * [#1609](https://github.com/gap-system/gap/pull/1690) Add a callback to `FuncJUMP_TO_CATCH`
 * [#2528](https://github.com/gap-system/gap/pull/2528) Add `IsLIBGAP` constant
+* [#2702](https://github.com/gap-system/gap/pull/2702) Add GAP kernel API
+* [#2723](https://github.com/gap-system/gap/pull/2723) Introduce command line options `--norepl` and `--nointeract`
 
 ### Reduce impact of immediate methods
 
@@ -21,6 +23,10 @@ TODO: Together with [#2383  Speed improvements for automorphism groups](https://
 G:=PcGroupCode( 741231213963541373679312045151639276850536621925972119311,11664);;
 IsomorphismGroups(G,PcGroupCode(CodePcGroup(G),Size(G)))<>fail;
 ```
+
+### Experimental support for using the Julia garbage collector
+
+It is now possible to use the garbage collector of the [Julia language](https://julialang.org) instead of GAP's traditional GASMAN garbage collector. Warning: right now, this is *slower*, and also requires a patched version of Julia. [#2793](https://github.com/gap-system/gap/pull/2793), [#2092](https://github.com/gap-system/gap/pull/2092)
 
 ## Improved and extended functionality:
 * [#2041](https://github.com/gap-system/gap/pull/2041) Teach `FrattiniSubgroup` methods to check for solvability 
