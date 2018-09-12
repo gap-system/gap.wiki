@@ -67,6 +67,7 @@ It is now possible to use the garbage collector of the [Julia language](https://
 * [#2477](https://github.com/gap-system/gap/pull/2477) Fix crash if `~` is used to modify list
 * [#2601](https://github.com/gap-system/gap/pull/2601) Fix crash in `MakeImmutable(rec(x:=~));`
 * [#2665](https://github.com/gap-system/gap/pull/2665) Fix crash when empty filename is passed
+* [#2711](https://github.com/gap-system/gap/pull/2711) Fix crash when tracing buggy attribute/property methods that fail to return a value
 
 ## Fixed bugs that could lead to incorrect results:
 
