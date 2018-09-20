@@ -58,6 +58,7 @@ p-groups. In addition, code in the GAP library and in packages using
 * [#2135](https://github.com/gap-system/gap/pull/2136) Add `shortname` entry to record returned by `IsomorphismTypeInfoFiniteSimpleGroup`
 * [#2181](https://github.com/gap-system/gap/pull/2181) Implement `Union(X,Y)`, where `X` and `Y` are in `PositiveIntegers, NonnegativeIntegers, Integers, GaussianIntegers, Rationals, GaussianRationals, Cyclotomics`, at least where a suitable output object exists (we already provided `Intersection(X,Y)` for a long time)
 * [#2185](https://github.com/gap-system/gap/pull/2185) Implement `IsCentral(M,x)`, where `M` is a magma, monoid, group, ring, algebra, ... and `x` an element of `M` (the documentation already claimed that these exist for a long time) 
+* [#2200](https://github.com/gap-system/gap/pull/2200) Add `StringFormatted`, `PrintFormatted`, `PrintToFormatted`
 * [#2223](https://github.com/gap-system/gap/pull/2223) Add global function `PositionsBound` which returns the set of all bound positions in a given list
 * [#2224](https://github.com/gap-system/gap/pull/2224),
   [#2243](https://github.com/gap-system/gap/pull/2243),
@@ -72,7 +73,15 @@ p-groups. In addition, code in the GAP library and in packages using
 * [#2383](https://github.com/gap-system/gap/pull/2383) Speed improvements for automorphism groups
 * [#2393](https://github.com/gap-system/gap/pull/2393) Track location of `InstallMethod` and `InstallImmediateMethod`
 * [#2422](https://github.com/gap-system/gap/pull/2422) Improve tracking of `InstallMethod` and `DeclareOperation`
+* [#2426](https://github.com/gap-system/gap/pull/2426) Speed up `InverseMatMod` with integer modulus
+* [#2456](https://github.com/gap-system/gap/pull/2456) Add `PrintString` and `ViewString` methods for character tables
+* [#2474](https://github.com/gap-system/gap/pull/2474) `IsConstantRationalFunction` and `IsUnivariateRationalFunction` return `false` if input isn't a rational function (instead of an error)
+* [#2474](https://github.com/gap-system/gap/pull/2474) Add methods for multiplying rational functions over arbitrary rings by rationals
 * [#2496](https://github.com/gap-system/gap/pull/2496) Finite groups whose order is not divisible by 4 are immediately marked as solvable
+* [#2509](https://github.com/gap-system/gap/pull/2509) Rewrite support for `.gz` compressed files to use `zlib`, now works on Windows
+* [#2519](https://github.com/gap-system/gap/pull/2519),
+  [#2524](https://github.com/gap-system/gap/pull/2524),
+  [#2531](https://github.com/gap-system/gap/pull/2531) `Test` now rejects empty inputs and warns if the input contains no test
 
 ## Changed documentation
 
@@ -94,6 +103,7 @@ p-groups. In addition, code in the GAP library and in packages using
 * [#2196](https://github.com/gap-system/gap/pull/2196) Fix crash in `HasKeyBag` on SPARC Solaris 11
 * [#2305](https://github.com/gap-system/gap/pull/2305) Fix crash in `PartialPerm([1,2,8],[3,4,1,2]);`
 * [#2477](https://github.com/gap-system/gap/pull/2477) Fix crash if `~` is used to modify list
+* [#2499](https://github.com/gap-system/gap/pull/2499) Fix crash in the kernel functions ``{8,16,32}Bits_ExponentSums3`
 * [#2601](https://github.com/gap-system/gap/pull/2601) Fix crash in `MakeImmutable(rec(x:=~));`
 * [#2665](https://github.com/gap-system/gap/pull/2665) Fix crash when empty filename is passed
 * [#2711](https://github.com/gap-system/gap/pull/2711) Fix crash when tracing buggy attribute/property methods that fail to return a value
@@ -106,6 +116,8 @@ p-groups. In addition, code in the GAP library and in packages using
 * [#2198](https://github.com/gap-system/gap/pull/2198) Make multiplication of larger integers by tiny floats commutative (e.g. now 10.^-300 * 10^400 and 10^400 * 10.^-300 both give infinity, while before 10^400 * 10.^-300 gave 1.e+100); also ensure various strange inputs, like `rec() ^ 1;`, produce an error (instead of setting `a^1 = a` and `1*a = a` for almost any kind of object)
 * [#2275](https://github.com/gap-system/gap/pull/2275),
   [#2280](https://github.com/gap-system/gap/pull/2280) Fix `IsFinitelyGeneratedGroup` and `IsFinitelyGeneratedMonoid` to not (incorrectly) assume that a given infinite generating set implies that there is no finite generating set
+* [#2311](https://github.com/gap-system/gap/pull/2311) Don't set `IsFinitelyGeneratedGroup` for finitely generated magmas which are not groups
+* [#2452](https://github.com/gap-system/gap/pull/2452) Fix bug that allowed creating empty magmas in the filters `IsTrivial` and `IsMagmaWithInverses`
 
 ## Fixed bugs that could lead to break loops:
 
@@ -117,9 +129,12 @@ p-groups. In addition, code in the GAP library and in packages using
 ## Other fixed bugs:
 
 * [#2220](https://github.com/gap-system/gap/pull/2220) Don't set `IsSubsetLocallyFiniteGroup` filter for finite fields
+* [#2268](https://github.com/gap-system/gap/pull/2268) Handle spaces in filenames of gziped filenames
 * [#2269](https://github.com/gap-system/gap/pull/2269),
   [#2660](https://github.com/gap-system/gap/pull/2660) Fix some issues with the interface between GAP and xgap (or other similar frontends for GAP)
 * [#2315](https://github.com/gap-system/gap/pull/2315) Prevent creation of groups of floats, just like we prevent creation of groups of cyclotomics
+* [#2533](https://github.com/gap-system/gap/pull/2533) Fix composing a map with an identity map to not produce a range that is too big
+* [#2613](https://github.com/gap-system/gap/pull/2613) Fix the generators of `OmegaZero(2m+1,2^k)`
 * [#2672](https://github.com/gap-system/gap/pull/2672) Fix `MakeImmutable` for weak pointer objects, which previously failed to make subobjects immutable
 
 ## Removed or obsolete functionality
