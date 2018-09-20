@@ -28,6 +28,21 @@ IsomorphismGroups(G,PcGroupCode(CodePcGroup(G),Size(G)))<>fail;
 
 It is now possible to use the garbage collector of the [Julia language](https://julialang.org) instead of GAP's traditional GASMAN garbage collector. Warning: right now, this is *slower*, and also requires a patched version of Julia. [#2793](https://github.com/gap-system/gap/pull/2793), [#2092](https://github.com/gap-system/gap/pull/2092)
 
+### Change definition of `IsPGroup` to *not* require finiteness
+
+In the past, the GAP manual entry for `IsPGroup` defined p-groups as being
+finite groups, which differs from the most commonly used definition for
+p-groups. Note however that there was not actual implication installed from
+`IsPGroup` to `IsFinite`, so it always was possible to actually created
+infinite groups in the filter `IsPGroup`.
+
+In GAP 4.10, we adjusted (in [#1545](https://github.com/gap-system/gap/pull/1545))
+the documentation for `IsPGroup` to the commonly accepted definition for
+p-groups. In addition, code in the GAP library and in packages using
+`IsPGroup` was audited and (in a very few cases) adjusted to explicitly check
+`IsFinite`.
+
+
 ## Improved and extended functionality:
 * [#2041](https://github.com/gap-system/gap/pull/2041) Teach `FrattiniSubgroup` methods to check for solvability 
 * [#2053](https://github.com/gap-system/gap/pull/2053) Faster computation of modular inverses of integers
@@ -40,18 +55,32 @@ It is now possible to use the garbage collector of the [Julia language](https://
 * [#2115](https://github.com/gap-system/gap/pull/2115),
   [#2204](https://github.com/gap-system/gap/pull/2204),
   [#2272](https://github.com/gap-system/gap/pull/2272) Allow (optionally) passing a random source to many more `Random` methods than before, and also to `RandomList`
+* [#2135](https://github.com/gap-system/gap/pull/2136) Add `shortname` entry to record returned by `IsomorphismTypeInfoFiniteSimpleGroup`
 * [#2181](https://github.com/gap-system/gap/pull/2181) Implement `Union(X,Y)`, where `X` and `Y` are in `PositiveIntegers, NonnegativeIntegers, Integers, GaussianIntegers, Rationals, GaussianRationals, Cyclotomics`, at least where a suitable output object exists (we already provided `Intersection(X,Y)` for a long time)
 * [#2185](https://github.com/gap-system/gap/pull/2185) Implement `IsCentral(M,x)`, where `M` is a magma, monoid, group, ring, algebra, ... and `x` an element of `M` (the documentation already claimed that these exist for a long time) 
 * [#2223](https://github.com/gap-system/gap/pull/2223) Add global function `PositionsBound` which returns the set of all bound positions in a given list
 * [#2224](https://github.com/gap-system/gap/pull/2224),
   [#2243](https://github.com/gap-system/gap/pull/2243),
   [#2340](https://github.com/gap-system/gap/pull/2340) Improve `ShowImpliedFilters` output
+* [#2225](https://github.com/gap-system/gap/pull/2225) Improve `LocationFunc` for kernel function
 * [#2242](https://github.com/gap-system/gap/pull/2242) Add global function `CyclesFromList`
+* [#2244](https://github.com/gap-system/gap/pull/2244) Make `rank` argument to `InstallImmediateMethod` optional, similar to `InstallMethod`
 * [#2274](https://github.com/gap-system/gap/pull/2274) Ensure uniform printing of macfloats nan, inf, -inf across different operating systems
+* [#2287](https://github.com/gap-system/gap/pull/2287) Turn `IsInfiniteAbelianizationGroup` into a property and add some implications involving it #2287
 * [#2308](https://github.com/gap-system/gap/pull/2308) Method selection code was rewritten from GAP to C
-* [#2360](https://github.com/gap-system/gap/pull/2360) Document `DecomPoly` and `NormalizerViaRadical `
+* [#2326](https://github.com/gap-system/gap/pull/2326) Change `SimpleGroup` to perform better input validation and improve or correct error message for type 2E
 * [#2383](https://github.com/gap-system/gap/pull/2383) Speed improvements for automorphism groups
-* [#2496](https://github.com/gap-system/gap/pull/2496) Finite groups of order not divisible by 4 are solvable
+* [#2393](https://github.com/gap-system/gap/pull/2393) Track location of `InstallMethod` and `InstallImmediateMethod`
+* [#2422](https://github.com/gap-system/gap/pull/2422) Improve tracking of `InstallMethod` and `DeclareOperation`
+* [#2496](https://github.com/gap-system/gap/pull/2496) Finite groups whose order is not divisible by 4 are immediately marked as solvable
+
+## Changed documentation
+
+* [#2192](https://github.com/gap-system/gap/pull/2192) Add an example for `PRump`
+* [#2219](https://github.com/gap-system/gap/pull/2219) Add examples to the relations chapter
+* [#2360](https://github.com/gap-system/gap/pull/2360) Document `DecomPoly` and `NormalizerViaRadical`
+* [#2834](https://github.com/gap-system/gap/pull/2834) Improve manual section about Info classes
+* [#2366](https://github.com/gap-system/gap/pull/2366) Don't recommend avoiding `X`
 
 ## Fixed bugs that could lead to crashes:
 
@@ -72,6 +101,7 @@ It is now possible to use the garbage collector of the [Julia language](https://
 ## Fixed bugs that could lead to incorrect results:
 
 * [#2085](https://github.com/gap-system/gap/pull/2085) Fix bugs in `JenningsLieAlgebra` and `PCentralLieAlgebra` that could e.g. lead to incorrect `LieLowerCentralSeries` results
+* [#2113](https://github.com/gap-system/gap/pull/2113) Fix `IsMonomial` for reducible characters and some related improvements
 * [#2183](https://github.com/gap-system/gap/pull/2183) Fix bug in `ValueMolienSeries` that could lead to `ValueMolienSeries(m,0)` not being 1
 * [#2198](https://github.com/gap-system/gap/pull/2198) Make multiplication of larger integers by tiny floats commutative (e.g. now 10.^-300 * 10^400 and 10^400 * 10.^-300 both give infinity, while before 10^400 * 10.^-300 gave 1.e+100); also ensure various strange inputs, like `rec() ^ 1;`, produce an error (instead of setting `a^1 = a` and `1*a = a` for almost any kind of object)
 * [#2275](https://github.com/gap-system/gap/pull/2275),
@@ -79,12 +109,14 @@ It is now possible to use the garbage collector of the [Julia language](https://
 
 ## Fixed bugs that could lead to break loops:
 
+* [#2040](https://github.com/gap-system/gap/pull/2040) Raise error if eager float literal conversion fails (fixes [#1105](https://github.com/gap-system/gap/pull/1105))
 * [#2582](https://github.com/gap-system/gap/pull/2582) Fix `ExtendedVectors` for trivial vector spaces
 * [#2617](https://github.com/gap-system/gap/pull/2617) Fix `HighestWeightModule` for Lie algebras in certain cases
 * [#2829](https://github.com/gap-system/gap/pull/2829) Fix ShallowCopy for IteratorOfCartesianProduct
 
 ## Other fixed bugs:
 
+* [#2220](https://github.com/gap-system/gap/pull/2220) Don't set `IsSubsetLocallyFiniteGroup` filter for finite fields
 * [#2269](https://github.com/gap-system/gap/pull/2269),
   [#2660](https://github.com/gap-system/gap/pull/2660) Fix some issues with the interface between GAP and xgap (or other similar frontends for GAP)
 * [#2315](https://github.com/gap-system/gap/pull/2315) Prevent creation of groups of floats, just like we prevent creation of groups of cyclotomics
