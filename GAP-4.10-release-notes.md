@@ -81,6 +81,7 @@ It is now possible to use the garbage collector of the [Julia language](https://
 
 * [#2582](https://github.com/gap-system/gap/pull/2582) Fix `ExtendedVectors` for trivial vector spaces
 * [#2617](https://github.com/gap-system/gap/pull/2617) Fix `HighestWeightModule` for Lie algebras in certain cases
+* [#2829](https://github.com/gap-system/gap/pull/2829) Fix ShallowCopy for IteratorOfCartesianProduct
 
 ## Other fixed bugs:
 
