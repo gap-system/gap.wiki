@@ -63,7 +63,9 @@ p-groups. In addition, code in the GAP library and in packages using
 * [#2135](https://github.com/gap-system/gap/pull/2136) Add `shortname` entry to record returned by `IsomorphismTypeInfoFiniteSimpleGroup`
 * [#2181](https://github.com/gap-system/gap/pull/2181) Implement `Union(X,Y)`, where `X` and `Y` are in `PositiveIntegers, NonnegativeIntegers, Integers, GaussianIntegers, Rationals, GaussianRationals, Cyclotomics`, at least where a suitable output object exists (we already provided `Intersection(X,Y)` for a long time)
 * [#2185](https://github.com/gap-system/gap/pull/2185) Implement `IsCentral(M,x)`, where `M` is a magma, monoid, group, ring, algebra, ... and `x` an element of `M` (the documentation already claimed that these exist for a long time) 
+* [#2199](https://github.com/gap-system/gap/pull/2199) Optimize true/false conditions when coding if-statements
 * [#2200](https://github.com/gap-system/gap/pull/2200) Add `StringFormatted`, `PrintFormatted`, `PrintToFormatted`
+* [#2222](https://github.com/gap-system/gap/pull/2222) Turn hidden implications into actual implications
 * [#2223](https://github.com/gap-system/gap/pull/2223) Add global function `PositionsBound` which returns the set of all bound positions in a given list
 * [#2224](https://github.com/gap-system/gap/pull/2224),
   [#2243](https://github.com/gap-system/gap/pull/2243),
@@ -90,6 +92,9 @@ p-groups. In addition, code in the GAP library and in packages using
   [#2531](https://github.com/gap-system/gap/pull/2531) `Test` now rejects empty inputs and warns if the input contains no test
 * [#2577](https://github.com/gap-system/gap/pull/2577),
   [#2613](https://github.com/gap-system/gap/pull/2613) Add quadratic and bilinear add forms for `Omega(e,d,q)`
+* [#2598](https://github.com/gap-system/gap/pull/2598) Add `BannerFunction` to `PackageInfo.g`
+* [#2726](https://github.com/gap-system/gap/pull/2726) Validate `PackageInfo.g` when loading packages
+* [#2733](https://github.com/gap-system/gap/pull/2733) Minor performance improvements, code cleanup and very local fixes
 
 ## Changed documentation
 
@@ -128,6 +133,7 @@ p-groups. In addition, code in the GAP library and in packages using
   [#2280](https://github.com/gap-system/gap/pull/2280) Fix `IsFinitelyGeneratedGroup` and `IsFinitelyGeneratedMonoid` to not (incorrectly) assume that a given infinite generating set implies that there is no finite generating set
 * [#2311](https://github.com/gap-system/gap/pull/2311) Don't set `IsFinitelyGeneratedGroup` for finitely generated magmas which are not groups
 * [#2452](https://github.com/gap-system/gap/pull/2452) Fix bug that allowed creating empty magmas in the filters `IsTrivial` and `IsMagmaWithInverses`
+* [#2689](https://github.com/gap-system/gap/pull/2689) fix `LogFFE` to not return negative results on 32 bit systems
 * [#2766](https://github.com/gap-system/gap/pull/2766) Fix a bug that allowed creating corrupt permutations
 
 ## Fixed bugs that could lead to break loops:
@@ -144,7 +150,10 @@ p-groups. In addition, code in the GAP library and in packages using
 * [#2269](https://github.com/gap-system/gap/pull/2269),
   [#2660](https://github.com/gap-system/gap/pull/2660) Fix some issues with the interface between GAP and xgap (or other similar frontends for GAP)
 * [#2315](https://github.com/gap-system/gap/pull/2315) Prevent creation of groups of floats, just like we prevent creation of groups of cyclotomics
+* [#2350](https://github.com/gap-system/gap/pull/2350) Fix prompt after line continuation
+* [#2365](https://github.com/gap-system/gap/pull/2365) Fix tracing of mutable variants of `One`/`Zero`/`Inv`/`AInv`
 * [#2398](https://github.com/gap-system/gap/pull/2398) Fix `PositionStream` to report correct position
+* [#2467](https://github.com/gap-system/gap/pull/2467) Fix support for identifiers of length 1023; and more
 * [#2533](https://github.com/gap-system/gap/pull/2533) Fix composing a map with an identity map to not produce a range that is too big
 * [#2672](https://github.com/gap-system/gap/pull/2672) Fix `MakeImmutable` for weak pointer objects, which previously failed to make subobjects immutable
 
@@ -153,3 +162,4 @@ p-groups. In addition, code in the GAP library and in packages using
 * Remove multiple undocumented internal functions. Nobody should have been using them, but if you were, you may extract it from a previous GAP release that still contained it. ([#2670](https://github.com/gap-system/gap/pull/2670), [#2781](https://github.com/gap-system/gap/pull/2781/files) and more)
 * [#2335](https://github.com/gap-system/gap/pull/2335) Remov several functions and variables that were deprecated for a long time: `DiagonalizeIntMatNormDriven`, `DeclarePackageDocumentation`, `KERNEL_VERSION`, `GAP_ROOT_PATHS`, `LOADED_PACKAGES`, `PACKAGES_VERSIONS`, `IsTuple`, `StateRandom`, `RestoreStateRandom`, `StatusRandom`, `FactorCosetOperation`, `ShrinkCoeffs`, `ExcludeFromAutoload`, `CharacterTableDisplayPrintLegendDefault`, `ConnectGroupAndCharacterTable`, `IsSemilatticeAsSemigroup`, `CreateCompletionFiles`, `PositionFirstComponent`, `ViewLength`
 * [#2502](https://github.com/gap-system/gap/pull/2502) Various kernel functions now validate their inputs more carefully (making it harder to produce bad effects by accidentally passing bad data to them)
+* [#2700](https://github.com/gap-system/gap/pull/2700) Forbid constructors with 0 arguments (they were never meaningful)
