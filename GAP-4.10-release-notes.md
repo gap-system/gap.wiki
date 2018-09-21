@@ -156,6 +156,7 @@ p-groups. In addition, code in the GAP library and in packages using
 * [#2467](https://github.com/gap-system/gap/pull/2467) Fix support for identifiers of length 1023; and more
 * [#2533](https://github.com/gap-system/gap/pull/2533) Fix composing a map with an identity map to not produce a range that is too big
 * [#2672](https://github.com/gap-system/gap/pull/2672) Fix `MakeImmutable` for weak pointer objects, which previously failed to make subobjects immutable
+* [#2716](https://github.com/gap-system/gap/pull/2716) When seeding a MersenneTwister from a string, the last few characters would not be used if the string length was not a multiple of 4. Fixing this may lead to different series of random numbers being generated.
 
 ## Removed or obsolete functionality
 
