@@ -79,6 +79,7 @@ p-groups. In addition, code in the GAP library and in packages using
 * [#2393](https://github.com/gap-system/gap/pull/2393) Track location of `InstallMethod` and `InstallImmediateMethod`
 * [#2422](https://github.com/gap-system/gap/pull/2422) Improve tracking of `InstallMethod` and `DeclareOperation`
 * [#2426](https://github.com/gap-system/gap/pull/2426) Speed up `InverseMatMod` with integer modulus
+* [#2427](https://github.com/gap-system/gap/pull/2427) Fix an complete support for custom functions (objects which can be called like a function using `obj(arg)` syntax)
 * [#2456](https://github.com/gap-system/gap/pull/2456) Add `PrintString` and `ViewString` methods for character tables
 * [#2474](https://github.com/gap-system/gap/pull/2474) `IsConstantRationalFunction` and `IsUnivariateRationalFunction` return `false` if input isn't a rational function (instead of an error)
 * [#2474](https://github.com/gap-system/gap/pull/2474) Add methods for multiplying rational functions over arbitrary rings by rationals
@@ -87,14 +88,17 @@ p-groups. In addition, code in the GAP library and in packages using
 * [#2519](https://github.com/gap-system/gap/pull/2519),
   [#2524](https://github.com/gap-system/gap/pull/2524),
   [#2531](https://github.com/gap-system/gap/pull/2531) `Test` now rejects empty inputs and warns if the input contains no test
+* [#2577](https://github.com/gap-system/gap/pull/2577),
+  [#2613](https://github.com/gap-system/gap/pull/2613) Add quadratic and bilinear add forms for `Omega(e,d,q)`
 
 ## Changed documentation
 
 * [#2192](https://github.com/gap-system/gap/pull/2192) Add an example for `PRump`
 * [#2219](https://github.com/gap-system/gap/pull/2219) Add examples to the relations chapter
 * [#2360](https://github.com/gap-system/gap/pull/2360) Document `DecomPoly` and `NormalizerViaRadical`
-* [#2834](https://github.com/gap-system/gap/pull/2834) Improve manual section about Info classes
 * [#2366](https://github.com/gap-system/gap/pull/2366) Don't recommend avoiding `X`
+* [#2432](https://github.com/gap-system/gap/pull/2432) Correct a claim about the index of `Omega2432` in `SO2432`
+* [#2834](https://github.com/gap-system/gap/pull/2834) Improve manual section about Info classes
 
 ## Fixed bugs that could lead to crashes:
 
@@ -112,6 +116,7 @@ p-groups. In addition, code in the GAP library and in packages using
 * [#2601](https://github.com/gap-system/gap/pull/2601) Fix crash in `MakeImmutable(rec(x:=~));`
 * [#2665](https://github.com/gap-system/gap/pull/2665) Fix crash when empty filename is passed
 * [#2711](https://github.com/gap-system/gap/pull/2711) Fix crash when tracing buggy attribute/property methods that fail to return a value
+* [#2766](https://github.com/gap-system/gap/pull/2766) Fix obscure crashes by using `a!{l}` syntax inside a function (this syntax never was fully implemented and was unusable, and now has been removed)
 
 ## Fixed bugs that could lead to incorrect results:
 
@@ -123,6 +128,7 @@ p-groups. In addition, code in the GAP library and in packages using
   [#2280](https://github.com/gap-system/gap/pull/2280) Fix `IsFinitelyGeneratedGroup` and `IsFinitelyGeneratedMonoid` to not (incorrectly) assume that a given infinite generating set implies that there is no finite generating set
 * [#2311](https://github.com/gap-system/gap/pull/2311) Don't set `IsFinitelyGeneratedGroup` for finitely generated magmas which are not groups
 * [#2452](https://github.com/gap-system/gap/pull/2452) Fix bug that allowed creating empty magmas in the filters `IsTrivial` and `IsMagmaWithInverses`
+* [#2766](https://github.com/gap-system/gap/pull/2766) Fix a bug that allowed creating corrupt permutations
 
 ## Fixed bugs that could lead to break loops:
 
@@ -138,8 +144,8 @@ p-groups. In addition, code in the GAP library and in packages using
 * [#2269](https://github.com/gap-system/gap/pull/2269),
   [#2660](https://github.com/gap-system/gap/pull/2660) Fix some issues with the interface between GAP and xgap (or other similar frontends for GAP)
 * [#2315](https://github.com/gap-system/gap/pull/2315) Prevent creation of groups of floats, just like we prevent creation of groups of cyclotomics
+* [#2398](https://github.com/gap-system/gap/pull/2398) Fix `PositionStream` to report correct position
 * [#2533](https://github.com/gap-system/gap/pull/2533) Fix composing a map with an identity map to not produce a range that is too big
-* [#2613](https://github.com/gap-system/gap/pull/2613) Fix the generators of `OmegaZero(2m+1,2^k)`
 * [#2672](https://github.com/gap-system/gap/pull/2672) Fix `MakeImmutable` for weak pointer objects, which previously failed to make subobjects immutable
 
 ## Removed or obsolete functionality
