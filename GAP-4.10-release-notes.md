@@ -75,6 +75,9 @@ p-groups. In addition, code in the GAP library and in packages using
 * [#2244](https://github.com/gap-system/gap/pull/2244) Make `rank` argument to `InstallImmediateMethod` optional, similar to `InstallMethod`
 * [#2274](https://github.com/gap-system/gap/pull/2274) Ensure uniform printing of macfloats nan, inf, -inf across different operating systems
 * [#2287](https://github.com/gap-system/gap/pull/2287) Turn `IsInfiniteAbelianizationGroup` into a property and add some implications involving it #2287
+* [#2293](https://github.com/gap-system/gap/pull/2293),
+  [#2602](https://github.com/gap-system/gap/pull/2602),
+  [#2718](https://github.com/gap-system/gap/pull/2718) Improved and documented various kernel and memory debugging facilities (requires recompiling GAP with `--enable-debug`, `--enable-valgrind` resp. `--enable-memory-checking`)
 * [#2308](https://github.com/gap-system/gap/pull/2308) Method selection code was rewritten from GAP to C
 * [#2326](https://github.com/gap-system/gap/pull/2326) Change `SimpleGroup` to perform better input validation and improve or correct error message for type 2E
 * [#2383](https://github.com/gap-system/gap/pull/2383) Speed improvements for automorphism groups
@@ -93,6 +96,7 @@ p-groups. In addition, code in the GAP library and in packages using
 * [#2577](https://github.com/gap-system/gap/pull/2577),
   [#2613](https://github.com/gap-system/gap/pull/2613) Add quadratic and bilinear add forms for `Omega(e,d,q)`
 * [#2598](https://github.com/gap-system/gap/pull/2598) Add `BannerFunction` to `PackageInfo.g`
+* [#2684](https://github.com/gap-system/gap/pull/2684) Add `NormalSubgroups` methods for symmetric and alternating permutation groups
 * [#2726](https://github.com/gap-system/gap/pull/2726) Validate `PackageInfo.g` when loading packages
 * [#2733](https://github.com/gap-system/gap/pull/2733) Minor performance improvements, code cleanup and very local fixes
 
@@ -103,6 +107,7 @@ p-groups. In addition, code in the GAP library and in packages using
 * [#2360](https://github.com/gap-system/gap/pull/2360) Document `DecomPoly` and `NormalizerViaRadical`
 * [#2366](https://github.com/gap-system/gap/pull/2366) Don't recommend avoiding `X`
 * [#2432](https://github.com/gap-system/gap/pull/2432) Correct a claim about the index of `Omega2432` in `SO2432`
+* [#2681](https://github.com/gap-system/gap/pull/2681) Documented `ClassPositionsOfSolvableRadical` and `CharacterTableOfNormalSubgroup`
 * [#2834](https://github.com/gap-system/gap/pull/2834) Improve manual section about Info classes
 
 ## Fixed bugs that could lead to crashes:
@@ -155,8 +160,12 @@ p-groups. In addition, code in the GAP library and in packages using
 * [#2398](https://github.com/gap-system/gap/pull/2398) Fix `PositionStream` to report correct position
 * [#2467](https://github.com/gap-system/gap/pull/2467) Fix support for identifiers of length 1023; and more
 * [#2533](https://github.com/gap-system/gap/pull/2533) Fix composing a map with an identity map to not produce a range that is too big
+* [#2638](https://github.com/gap-system/gap/pull/2638) Fix result of `Random` on 64 bit big endian system to match those on little endian, and on 32 bit big endian
 * [#2672](https://github.com/gap-system/gap/pull/2672) Fix `MakeImmutable` for weak pointer objects, which previously failed to make subobjects immutable
+* [#2674](https://github.com/gap-system/gap/pull/2674) fix SaveWorkspace to return false in case of an error, and true only if successful
+* [#2681](https://github.com/gap-system/gap/pull/2681) Fix `Display` for the character table of a trivial group
 * [#2716](https://github.com/gap-system/gap/pull/2716) When seeding a MersenneTwister from a string, the last few characters would not be used if the string length was not a multiple of 4. Fixing this may lead to different series of random numbers being generated.
+* [#2720](https://github.com/gap-system/gap/pull/2720) Reject workspaces made in a GAP with readline support in a GAP without, and vice versa, instead of crashing
 
 ## Removed or obsolete functionality
 
