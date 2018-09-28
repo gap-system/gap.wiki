@@ -12,7 +12,15 @@ For each pull request there, decide what to do with it: if it should be mentione
 
 ### libGAP (WIP)
 
-We now provide a semi-official way to allow 3rd party code to link GAP as a library; this is based on the `libGAP` code by [SageMath](http://www.sagemath.org), but different. We hope that a future version of SageMath can drop its custom modifications for GAP and use this interface instead. If you are interested in this kind of interface, please get in touch with us to help us improve it. See also [this email](https://mail.gap-system.org/pipermail/gap/2018-August/001123.html).
+We now provide a semi-official way to allow 3rd party code to link GAP as a
+library; this is based on the `libGAP` code by
+[SageMath](http://www.sagemath.org), but different. We hope that a future
+version of SageMath can drop its custom modifications for GAP and use this
+interface instead. If you are interested in this kind of interface, please
+get in touch with us to help us improve it.
+See also [this email](https://mail.gap-system.org/pipermail/gap/2018-August/001123.html).
+
+Relevant pull requests:
 * [#1609](https://github.com/gap-system/gap/pull/1690) Add a callback to `FuncJUMP_TO_CATCH`
 * [#2528](https://github.com/gap-system/gap/pull/2528) Add `IsLIBGAP` constant
 * [#2702](https://github.com/gap-system/gap/pull/2702) Add GAP kernel API
@@ -20,14 +28,42 @@ We now provide a semi-official way to allow 3rd party code to link GAP as a libr
 
 ### Reduce impact of immediate methods
 
-TODO: write some text for this
-* [#2522](https://github.com/gap-system/gap/pull/2522)
+GAP allows declaring so-called "immediate methods". The idea is that these
+are very simple and fast methods which are immediately called if certain
+information about an object becomes known, in order to perform some quick
+deduction. For example, if the size of a group is set, there might be
+immediate methods which update the filters `IsFinite` and `IsTrivial` of the
+group suitably.
 
-TODO: Together with [#2383  Speed improvements for automorphism groups](https://github.com/gap-system/gap/pull/2383), this speeds up the following example by a factor of 4-5:
+While this can be very elegant and useful in interactive GAP sessions, the
+overhead for running these immediate methods and applying their results can
+become a major factor in the runtime of complex computations that create
+thousands or millions of objects.
+
+To address this, various steps were taken:
+* some immediate methods were turned into regular methods
+* a special handlers for `SetSize` was created that performs deductions which
+  previously were taken care of by immediate methods
+* some immediate methods were replaced by implications (set via
+  `InstallTrueMethod`), a mechanism that essentially adds zero overhead, unlike
+  immediate methods
+* various group constructors were modified to precompute and preset
+  properties of freshly created group objects, to avoid triggering immediate
+  methods for these
+
+As a result of these and other changes, consider the following example;
+with GAP 4.9, it takes about 130 seconds on one test system, while with
+GAP 4.10 it runs in about 22 seconds, i.e., more than 6 times faster.
 ```gap
 G:=PcGroupCode( 741231213963541373679312045151639276850536621925972119311,11664);;
 IsomorphismGroups(G,PcGroupCode(CodePcGroup(G),Size(G)))<>fail;
 ```
+
+Relevant pull requests and issues:
+ [#2386](https://github.com/gap-system/gap/pull/2386),
+ [#2387](https://github.com/gap-system/gap/pull/2387),
+ [#2522](https://github.com/gap-system/gap/pull/2522).
+
 
 ### Experimental support for using the Julia garbage collector
 
@@ -71,6 +107,7 @@ p-groups. In addition, code in the GAP library and in packages using
   [#2243](https://github.com/gap-system/gap/pull/2243),
   [#2340](https://github.com/gap-system/gap/pull/2340) Improve `ShowImpliedFilters` output
 * [#2225](https://github.com/gap-system/gap/pull/2225) Improve `LocationFunc` for kernel function
+* [#2232](https://github.com/gap-system/gap/pull/2232) Make `ValueGlobal` faster
 * [#2242](https://github.com/gap-system/gap/pull/2242) Add global function `CyclesFromList`
 * [#2244](https://github.com/gap-system/gap/pull/2244) Make `rank` argument to `InstallImmediateMethod` optional, similar to `InstallMethod`
 * [#2274](https://github.com/gap-system/gap/pull/2274) Ensure uniform printing of macfloats nan, inf, -inf across different operating systems
@@ -80,28 +117,33 @@ p-groups. In addition, code in the GAP library and in packages using
   [#2718](https://github.com/gap-system/gap/pull/2718) Improved and documented various kernel and memory debugging facilities (requires recompiling GAP with `--enable-debug`, `--enable-valgrind` resp. `--enable-memory-checking`)
 * [#2308](https://github.com/gap-system/gap/pull/2308) Method selection code was rewritten from GAP to C
 * [#2326](https://github.com/gap-system/gap/pull/2326) Change `SimpleGroup` to perform better input validation and improve or correct error message for type 2E
+* [#2375](https://github.com/gap-system/gap/pull/2375) Make `last2` and `last3` available in break loops
 * [#2383](https://github.com/gap-system/gap/pull/2383) Speed improvements for automorphism groups
 * [#2393](https://github.com/gap-system/gap/pull/2393) Track location of `InstallMethod` and `InstallImmediateMethod`
 * [#2422](https://github.com/gap-system/gap/pull/2422) Improve tracking of `InstallMethod` and `DeclareOperation`
 * [#2426](https://github.com/gap-system/gap/pull/2426) Speed up `InverseMatMod` with integer modulus
-* [#2427](https://github.com/gap-system/gap/pull/2427) Fix an complete support for custom functions (objects which can be called like a function using `obj(arg)` syntax)
+* [#2427](https://github.com/gap-system/gap/pull/2427) Fix and complete support for custom functions (i.e., objects which can be called like a function using `obj(arg)` syntax)
 * [#2456](https://github.com/gap-system/gap/pull/2456) Add `PrintString` and `ViewString` methods for character tables
-* [#2474](https://github.com/gap-system/gap/pull/2474) `IsConstantRationalFunction` and `IsUnivariateRationalFunction` return `false` if input isn't a rational function (instead of an error)
+* [#2474](https://github.com/gap-system/gap/pull/2474) Change `IsConstantRationalFunction` and `IsUnivariateRationalFunction` to return `false` if input isn't a rational function (instead of an error)
 * [#2474](https://github.com/gap-system/gap/pull/2474) Add methods for multiplying rational functions over arbitrary rings by rationals
-* [#2496](https://github.com/gap-system/gap/pull/2496) Finite groups whose order is not divisible by 4 are immediately marked as solvable
+* [#2496](https://github.com/gap-system/gap/pull/2496) Finite groups whose order is known and not divisible by 4 are immediately marked as solvable
 * [#2509](https://github.com/gap-system/gap/pull/2509) Rewrite support for `.gz` compressed files to use `zlib`, now works on Windows
 * [#2519](https://github.com/gap-system/gap/pull/2519),
   [#2524](https://github.com/gap-system/gap/pull/2524),
   [#2531](https://github.com/gap-system/gap/pull/2531) `Test` now rejects empty inputs and warns if the input contains no test
+* [#2574](https://github.com/gap-system/gap/pull/2574) When reporting syntax errors, GAP now "underlines" the complete last token, not just the position where it stopped parsing
 * [#2577](https://github.com/gap-system/gap/pull/2577),
   [#2613](https://github.com/gap-system/gap/pull/2613) Add quadratic and bilinear add forms for `Omega(e,d,q)`
 * [#2598](https://github.com/gap-system/gap/pull/2598) Add `BannerFunction` to `PackageInfo.g`
 * [#2606](https://github.com/gap-system/gap/pull/2606) Improve `PageSource` to work on functions that were read from a file given by a relative path
+* [#2616](https://github.com/gap-system/gap/pull/2616) Speed up computation of quotients of associative words by using existing (but previously unused) kernel functions for that
+* [#2654](https://github.com/gap-system/gap/pull/2654) Make `Sortex` stable
 * [#2666](https://github.com/gap-system/gap/pull/2666),
   [#2686](https://github.com/gap-system/gap/pull/2686) Add `IsBiCoset` attribute for right cosets, which is true if the right coset is also a left coset
 * [#2684](https://github.com/gap-system/gap/pull/2684) Add `NormalSubgroups` methods for symmetric and alternating permutation groups
 * [#2726](https://github.com/gap-system/gap/pull/2726) Validate `PackageInfo.g` when loading packages
 * [#2733](https://github.com/gap-system/gap/pull/2733) Minor performance improvements, code cleanup and very local fixes
+* [#2750](https://github.com/gap-system/gap/pull/2750) Reject some invalid uses of `~`
 * [#2812](https://github.com/gap-system/gap/pull/2812) Reduce memory usage and improve performance the MTC (modified Todd-Coxeter) code that was rewritten in GAP 4.9, but which was much slower than the old (but buggy) code it replaced; the difference is now small, but the old code still is faster in some case.
 * [#2855](https://github.com/gap-system/gap/pull/2855),
   [#2877](https://github.com/gap-system/gap/pull/2877) Add `IsPackageLoaded`
@@ -140,11 +182,12 @@ p-groups. In addition, code in the GAP library and in packages using
 * [#2113](https://github.com/gap-system/gap/pull/2113) Fix `IsMonomial` for reducible characters and some related improvements
 * [#2183](https://github.com/gap-system/gap/pull/2183) Fix bug in `ValueMolienSeries` that could lead to `ValueMolienSeries(m,0)` not being 1
 * [#2198](https://github.com/gap-system/gap/pull/2198) Make multiplication of larger integers by tiny floats commutative (e.g. now 10.^-300 * 10^400 and 10^400 * 10.^-300 both give infinity, while before 10^400 * 10.^-300 gave 1.e+100); also ensure various strange inputs, like `rec() ^ 1;`, produce an error (instead of setting `a^1 = a` and `1*a = a` for almost any kind of object)
+* [#2273](https://github.com/gap-system/gap/pull/2273) Fix `TypeOfOperation` for setters of and-filters
 * [#2275](https://github.com/gap-system/gap/pull/2275),
   [#2280](https://github.com/gap-system/gap/pull/2280) Fix `IsFinitelyGeneratedGroup` and `IsFinitelyGeneratedMonoid` to not (incorrectly) assume that a given infinite generating set implies that there is no finite generating set
 * [#2311](https://github.com/gap-system/gap/pull/2311) Don't set `IsFinitelyGeneratedGroup` for finitely generated magmas which are not groups
 * [#2452](https://github.com/gap-system/gap/pull/2452) Fix bug that allowed creating empty magmas in the filters `IsTrivial` and `IsMagmaWithInverses`
-* [#2689](https://github.com/gap-system/gap/pull/2689) fix `LogFFE` to not return negative results on 32 bit systems
+* [#2689](https://github.com/gap-system/gap/pull/2689) Fix `LogFFE` to not return negative results on 32 bit systems
 * [#2766](https://github.com/gap-system/gap/pull/2766) Fix a bug that allowed creating corrupt permutations
 
 ## Fixed bugs that could lead to break loops:
@@ -165,10 +208,11 @@ p-groups. In addition, code in the GAP library and in packages using
 * [#2365](https://github.com/gap-system/gap/pull/2365) Fix tracing of mutable variants of `One`/`Zero`/`Inv`/`AInv`
 * [#2398](https://github.com/gap-system/gap/pull/2398) Fix `PositionStream` to report correct position
 * [#2467](https://github.com/gap-system/gap/pull/2467) Fix support for identifiers of length 1023; and more
+* [#2470](https://github.com/gap-system/gap/pull/2470) Don't show garbage after certain syntax error messages
 * [#2533](https://github.com/gap-system/gap/pull/2533) Fix composing a map with an identity map to not produce a range that is too big
 * [#2638](https://github.com/gap-system/gap/pull/2638) Fix result of `Random` on 64 bit big endian system to match those on little endian, and on 32 bit big endian
 * [#2672](https://github.com/gap-system/gap/pull/2672) Fix `MakeImmutable` for weak pointer objects, which previously failed to make subobjects immutable
-* [#2674](https://github.com/gap-system/gap/pull/2674) fix SaveWorkspace to return false in case of an error, and true only if successful
+* [#2674](https://github.com/gap-system/gap/pull/2674) Fix SaveWorkspace to return false in case of an error, and true only if successful
 * [#2681](https://github.com/gap-system/gap/pull/2681) Fix `Display` for the character table of a trivial group
 * [#2716](https://github.com/gap-system/gap/pull/2716) When seeding a MersenneTwister from a string, the last few characters would not be used if the string length was not a multiple of 4. Fixing this may lead to different series of random numbers being generated.
 * [#2720](https://github.com/gap-system/gap/pull/2720) Reject workspaces made in a GAP with readline support in a GAP without, and vice versa, instead of crashing
