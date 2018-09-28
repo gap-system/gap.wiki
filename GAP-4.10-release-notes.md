@@ -87,6 +87,11 @@ p-groups. In addition, code in the GAP library and in packages using
 ## Improved and extended functionality:
 * [#2041](https://github.com/gap-system/gap/pull/2041) Teach `FrattiniSubgroup` methods to check for solvability 
 * [#2053](https://github.com/gap-system/gap/pull/2053) Faster computation of modular inverses of integers
+* [#2057](https://github.com/gap-system/gap/pull/2057) Various changes, including:
+  - Improve computation of automorphism groups for fp groups (we still recommend to instead first convert the group to a computationally nice representation, such as a perm or pc group)
+  - Add `MinimalFaithfulPermutationDegree` attribute for finite groups
+  - Improve performance of `GQuotients(F,G)` when `F` is an Fp group
+  - Some other performance and documentation  tweaks
 * [#2061](https://github.com/gap-system/gap/pull/2061),
   [#2086](https://github.com/gap-system/gap/pull/2086),
   [#2159](https://github.com/gap-system/gap/pull/2159),
@@ -155,6 +160,8 @@ p-groups. In addition, code in the GAP library and in packages using
 * [#2360](https://github.com/gap-system/gap/pull/2360) Document `DecomPoly` and `NormalizerViaRadical`
 * [#2366](https://github.com/gap-system/gap/pull/2366) Don't recommend avoiding `X`
 * [#2432](https://github.com/gap-system/gap/pull/2432) Correct a claim about the index of `Omega2432` in `SO2432`
+* [#2549](https://github.com/gap-system/gap/pull/2549) Update documentation of the `-T` command line option
+* [#2551](https://github.com/gap-system/gap/pull/2551) Add new command line option `--alwaystrace` which ensures error backtraces are printed even if break loops are disabled
 * [#2681](https://github.com/gap-system/gap/pull/2681) Documented `ClassPositionsOfSolvableRadical` and `CharacterTableOfNormalSubgroup`
 * [#2834](https://github.com/gap-system/gap/pull/2834) Improve manual section about Info classes
 
