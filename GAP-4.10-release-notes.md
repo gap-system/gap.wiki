@@ -45,7 +45,7 @@ In GAP 4.10, we adjusted (in [#1545](https://github.com/gap-system/gap/pull/1545
 the documentation for `IsPGroup` to the commonly accepted definition for
 p-groups. In addition, code in the GAP library and in packages using
 `IsPGroup` was audited and (in a very few cases) adjusted to explicitly check
-`IsFinite`.
+`IsFinite` (see e.g. [#2866](https://github.com/gap-system/gap/pull/2866)).
 
 
 ## Improved and extended functionality:
@@ -96,9 +96,15 @@ p-groups. In addition, code in the GAP library and in packages using
 * [#2577](https://github.com/gap-system/gap/pull/2577),
   [#2613](https://github.com/gap-system/gap/pull/2613) Add quadratic and bilinear add forms for `Omega(e,d,q)`
 * [#2598](https://github.com/gap-system/gap/pull/2598) Add `BannerFunction` to `PackageInfo.g`
+* [#2606](https://github.com/gap-system/gap/pull/2606) Improve `PageSource` to work on functions that were read from a file given by a relative path
+* [#2666](https://github.com/gap-system/gap/pull/2666),
+  [#2686](https://github.com/gap-system/gap/pull/2686) Add `IsBiCoset` attribute for right cosets, which is true if the right coset is also a left coset
 * [#2684](https://github.com/gap-system/gap/pull/2684) Add `NormalSubgroups` methods for symmetric and alternating permutation groups
 * [#2726](https://github.com/gap-system/gap/pull/2726) Validate `PackageInfo.g` when loading packages
 * [#2733](https://github.com/gap-system/gap/pull/2733) Minor performance improvements, code cleanup and very local fixes
+* [#2812](https://github.com/gap-system/gap/pull/2812) Reduce memory usage and improve performance the MTC (modified Todd-Coxeter) code that was rewritten in GAP 4.9, but which was much slower than the old (but buggy) code it replaced; the difference is now small, but the old code still is faster in some case.
+* [#2855](https://github.com/gap-system/gap/pull/2855),
+  [#2877](https://github.com/gap-system/gap/pull/2877) Add `IsPackageLoaded`
 
 ## Changed documentation
 
