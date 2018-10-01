@@ -223,6 +223,7 @@ p-groups. In addition, code in the GAP library and in packages using
 * [#2681](https://github.com/gap-system/gap/pull/2681) Fix `Display` for the character table of a trivial group
 * [#2716](https://github.com/gap-system/gap/pull/2716) When seeding a MersenneTwister from a string, the last few characters would not be used if the string length was not a multiple of 4. Fixing this may lead to different series of random numbers being generated.
 * [#2720](https://github.com/gap-system/gap/pull/2720) Reject workspaces made in a GAP with readline support in a GAP without, and vice versa, instead of crashing
+* [#2657](https://github.com/gap-system/gap/pull/2657) The subobjects of the mutable values of the attributes `ComputedClassFusions`, `ComputedIndicators`, `ComputedPowerMaps`, `ComputedPrimeBlockss` are now immutable.  This makes sure that the values are not accidentally changed.  This change may have side-effects in users' code, for example the object returned by `0 * ComputedPowerMaps( CharacterTable( "A5" ) )[2]` had been a mutable list before the change, and is an immutable list from now on.
 
 ## Removed or obsolete functionality
 
