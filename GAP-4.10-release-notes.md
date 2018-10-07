@@ -231,3 +231,8 @@ p-groups. In addition, code in the GAP library and in packages using
 * [#2335](https://github.com/gap-system/gap/pull/2335) Remov several functions and variables that were deprecated for a long time: `DiagonalizeIntMatNormDriven`, `DeclarePackageDocumentation`, `KERNEL_VERSION`, `GAP_ROOT_PATHS`, `LOADED_PACKAGES`, `PACKAGES_VERSIONS`, `IsTuple`, `StateRandom`, `RestoreStateRandom`, `StatusRandom`, `FactorCosetOperation`, `ShrinkCoeffs`, `ExcludeFromAutoload`, `CharacterTableDisplayPrintLegendDefault`, `ConnectGroupAndCharacterTable`, `IsSemilatticeAsSemigroup`, `CreateCompletionFiles`, `PositionFirstComponent`, `ViewLength`
 * [#2502](https://github.com/gap-system/gap/pull/2502) Various kernel functions now validate their inputs more carefully (making it harder to produce bad effects by accidentally passing bad data to them)
 * [#2700](https://github.com/gap-system/gap/pull/2700) Forbid constructors with 0 arguments (they were never meaningful)
+
+## Packages
+
+* The `recogbase` package has been merged into the `recog` package, and therefore is no longer distributed with GAP.
+* The `linboxing` package has been unusable (it does not compile) for several years now, and is unmaintained. It was therefore dropped from the GAP package distribution. If anybody is willing to take over and fix the package, the latest sources are available at <https://github.com/gap-packages/linboxing>.
