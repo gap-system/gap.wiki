@@ -152,6 +152,7 @@ p-groups. In addition, code in the GAP library and in packages using
 * [#2812](https://github.com/gap-system/gap/pull/2812) Reduce memory usage and improve performance the MTC (modified Todd-Coxeter) code that was rewritten in GAP 4.9, but which was much slower than the old (but buggy) code it replaced; the difference is now small, but the old code still is faster in some case.
 * [#2855](https://github.com/gap-system/gap/pull/2855),
   [#2877](https://github.com/gap-system/gap/pull/2877) Add `IsPackageLoaded`
+* [#2878](https://github.com/gap-system/gap/pull/2878) Speed up conjugacy tests for permutation by using random permutation of points when selecting base in centralizer
 * [#2899](https://github.com/gap-system/gap/pull/2899) TestDirectory reports number of failures and failed files
 
 ## Changed documentation
