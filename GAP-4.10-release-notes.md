@@ -142,6 +142,7 @@ p-groups. In addition, code in the GAP library and in packages using
 * [#2598](https://github.com/gap-system/gap/pull/2598) Add `BannerFunction` to `PackageInfo.g`
 * [#2606](https://github.com/gap-system/gap/pull/2606) Improve `PageSource` to work on functions that were read from a file given by a relative path
 * [#2616](https://github.com/gap-system/gap/pull/2616) Speed up computation of quotients of associative words by using existing (but previously unused) kernel functions for that
+* [#2640](https://github.com/gap-system/gap/pull/2640) Work on MatrixObj and VectorObj
 * [#2654](https://github.com/gap-system/gap/pull/2654) Make `Sortex` stable
 * [#2666](https://github.com/gap-system/gap/pull/2666),
   [#2686](https://github.com/gap-system/gap/pull/2686) Add `IsBiCoset` attribute for right cosets, which is true if the right coset is also a left coset
