@@ -197,7 +197,7 @@ p-groups. In addition, code in the GAP library and in packages using
 * [#2196](https://github.com/gap-system/gap/pull/2196) Fix crash in `HasKeyBag` on SPARC Solaris 11
 * [#2305](https://github.com/gap-system/gap/pull/2305) Fix crash in `PartialPerm([1,2,8],[3,4,1,2]);`
 * [#2477](https://github.com/gap-system/gap/pull/2477) Fix crash if `~` is used to modify list
-* [#2499](https://github.com/gap-system/gap/pull/2499) Fix crash in the kernel functions ``{8,16,32}Bits_ExponentSums3`
+* [#2499](https://github.com/gap-system/gap/pull/2499) Fix crash in the kernel functions `{8,16,32}Bits_ExponentSums3`
 * [#2601](https://github.com/gap-system/gap/pull/2601) Fix crash in `MakeImmutable(rec(x:=~));`
 * [#2665](https://github.com/gap-system/gap/pull/2665) Fix crash when empty filename is passed
 * [#2711](https://github.com/gap-system/gap/pull/2711) Fix crash when tracing buggy attribute/property methods that fail to return a value
