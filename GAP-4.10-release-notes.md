@@ -29,7 +29,7 @@ Relevant pull requests:
 ### Reduce impact of immediate methods
 
 GAP allows declaring so-called "immediate methods". The idea is that these
-are very simple and fast methods which are immediately called if certain
+are very simple and fast methods which are immediately called if
 information about an object becomes known, in order to perform some quick
 deduction. For example, if the size of a group is set, there might be
 immediate methods which update the filters `IsFinite` and `IsTrivial` of the
@@ -53,7 +53,7 @@ To address this, various steps were taken:
 
 As a result of these and other changes, consider the following example;
 with GAP 4.9, it takes about 130 seconds on one test system, while with
-GAP 4.10 it runs in about 22 seconds, i.e., more than 6 times faster.
+GAP 4.10 it runs in about 22 seconds, i.e., more than six times faster.
 ```gap
 G:=PcGroupCode( 741231213963541373679312045151639276850536621925972119311,11664);;
 IsomorphismGroups(G,PcGroupCode(CodePcGroup(G),Size(G)))<>fail;
@@ -67,7 +67,24 @@ Relevant pull requests and issues:
 
 ### Experimental support for using the Julia garbage collector
 
-It is now possible to use the garbage collector of the [Julia language](https://julialang.org) instead of GAP's traditional GASMAN garbage collector. Warning: right now, this is *slower*, and also requires a patched version of Julia. [#2793](https://github.com/gap-system/gap/pull/2793), [#2092](https://github.com/gap-system/gap/pull/2092)
+It is now possible to use the garbage collector of the [Julia language](https://julialang.org)
+instead of GAP's traditional GASMAN garbage collector. This is partly
+motivated by a desire to allow tight integration with GAP and Julia in the
+future. Warning: right now, this is *slower*, and also requires a patched
+version of Julia.
+
+Relevant pull requests:
+[#2092](https://github.com/gap-system/gap/pull/2092),
+[#2408](https://github.com/gap-system/gap/pull/2408),
+[#2461](https://github.com/gap-system/gap/pull/2461),
+[#2485](https://github.com/gap-system/gap/pull/2485),
+[#2495](https://github.com/gap-system/gap/pull/2495),
+[#2672](https://github.com/gap-system/gap/pull/2672),
+[#2688](https://github.com/gap-system/gap/pull/2688),
+[#2793](https://github.com/gap-system/gap/pull/2793),
+[#2904](https://github.com/gap-system/gap/pull/2904),
+[#2905](https://github.com/gap-system/gap/pull/2905),
+[#2931](https://github.com/gap-system/gap/pull/2931).
 
 ### Change definition of `IsPGroup` to *not* require finiteness
 
@@ -115,7 +132,7 @@ p-groups. In addition, code in the GAP library and in packages using
 * [#2232](https://github.com/gap-system/gap/pull/2232) Make `ValueGlobal` faster
 * [#2242](https://github.com/gap-system/gap/pull/2242) Add global function `CyclesFromList`
 * [#2244](https://github.com/gap-system/gap/pull/2244) Make `rank` argument to `InstallImmediateMethod` optional, similar to `InstallMethod`
-* [#2274](https://github.com/gap-system/gap/pull/2274) Ensure uniform printing of macfloats nan, inf, -inf across different operating systems
+* [#2274](https://github.com/gap-system/gap/pull/2274) Ensure uniform printing of machine floats nan, inf, -inf across different operating systems
 * [#2287](https://github.com/gap-system/gap/pull/2287) Turn `IsInfiniteAbelianizationGroup` into a property and add some implications involving it #2287
 * [#2293](https://github.com/gap-system/gap/pull/2293),
   [#2602](https://github.com/gap-system/gap/pull/2602),
@@ -162,7 +179,7 @@ p-groups. In addition, code in the GAP library and in packages using
 * [#2219](https://github.com/gap-system/gap/pull/2219) Add examples to the relations chapter
 * [#2360](https://github.com/gap-system/gap/pull/2360) Document `DecomPoly` and `NormalizerViaRadical`
 * [#2366](https://github.com/gap-system/gap/pull/2366) Don't recommend avoiding `X`
-* [#2432](https://github.com/gap-system/gap/pull/2432) Correct a claim about the index of `Omega2432` in `SO2432`
+* [#2432](https://github.com/gap-system/gap/pull/2432) Correct a claim about the index of `Omega(e,p,q)` in `SO(e,p,q)`
 * [#2549](https://github.com/gap-system/gap/pull/2549) Update documentation of the `-T` command line option
 * [#2551](https://github.com/gap-system/gap/pull/2551) Add new command line option `--alwaystrace` which ensures error backtraces are printed even if break loops are disabled
 * [#2681](https://github.com/gap-system/gap/pull/2681) Documented `ClassPositionsOfSolvableRadical` and `CharacterTableOfNormalSubgroup`
@@ -205,7 +222,7 @@ p-groups. In addition, code in the GAP library and in packages using
 * [#2040](https://github.com/gap-system/gap/pull/2040) Raise error if eager float literal conversion fails (fixes [#1105](https://github.com/gap-system/gap/pull/1105))
 * [#2582](https://github.com/gap-system/gap/pull/2582) Fix `ExtendedVectors` for trivial vector spaces
 * [#2617](https://github.com/gap-system/gap/pull/2617) Fix `HighestWeightModule` for Lie algebras in certain cases
-* [#2829](https://github.com/gap-system/gap/pull/2829) Fix ShallowCopy for IteratorOfCartesianProduct
+* [#2829](https://github.com/gap-system/gap/pull/2829) Fix `ShallowCopy` for `IteratorOfCartesianProduct`
 
 ## Other fixed bugs:
 
@@ -218,11 +235,11 @@ p-groups. In addition, code in the GAP library and in packages using
 * [#2365](https://github.com/gap-system/gap/pull/2365) Fix tracing of mutable variants of `One`/`Zero`/`Inv`/`AInv`
 * [#2398](https://github.com/gap-system/gap/pull/2398) Fix `PositionStream` to report correct position
 * [#2467](https://github.com/gap-system/gap/pull/2467) Fix support for identifiers of length 1023; and more
-* [#2470](https://github.com/gap-system/gap/pull/2470) Don't show garbage after certain syntax error messages
+* [#2470](https://github.com/gap-system/gap/pull/2470) Don't display garbage after certain syntax error messages
 * [#2533](https://github.com/gap-system/gap/pull/2533) Fix composing a map with an identity map to not produce a range that is too big
 * [#2638](https://github.com/gap-system/gap/pull/2638) Fix result of `Random` on 64 bit big endian system to match those on little endian, and on 32 bit big endian
 * [#2672](https://github.com/gap-system/gap/pull/2672) Fix `MakeImmutable` for weak pointer objects, which previously failed to make subobjects immutable
-* [#2674](https://github.com/gap-system/gap/pull/2674) Fix SaveWorkspace to return false in case of an error, and true only if successful
+* [#2674](https://github.com/gap-system/gap/pull/2674) Fix `SaveWorkspace` to return false in case of an error, and true only if successful
 * [#2681](https://github.com/gap-system/gap/pull/2681) Fix `Display` for the character table of a trivial group
 * [#2716](https://github.com/gap-system/gap/pull/2716) When seeding a MersenneTwister from a string, the last few characters would not be used if the string length was not a multiple of 4. Fixing this may lead to different series of random numbers being generated.
 * [#2720](https://github.com/gap-system/gap/pull/2720) Reject workspaces made in a GAP with readline support in a GAP without, and vice versa, instead of crashing
@@ -231,7 +248,7 @@ p-groups. In addition, code in the GAP library and in packages using
 ## Removed or obsolete functionality
 
 * Remove multiple undocumented internal functions. Nobody should have been using them, but if you were, you may extract it from a previous GAP release that still contained it. ([#2670](https://github.com/gap-system/gap/pull/2670), [#2781](https://github.com/gap-system/gap/pull/2781/files) and more)
-* [#2335](https://github.com/gap-system/gap/pull/2335) Remov several functions and variables that were deprecated for a long time: `DiagonalizeIntMatNormDriven`, `DeclarePackageDocumentation`, `KERNEL_VERSION`, `GAP_ROOT_PATHS`, `LOADED_PACKAGES`, `PACKAGES_VERSIONS`, `IsTuple`, `StateRandom`, `RestoreStateRandom`, `StatusRandom`, `FactorCosetOperation`, `ShrinkCoeffs`, `ExcludeFromAutoload`, `CharacterTableDisplayPrintLegendDefault`, `ConnectGroupAndCharacterTable`, `IsSemilatticeAsSemigroup`, `CreateCompletionFiles`, `PositionFirstComponent`, `ViewLength`
+* [#2335](https://github.com/gap-system/gap/pull/2335) Remove several functions and variables that were deprecated for a long time: `DiagonalizeIntMatNormDriven`, `DeclarePackageDocumentation`, `KERNEL_VERSION`, `GAP_ROOT_PATHS`, `LOADED_PACKAGES`, `PACKAGES_VERSIONS`, `IsTuple`, `StateRandom`, `RestoreStateRandom`, `StatusRandom`, `FactorCosetOperation`, `ShrinkCoeffs`, `ExcludeFromAutoload`, `CharacterTableDisplayPrintLegendDefault`, `ConnectGroupAndCharacterTable`, `IsSemilatticeAsSemigroup`, `CreateCompletionFiles`, `PositionFirstComponent`, `ViewLength`
 * [#2502](https://github.com/gap-system/gap/pull/2502) Various kernel functions now validate their inputs more carefully (making it harder to produce bad effects by accidentally passing bad data to them)
 * [#2700](https://github.com/gap-system/gap/pull/2700) Forbid constructors with 0 arguments (they were never meaningful)
 
