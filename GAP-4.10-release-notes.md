@@ -14,14 +14,14 @@ For each pull request there, decide what to do with it: if it should be mentione
 
 We now provide a semi-official way to allow 3rd party code to link GAP as a
 library; this is based on the `libGAP` code by
-[SageMath](http://www.sagemath.org), but different. We hope that a future
+[SageMath](https://www.sagemath.org), but different. We hope that a future
 version of SageMath can drop its custom modifications for GAP and use this
 interface instead. If you are interested in this kind of interface, please
 get in touch with us to help us improve it.
 See also [this email](https://mail.gap-system.org/pipermail/gap/2018-August/001123.html).
 
 Relevant pull requests:
-* [#1609](https://github.com/gap-system/gap/pull/1690) Add a callback to `FuncJUMP_TO_CATCH`
+* [#1690](https://github.com/gap-system/gap/pull/1690) Add a callback to `FuncJUMP_TO_CATCH`
 * [#2528](https://github.com/gap-system/gap/pull/2528) Add `IsLIBGAP` constant
 * [#2702](https://github.com/gap-system/gap/pull/2702) Add GAP kernel API
 * [#2723](https://github.com/gap-system/gap/pull/2723) Introduce command line options `--norepl` and `--nointeract`
@@ -118,7 +118,7 @@ p-groups. In addition, code in the GAP library and in packages using
 * [#2115](https://github.com/gap-system/gap/pull/2115),
   [#2204](https://github.com/gap-system/gap/pull/2204),
   [#2272](https://github.com/gap-system/gap/pull/2272) Allow (optionally) passing a random source to many more `Random` methods than before, and also to `RandomList`
-* [#2135](https://github.com/gap-system/gap/pull/2136) Add `shortname` entry to record returned by `IsomorphismTypeInfoFiniteSimpleGroup`
+* [#2136](https://github.com/gap-system/gap/pull/2136) Add `shortname` entry to record returned by `IsomorphismTypeInfoFiniteSimpleGroup`
 * [#2181](https://github.com/gap-system/gap/pull/2181) Implement `Union(X,Y)`, where `X` and `Y` are in `PositiveIntegers, NonnegativeIntegers, Integers, GaussianIntegers, Rationals, GaussianRationals, Cyclotomics`, at least where a suitable output object exists (we already provided `Intersection(X,Y)` for a long time)
 * [#2185](https://github.com/gap-system/gap/pull/2185) Implement `IsCentral(M,x)`, where `M` is a magma, monoid, group, ring, algebra, ... and `x` an element of `M` (the documentation already claimed that these exist for a long time) 
 * [#2199](https://github.com/gap-system/gap/pull/2199) Optimize true/false conditions when coding if-statements
@@ -247,7 +247,7 @@ p-groups. In addition, code in the GAP library and in packages using
 
 ## Removed or obsolete functionality
 
-* Remove multiple undocumented internal functions. Nobody should have been using them, but if you were, you may extract it from a previous GAP release that still contained it. ([#2670](https://github.com/gap-system/gap/pull/2670), [#2781](https://github.com/gap-system/gap/pull/2781/files) and more)
+* Remove multiple undocumented internal functions. Nobody should have been using them, but if you were, you may extract it from a previous GAP release that still contained it. ([#2670](https://github.com/gap-system/gap/pull/2670), [#2781](https://github.com/gap-system/gap/pull/2781) and more)
 * [#2335](https://github.com/gap-system/gap/pull/2335) Remove several functions and variables that were deprecated for a long time: `DiagonalizeIntMatNormDriven`, `DeclarePackageDocumentation`, `KERNEL_VERSION`, `GAP_ROOT_PATHS`, `LOADED_PACKAGES`, `PACKAGES_VERSIONS`, `IsTuple`, `StateRandom`, `RestoreStateRandom`, `StatusRandom`, `FactorCosetOperation`, `ShrinkCoeffs`, `ExcludeFromAutoload`, `CharacterTableDisplayPrintLegendDefault`, `ConnectGroupAndCharacterTable`, `IsSemilatticeAsSemigroup`, `CreateCompletionFiles`, `PositionFirstComponent`, `ViewLength`
 * [#2502](https://github.com/gap-system/gap/pull/2502) Various kernel functions now validate their inputs more carefully (making it harder to produce bad effects by accidentally passing bad data to them)
 * [#2700](https://github.com/gap-system/gap/pull/2700) Forbid constructors with 0 arguments (they were never meaningful)
