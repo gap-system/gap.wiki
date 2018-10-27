@@ -42,7 +42,7 @@ thousands or millions of objects.
 
 To address this, various steps were taken:
 * some immediate methods were turned into regular methods
-* a special handlers for `SetSize` was created that performs deductions which
+* a special handler for `SetSize` was created that performs deductions which
   previously were taken care of by immediate methods
 * some immediate methods were replaced by implications (set via
   `InstallTrueMethod`), a mechanism that essentially adds zero overhead, unlike
@@ -90,8 +90,8 @@ Relevant pull requests:
 
 In the past, the GAP manual entry for `IsPGroup` defined p-groups as being
 finite groups, which differs from the most commonly used definition for
-p-groups. Note however that there was not actual implication installed from
-`IsPGroup` to `IsFinite`, so it always was possible to actually created
+p-groups. Note however that there was no actual implication installed from
+`IsPGroup` to `IsFinite`, so it always was possible to actually create
 infinite groups in the filter `IsPGroup`.
 
 In GAP 4.10, we adjusted (in [#1545](https://github.com/gap-system/gap/pull/1545))
@@ -167,7 +167,7 @@ p-groups. In addition, code in the GAP library and in packages using
 * [#2726](https://github.com/gap-system/gap/pull/2726) Validate `PackageInfo.g` when loading packages
 * [#2733](https://github.com/gap-system/gap/pull/2733) Minor performance improvements, code cleanup and very local fixes
 * [#2750](https://github.com/gap-system/gap/pull/2750) Reject some invalid uses of `~`
-* [#2812](https://github.com/gap-system/gap/pull/2812) Reduce memory usage and improve performance the MTC (modified Todd-Coxeter) code that was rewritten in GAP 4.9, but which was much slower than the old (but buggy) code it replaced; the difference is now small, but the old code still is faster in some case.
+* [#2812](https://github.com/gap-system/gap/pull/2812) Reduce memory usage and improve performance of the MTC (modified Todd-Coxeter) code that was rewritten in GAP 4.9, but which was much slower than the old (but buggy) code it replaced; the difference is now small, but the old code still is faster in some case.
 * [#2855](https://github.com/gap-system/gap/pull/2855),
   [#2877](https://github.com/gap-system/gap/pull/2877) Add `IsPackageLoaded`
 * [#2878](https://github.com/gap-system/gap/pull/2878) Speed up conjugacy tests for permutation by using random permutation of points when selecting base in centralizer
@@ -194,7 +194,7 @@ p-groups. In addition, code in the GAP library and in packages using
   [#2353](https://github.com/gap-system/gap/pull/2353),
   [#2736](https://github.com/gap-system/gap/pull/2736)
   Fix several potential (albeit rare) crashes related to garbage collection
-* [#2196](https://github.com/gap-system/gap/pull/2196) Fix crash in `HasKeyBag` on SPARC Solaris 11
+* [#2196](https://github.com/gap-system/gap/pull/2196) Fix crash in `HashKeyBag` on SPARC Solaris 11
 * [#2305](https://github.com/gap-system/gap/pull/2305) Fix crash in `PartialPerm([1,2,8],[3,4,1,2]);`
 * [#2477](https://github.com/gap-system/gap/pull/2477) Fix crash if `~` is used to modify list
 * [#2499](https://github.com/gap-system/gap/pull/2499) Fix crash in the kernel functions `{8,16,32}Bits_ExponentSums3`
