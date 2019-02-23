@@ -10,6 +10,11 @@ For each pull request there, decide what to do with it: if it should be mentione
 
 # GAP 4.10.1 (to appear)
 
+## libGAP (work in progress)
+
+We fixed a number of issues for the experimental way to allow 3rd party code to link GAP as a library, introduced in GAP 4.10.0. Relevant pull requests:
+- [#2840](https://github.com/gap-system/gap/pull/2840) Don't start a session when loading workspace in case of `--nointeract` command line option being given
+
 ## Improved and extended functionality
 
 ## Changed documentation
@@ -23,6 +28,7 @@ For each pull request there, decide what to do with it: if it should be mentione
 ## Removed or obsolete functionality
 
 ## Other fixed bugs
+
 
 ## Packages
 
