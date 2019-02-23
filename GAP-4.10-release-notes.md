@@ -12,20 +12,28 @@ For each pull request there, decide what to do with it: if it should be mentione
 
 Fixes in the experimental way to allow 3rd party code to link GAP as a library, introduced in GAP 4.10.0. Relevant pull requests:
 - [#2840](https://github.com/gap-system/gap/pull/2840) Do not start a session when loading workspace in case of `--nointeract` command line option being given
+- [#3096](https://github.com/gap-system/gap/pull/3096) Add prototype for `GAP_Enter` and `GAP_Leave` macros
+- [#3102](https://github.com/gap-system/gap/pull/3102) Prevent infinite recursions in `echoandcheck` and `SyWriteandcheck`
 - [#3111](https://github.com/gap-system/gap/pull/3111) Remove `environ` arguments and `sysenviron`
 
 Fixes in the experimental support for using the Julia garbage collector:
-- [#2969](https://github.com/gap-system/gap/pull/2969) Fix task scanning for the Julia GC 
+- [#2969](https://github.com/gap-system/gap/pull/2969) Fix task scanning for Julia GC 
+- [#3199](https://github.com/gap-system/gap/pull/3199) Fix stack marking for the Julia GC 
+- [#3243](https://github.com/gap-system/gap/pull/3243) Specify the Julia binary instead of the Julia prefix
+- [#3248](https://github.com/gap-system/gap/pull/3248) Export Julia `CFLAGS`, `LDFLAGS`, and `LIBS` to `sysinfo.gap` 
 
 ## Improved and extended functionality
 - [#3042](https://github.com/gap-system/gap/pull/3042) Always generate `sysinfo.gap` (previously, it was only generated if the "compatibility mode" of the build system was enabled).
+- [#3043](https://github.com/gap-system/gap/pull/3043) Add support for writing to `ERROR_OUTPUT` from kernel code.
 - [#3285](https://github.com/gap-system/gap/pull/3285) Add `make check`
 
 ## Changed documentation
 - [#3079](https://github.com/gap-system/gap/pull/3079) Fix documentation of `NumberFFVector` and add an example 
 
 ## Fixed bugs that could lead to crashes
-- [#2991](https://github.com/gap-system/gap/pull/2991) Fix bugs in the code for partial permutations.
+- [#2991](https://github.com/gap-system/gap/pull/2991) Fix readline crash when using autocomplete with `colored-completion-prefix` turned on in Bash
+- [#3216](https://github.com/gap-system/gap/pull/3216) Fix overlapping `memcpy` in `APPEND_LIST`.
+- [#3220](https://github.com/gap-system/gap/pull/3220) Fix bugs in the code for partial permutations.
 
 ## Fixed bugs that could lead to incorrect results
 - [#3220](https://github.com/gap-system/gap/pull/3220) Fix a bug in `Gcd` for polynomials not returning standard associates, introduced in GAP 4.10.0.
@@ -40,6 +48,7 @@ Fixes in the experimental support for using the Julia garbage collector:
 - [#3005](https://github.com/gap-system/gap/pull/3005) Disable `make install` (previously it displayed a warning which often had been ignored)
 
 ## Other fixed bugs
+- [#3013](https://github.com/gap-system/gap/pull/3013) Fix some errors which stopped triggering a break loop
 - [#3026](https://github.com/gap-system/gap/pull/3026) Fix compiler error with GCC 4.4.7
 - [#3071](https://github.com/gap-system/gap/pull/3071) Fix string copying logic
 
