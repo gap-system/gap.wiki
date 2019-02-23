@@ -1,4 +1,4 @@
-This is a page to collect most important changes planned to appear in GAP 4.10. 
+This is a page to collect most important changes planned to appear in GAP 4.10 release series. 
 
 To check if there are new pull requests that have to be added to these release notes, use the following queries:
 
@@ -7,6 +7,33 @@ https://github.com/gap-system/gap/pulls?utf8=✓&q=is%3Apr+-label%3A%22release+n
 - [`is:pr -label:"release notes: not needed" -label:"release notes: added" is:closed base:master is:merged label:backport-to-4.10-DONE`](https://github.com/gap-system/gap/pulls?utf8=✓&q=is%3Apr+-label%3A%22release+notes%3A+not+needed%22+-label%3A%22release+notes%3A+added%22+is%3Aclosed+base%3Amaster+is%3Amerged+label%3Abackport-to-4.10-DONE)
 
 For each pull request there, decide what to do with it: if it should be mentioned in these release notes, then add it in the appropriate place below, and afterwards give it the "added to release notes" label. Otherwise, add the "not for release notes" label. In either case, it will be removed from the list shown by the query.
+
+# GAP 4.10.1 (to appear)
+
+## Improved and extended functionality
+
+## Changed documentation
+
+## Fixed bugs that could lead to crashes
+
+## Fixed bugs that could lead to incorrect results
+
+## Fixed bugs that could lead to break loops
+
+## Removed or obsolete functionality
+
+## Other fixed bugs
+
+## Packages
+
+GAP 4.10.1 distribution includes 145 packages. Five new packages have been added to the distribution:
+- MajoranaAlgebras
+- PackageManager
+- Thelma
+- walrus
+- YangBaxter
+
+# GAP 4.10.0
 
 ## New features and major changes
 
