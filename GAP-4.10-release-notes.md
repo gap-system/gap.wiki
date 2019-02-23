@@ -36,7 +36,6 @@ Fixes in the experimental support for using the Julia garbage collector:
 - [#3220](https://github.com/gap-system/gap/pull/3220) Fix bugs in the code for partial permutations.
 
 ## Fixed bugs that could lead to incorrect results
-- [#3220](https://github.com/gap-system/gap/pull/3220) Fix a bug in `Gcd` for polynomials not returning standard associates, introduced in GAP 4.10.0.
 - [#3227](https://github.com/gap-system/gap/pull/3227) Fix a bug in `Gcd` for polynomials not returning standard associates, introduced in GAP 4.10.0.
 
 ## Fixed bugs that could lead to break loops
