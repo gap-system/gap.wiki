@@ -11,7 +11,7 @@ For each pull request there, decide what to do with it: if it should be mentione
 # GAP 4.10.1 (to appear)
 
 Fixes in the experimental way to allow 3rd party code to link GAP as a library:
-- [#2840](https://github.com/gap-system/gap/pull/2840) Do not start a session when loading workspace in case of `--nointeract` command line option being given.
+- [#2840](https://github.com/gap-system/gap/pull/2840) Do not start a session when loading workspace if `--nointeract` command line option is used.
 - [#3096](https://github.com/gap-system/gap/pull/3096) Add prototype for `GAP_Enter` and `GAP_Leave` macros.
 - [#3102](https://github.com/gap-system/gap/pull/3102) Prevent infinite recursions in `echoandcheck` and `SyWriteandcheck`.
 - [#3111](https://github.com/gap-system/gap/pull/3111) Remove `environ` arguments and `sysenviron`.
@@ -33,9 +33,9 @@ Fixes in the experimental support for using the Julia garbage collector:
 ## Fixed bugs that could lead to crashes
 - [#2991](https://github.com/gap-system/gap/pull/2991) Fix readline crash when using autocomplete with `colored-completion-prefix` turned on in Bash.
 - [#3216](https://github.com/gap-system/gap/pull/3216) Fix overlapping `memcpy` in `APPEND_LIST`.
-- [#3220](https://github.com/gap-system/gap/pull/3220) Fix bugs in the code for partial permutations.
 
 ## Fixed bugs that could lead to incorrect results
+- [#3220](https://github.com/gap-system/gap/pull/3220) Fix bugs in the code for partial permutations.
 - [#3227](https://github.com/gap-system/gap/pull/3227) Fix a bug in `Gcd` for polynomials not returning standard associates, introduced in GAP 4.10.0.
 
 ## Fixed bugs that could lead to break loops
@@ -44,7 +44,7 @@ Fixes in the experimental support for using the Julia garbage collector:
 - [#3149](https://github.com/gap-system/gap/pull/3149) Fix `IsMonomialMatrix` to work with  compressed matrices. [Reported by Dominik Bernhardt]
 
 ## Removed or obsolete functionality
-- [#3005](https://github.com/gap-system/gap/pull/3005) Disable `make install` (previously it displayed a warning which often had been ignored).
+- [#3005](https://github.com/gap-system/gap/pull/3005) Disable `make install` (previously it displayed a warning which often got ignored).
 
 ## Other fixed bugs
 - [#3013](https://github.com/gap-system/gap/pull/3013) Fix some errors which stopped triggering a break loop.
