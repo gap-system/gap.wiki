@@ -10,7 +10,7 @@ For each pull request there, decide what to do with it: if it should be mentione
 
 # GAP 4.10.1 (to appear)
 
-Fixes in the experimental way to allow 3rd party code to link GAP as a library, introduced in GAP 4.10.0. Relevant pull requests:
+Fixes in the experimental way to allow 3rd party code to link GAP as a library:
 - [#2840](https://github.com/gap-system/gap/pull/2840) Do not start a session when loading workspace in case of `--nointeract` command line option being given.
 - [#3096](https://github.com/gap-system/gap/pull/3096) Add prototype for `GAP_Enter` and `GAP_Leave` macros.
 - [#3102](https://github.com/gap-system/gap/pull/3102) Prevent infinite recursions in `echoandcheck` and `SyWriteandcheck`.
