@@ -55,11 +55,11 @@ Fixes in the experimental support for using the Julia garbage collector:
 ## Packages
 
 GAP 4.10.1 distribution includes 145 packages. Five new packages have been added to the distribution:
-- `MajoranaAlgebras` by Markus Pfeiffer and Madeleine Whybrow, which constructs Majorana representations of finite groups. 
-- `PackageManager` by Michael Torpey, providing a collection of functions for installing and removing GAP packages, with the eventual aim of becoming a full pip-style package manager for the GAP system.
-- `Thelma` by Victor Bovdi and Vasyl Laver, implementing algorithms to deal with threshold elements.  
-- `walrus` by Markus Pfeiffer, providing methods for proving hyperbolicity of finitely presented groups in polynomial time.
-- `YangBaxter` by Leandro Vendramin and Alexander Konovalov, which provides functionality to construct classical and skew braces, and also includes a database of classical and skew braces of small orders.
+- [MajoranaAlgebras](https://mwhybrow92.github.io/MajoranaAlgebras/) by Markus Pfeiffer and Madeleine Whybrow, which constructs Majorana representations of finite groups. 
+- [PackageManager](https://gap-packages.github.io/PackageManager/) by Michael Torpey, providing a collection of functions for installing and removing GAP packages, with the eventual aim of becoming a full pip-style package manager for the GAP system.
+- [Thelma](https://gap-packages.github.io/Thelma/) by Victor Bovdi and Vasyl Laver, implementing algorithms to deal with threshold elements.  
+- [walrus](https://gap-packages.github.io/walrus/) by Markus Pfeiffer, providing methods for proving hyperbolicity of finitely presented groups in polynomial time.
+- [YangBaxter](https://gap-packages.github.io/YangBaxter/) by Leandro Vendramin and Alexander Konovalov, which provides functionality to construct classical and skew braces, and also includes a database of classical and skew braces of small orders.
 
 # GAP 4.10.0
 
