@@ -11,27 +11,27 @@ For each pull request there, decide what to do with it: if it should be mentione
 # GAP 4.10.1 (to appear)
 
 Fixes in the experimental way to allow 3rd party code to link GAP as a library, introduced in GAP 4.10.0. Relevant pull requests:
-- [#2840](https://github.com/gap-system/gap/pull/2840) Do not start a session when loading workspace in case of `--nointeract` command line option being given
-- [#3096](https://github.com/gap-system/gap/pull/3096) Add prototype for `GAP_Enter` and `GAP_Leave` macros
-- [#3102](https://github.com/gap-system/gap/pull/3102) Prevent infinite recursions in `echoandcheck` and `SyWriteandcheck`
-- [#3111](https://github.com/gap-system/gap/pull/3111) Remove `environ` arguments and `sysenviron`
+- [#2840](https://github.com/gap-system/gap/pull/2840) Do not start a session when loading workspace in case of `--nointeract` command line option being given.
+- [#3096](https://github.com/gap-system/gap/pull/3096) Add prototype for `GAP_Enter` and `GAP_Leave` macros.
+- [#3102](https://github.com/gap-system/gap/pull/3102) Prevent infinite recursions in `echoandcheck` and `SyWriteandcheck`.
+- [#3111](https://github.com/gap-system/gap/pull/3111) Remove `environ` arguments and `sysenviron`.
 
 Fixes in the experimental support for using the Julia garbage collector:
-- [#2969](https://github.com/gap-system/gap/pull/2969) Fix task scanning for Julia GC 
-- [#3199](https://github.com/gap-system/gap/pull/3199) Fix stack marking for the Julia GC 
-- [#3243](https://github.com/gap-system/gap/pull/3243) Specify the Julia binary instead of the Julia prefix
-- [#3248](https://github.com/gap-system/gap/pull/3248) Export Julia `CFLAGS`, `LDFLAGS`, and `LIBS` to `sysinfo.gap` 
+- [#2969](https://github.com/gap-system/gap/pull/2969) Fix task scanning for Julia GC.
+- [#3199](https://github.com/gap-system/gap/pull/3199) Fix stack marking for the Julia GC.
+- [#3243](https://github.com/gap-system/gap/pull/3243) Specify the Julia binary instead of the Julia prefix.
+- [#3248](https://github.com/gap-system/gap/pull/3248) Export Julia `CFLAGS`, `LDFLAGS`, and `LIBS` to `sysinfo.gap`.
 
 ## Improved and extended functionality
 - [#3042](https://github.com/gap-system/gap/pull/3042) Always generate `sysinfo.gap` (previously, it was only generated if the "compatibility mode" of the build system was enabled).
 - [#3043](https://github.com/gap-system/gap/pull/3043) Add support for writing to `ERROR_OUTPUT` from kernel code.
-- [#3285](https://github.com/gap-system/gap/pull/3285) Add `make check`
+- [#3285](https://github.com/gap-system/gap/pull/3285) Add `make check`.
 
 ## Changed documentation
-- [#3079](https://github.com/gap-system/gap/pull/3079) Fix documentation of `NumberFFVector` and add an example 
+- [#3079](https://github.com/gap-system/gap/pull/3079) Fix documentation of `NumberFFVector` and add an example.
 
 ## Fixed bugs that could lead to crashes
-- [#2991](https://github.com/gap-system/gap/pull/2991) Fix readline crash when using autocomplete with `colored-completion-prefix` turned on in Bash
+- [#2991](https://github.com/gap-system/gap/pull/2991) Fix readline crash when using autocomplete with `colored-completion-prefix` turned on in Bash.
 - [#3216](https://github.com/gap-system/gap/pull/3216) Fix overlapping `memcpy` in `APPEND_LIST`.
 - [#3220](https://github.com/gap-system/gap/pull/3220) Fix bugs in the code for partial permutations.
 
@@ -44,22 +44,22 @@ Fixes in the experimental support for using the Julia garbage collector:
 - [#3149](https://github.com/gap-system/gap/pull/3149) Fix `IsMonomialMatrix` to work with  compressed matrices. [Reported by Dominik Bernhardt]
 
 ## Removed or obsolete functionality
-- [#3005](https://github.com/gap-system/gap/pull/3005) Disable `make install` (previously it displayed a warning which often had been ignored)
+- [#3005](https://github.com/gap-system/gap/pull/3005) Disable `make install` (previously it displayed a warning which often had been ignored).
 
 ## Other fixed bugs
-- [#3013](https://github.com/gap-system/gap/pull/3013) Fix some errors which stopped triggering a break loop
-- [#3026](https://github.com/gap-system/gap/pull/3026) Fix compiler error with GCC 4.4.7
-- [#3071](https://github.com/gap-system/gap/pull/3071) Fix string copying logic
+- [#3013](https://github.com/gap-system/gap/pull/3013) Fix some errors which stopped triggering a break loop.
+- [#3026](https://github.com/gap-system/gap/pull/3026) Fix compiler error with GCC 4.4.7.
+- [#3071](https://github.com/gap-system/gap/pull/3071) Fix string copying logic.
 
 
 ## Packages
 
 GAP 4.10.1 distribution includes 145 packages. Five new packages have been added to the distribution:
-- MajoranaAlgebras
-- PackageManager
-- Thelma
-- walrus
-- YangBaxter
+- `MajoranaAlgebras` by Markus Pfeiffer and Madeleine Whybrow, which constructs Majorana representations of finite groups. 
+- `PackageManager` by Michael Torpey, providing a collection of functions for installing and removing GAP packages, with the eventual aim of becoming a full pip-style package manager for the GAP system.
+- `Thelma` by Victor Bovdi and Vasyl Laver, implementing algorithms to deal with threshold elements.  
+- `walrus` by Markus Pfeiffer, providing methods for proving hyperbolicity of finitely presented groups in polynomial time.
+- `YangBaxter` by Leandro Vendramin and Alexander Konovalov, which provides functionality to construct classical and skew braces, and also includes a database of classical and skew braces of small orders.
 
 # GAP 4.10.0
 
