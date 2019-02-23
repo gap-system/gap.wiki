@@ -10,24 +10,38 @@ For each pull request there, decide what to do with it: if it should be mentione
 
 # GAP 4.10.1 (to appear)
 
-## libGAP (work in progress)
+Fixes in the experimental way to allow 3rd party code to link GAP as a library, introduced in GAP 4.10.0. Relevant pull requests:
+- [#2840](https://github.com/gap-system/gap/pull/2840) Do not start a session when loading workspace in case of `--nointeract` command line option being given
+- [#3111](https://github.com/gap-system/gap/pull/3111) Remove `environ` arguments and `sysenviron`
 
-We fixed a number of issues for the experimental way to allow 3rd party code to link GAP as a library, introduced in GAP 4.10.0. Relevant pull requests:
-- [#2840](https://github.com/gap-system/gap/pull/2840) Don't start a session when loading workspace in case of `--nointeract` command line option being given
+Fixes in the experimental support for using the Julia garbage collector:
+- [#2969](https://github.com/gap-system/gap/pull/2969) Fix task scanning for the Julia GC 
 
 ## Improved and extended functionality
+- [#3042](https://github.com/gap-system/gap/pull/3042) Always generate `sysinfo.gap` (previously, it was only generated if the "compatibility mode" of the build system was enabled).
+- [#3285](https://github.com/gap-system/gap/pull/3285) Add `make check`
 
 ## Changed documentation
+- [#3079](https://github.com/gap-system/gap/pull/3079) Fix documentation of `NumberFFVector` and add an example 
 
 ## Fixed bugs that could lead to crashes
+- [#2991](https://github.com/gap-system/gap/pull/2991) Fix bugs in the code for partial permutations.
 
 ## Fixed bugs that could lead to incorrect results
+- [#3220](https://github.com/gap-system/gap/pull/3220) Fix a bug in `Gcd` for polynomials not returning standard associates, introduced in GAP 4.10.0.
+- [#3227](https://github.com/gap-system/gap/pull/3227) Fix a bug in `Gcd` for polynomials not returning standard associates, introduced in GAP 4.10.0.
 
 ## Fixed bugs that could lead to break loops
+- [#3095](https://github.com/gap-system/gap/pull/3095) Change `GroupWithGenerators` to accept collections again (to avoid regressions in code that relied on this undocumented behavior).
+- [#3128](https://github.com/gap-system/gap/pull/3128) Fix `ShallowCopy` for for a Knuth-Bendix rewriting system. [Reported by Ignat Soroko]
+- [#3149](https://github.com/gap-system/gap/pull/3149) Fix `IsMonomialMatrix` to work with  compressed matrices. [Reported by Dominik Bernhardt]
 
 ## Removed or obsolete functionality
+- [#3005](https://github.com/gap-system/gap/pull/3005) Disable `make install` (previously it displayed a warning which often had been ignored)
 
 ## Other fixed bugs
+- [#3026](https://github.com/gap-system/gap/pull/3026) Fix compiler error with GCC 4.4.7
+- [#3071](https://github.com/gap-system/gap/pull/3071) Fix string copying logic
 
 
 ## Packages
