@@ -8,6 +8,7 @@
   * [[GAP 4.8 release notes]]
   * [[GAP 4.9 release notes]]
   * [[GAP 4.10 release notes]]
+  * [[GAP 4.11 release notes]]
   * [[Package updates status]]
   * [[Operation "Fix Method Dispatch On Lists"]]
 
