@@ -8,7 +8,7 @@ https://github.com/gap-system/gap/pulls?utf8=✓&q=is%3Apr+-label%3A%22release+n
 
 For each pull request there, decide what to do with it: if it should be mentioned in these release notes, then add it in the appropriate place below, and afterwards give it the "added to release notes" label. Otherwise, add the "not for release notes" label. In either case, it will be removed from the list shown by the query.
 
-# GAP 4.10.1 (to appear)
+# GAP 4.10.1
 
 Fixes in the experimental way to allow 3rd party code to link GAP as a library:
 - [#2840](https://github.com/gap-system/gap/pull/2840) Do not start a session when loading workspace if `--nointeract` command line option is used.
