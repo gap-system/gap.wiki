@@ -11,9 +11,30 @@ For each pull request there, decide what to do with it: if it should be mentione
 
 ## New features and major changes
 
+### Removed ability to return objects from many error break loops
+
+Many error break loops in GAP used to allow replacing an object in a
+computation by another one. This ability was very tricky to use, and leads to
+computation results that are difficult to reproduce. At the same time,
+supporting this adds complexity to the GAP kernel. We therefore decided to
+remove this feature. Right now, this is not yet fully done, but we removed
+about 3/4 of these, and will remove the rest in a future GAP release. (See
+e.g. PR [#2966](https://github.com/gap-system/gap/pull/2966)).
+
+### GAP now contains some C++ code
+
+Therefore, in order to compile it, you need a C++ compiler. See [#2667](https://github.com/gap-system/gap/pull/2667) for the rationale.
+
+### HPC-GAP
+
+The `ward` tool has been decommissioned in PR [#2870](https://github.com/gap-system/gap/pull/2870). In the future, guard checks will be performed in a different way; however, this code is not yet complete (see PR [#2845](https://github.com/gap-system/gap/pull/2845)). In the meantime, guard checking is broken. If you are interested in using HPC-GAP, please consider helping us to fix this and other issues with it.
+
+
 ## Improved and extended functionality:
 
 - [#2946](https://github.com/gap-system/gap/pull/2946),
+  [#2955](https://github.com/gap-system/gap/pull/2955),
+- [#2974](https://github.com/gap-system/gap/pull/2974),
   [#3372](https://github.com/gap-system/gap/pull/3372) Improved many error messages
 
 - [#2960](https://github.com/gap-system/gap/pull/2960) Add `List` method accepting an iterator and a function
@@ -41,6 +62,7 @@ For each pull request there, decide what to do with it: if it should be mentione
 
 ## Other fixed bugs:
 
+- [#2756](https://github.com/gap-system/gap/pull/2756) Reject invalid AND-filters such as `Center and IsAssociative`
 - [#3189](https://github.com/gap-system/gap/pull/3189) Ensure `IsHomogeneousList("")` return `true`
 - [#3325](https://github.com/gap-system/gap/pull/3325) Fix libgap's `GAP_ENTER_DEBUG` macro (using it previously lead to a linker error) 
 
