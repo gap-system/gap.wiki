@@ -32,6 +32,8 @@ The `ward` tool has been decommissioned in PR [#2870](https://github.com/gap-sys
 
 ## Improved and extended functionality:
 
+- [#1633](https://github.com/gap-system/gap/pull/1633) Allow local variables in test files via `#@local <list of variables to be local>`, and conditional execution of tests via `#@if`, `#@else`, `#@endif`
+
 - [#2946](https://github.com/gap-system/gap/pull/2946),
   [#2955](https://github.com/gap-system/gap/pull/2955),
 - [#2974](https://github.com/gap-system/gap/pull/2974),
@@ -52,6 +54,8 @@ The `ward` tool has been decommissioned in PR [#2870](https://github.com/gap-sys
 
 ## Fixed bugs that could lead to crashes:
 
+- [#3221](https://github.com/gap-system/gap/pull/3221) Handle infinite recursion in attribute methods
+
 ## Fixed bugs that could lead to incorrect results:
 
 - [#3392](https://github.com/gap-system/gap/pull/3392) Prevent blist functions that modify an argument in-place (such as `UniteBlist`) from modifying immutable blists
@@ -69,7 +73,9 @@ The `ward` tool has been decommissioned in PR [#2870](https://github.com/gap-sys
 
 ## Removed or obsolete functionality
 
-- [#2961](https://github.com/gap-system/gap/pull/2961) Removed the obsolete synonyms `MutableIdentityMat` (for `IdentityMat`), `MutableNullMat` (for `NullMat`) and `SHALLOW_SIZE` (for `SIZE_OBJ`)
+- [#2237](https://github.com/gap-system/gap/pull/2237) The undocumented (!) functions `InfoRead1` and `InfoRead2` are obsolete
+- [#2237](https://github.com/gap-system/gap/pull/2237),
+  [#2961](https://github.com/gap-system/gap/pull/2961) Removed the obsolete synonyms `MutableIdentityMat` (for `IdentityMat`), `MutableNullMat` (for `NullMat`) and `SHALLOW_SIZE` (for `SIZE_OBJ`), `DEBUG_LOADING` (for `GAPInfo.CommandLineOptions.D`)
 - [#2919](https://github.com/gap-system/gap/pull/2919) The undocumented (!) function `SetFeatureObj` is obsolete; use `SetFilterObj` resp. `ResetFilterObj` instead.
 
 ## Packages
