@@ -77,5 +77,6 @@ The `ward` tool has been decommissioned in PR [#2870](https://github.com/gap-sys
 - [#2237](https://github.com/gap-system/gap/pull/2237),
   [#2961](https://github.com/gap-system/gap/pull/2961) Removed the obsolete synonyms `MutableIdentityMat` (for `IdentityMat`), `MutableNullMat` (for `NullMat`) and `SHALLOW_SIZE` (for `SIZE_OBJ`), `DEBUG_LOADING` (for `GAPInfo.CommandLineOptions.D`)
 - [#2919](https://github.com/gap-system/gap/pull/2919) The undocumented (!) function `SetFeatureObj` is obsolete; use `SetFilterObj` resp. `ResetFilterObj` instead.
+- [#3409](https://github.com/gap-system/gap/pull/3409) Removed `BANNER`, `QUIET`
 
 ## Packages
