@@ -13,16 +13,41 @@ For each pull request there, decide what to do with it: if it should be mentione
 
 ## Improved and extended functionality:
 
+- [#2946](https://github.com/gap-system/gap/pull/2946),
+  [#3372](https://github.com/gap-system/gap/pull/3372) Improved many error messages
+
+- [#2960](https://github.com/gap-system/gap/pull/2960) Add `List` method accepting an iterator and a function
+
+- [#2998](https://github.com/gap-system/gap/pull/2998),
+  [#2999](https://github.com/gap-system/gap/pull/2999),
+  [#3007](https://github.com/gap-system/gap/pull/3007) Expose additional functionality related to chars, floats and integers via the libgap API
+
+- [#3365](https://github.com/gap-system/gap/pull/3365) Add `First(list)`, `Last(list)` and `Last(list,func)`
+
+
 ## Changed documentation
+
+- [#2946](https://github.com/gap-system/gap/pull/2946) Document what a "small integer" resp. "immediate integer" is
 
 ## Fixed bugs that could lead to crashes:
 
 ## Fixed bugs that could lead to incorrect results:
 
+- [#3392](https://github.com/gap-system/gap/pull/3392) Prevent blist functions that modify an argument in-place (such as `UniteBlist`) from modifying immutable blists
+
 ## Fixed bugs that could lead to break loops:
+
+- [#3142](https://github.com/gap-system/gap/pull/3142) Fix `Int` and `Rat` for float values `nan`, `inf`, `-inf`
 
 ## Other fixed bugs:
 
+- [#3189](https://github.com/gap-system/gap/pull/3189) Ensure `IsHomogeneousList("")` return `true`
+- [#3325](https://github.com/gap-system/gap/pull/3325) Fix libgap's `GAP_ENTER_DEBUG` macro (using it previously lead to a linker error) 
+
+
 ## Removed or obsolete functionality
+
+- [#2961](https://github.com/gap-system/gap/pull/2961) Removed the obsolete synonyms `MutableIdentityMat` (for `IdentityMat`), `MutableNullMat` (for `NullMat`) and `SHALLOW_SIZE` (for `SIZE_OBJ`)
+- [#2919](https://github.com/gap-system/gap/pull/2919) The undocumented (!) function `SetFeatureObj` is obsolete; use `SetFilterObj` resp. `ResetFilterObj` instead.
 
 ## Packages
