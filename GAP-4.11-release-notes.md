@@ -51,6 +51,7 @@ The `ward` tool has been decommissioned in PR [#2870](https://github.com/gap-sys
 ## Changed documentation
 
 - [#2946](https://github.com/gap-system/gap/pull/2946) Document what a "small integer" resp. "immediate integer" is
+- [#2953](https://github.com/gap-system/gap/pull/2953) Document that PermutationGModule works not just for finite fields
 
 ## Fixed bugs that could lead to crashes:
 
