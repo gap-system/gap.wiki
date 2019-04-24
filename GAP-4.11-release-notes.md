@@ -56,6 +56,8 @@ The `ward` tool has been decommissioned in PR [#2870](https://github.com/gap-sys
 
 - [#2946](https://github.com/gap-system/gap/pull/2946) Document what a "small integer" resp. "immediate integer" is
 - [#2953](https://github.com/gap-system/gap/pull/2953) Document that PermutationGModule works not just for finite fields
+- [#3363](https://github.com/gap-system/gap/pull/3363) Add some information in the documentation of `IsPrimitive`.
+- [#3358](https://github.com/gap-system/gap/pull/3358) Document the two-argument version of `Set`
 
 ## Fixed bugs that could lead to crashes
 
