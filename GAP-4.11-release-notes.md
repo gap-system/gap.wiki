@@ -57,19 +57,20 @@ The `ward` tool has been decommissioned in PR [#2870](https://github.com/gap-sys
 - [#2946](https://github.com/gap-system/gap/pull/2946) Document what a "small integer" resp. "immediate integer" is
 - [#2953](https://github.com/gap-system/gap/pull/2953) Document that PermutationGModule works not just for finite fields
 
-## Fixed bugs that could lead to crashes:
+## Fixed bugs that could lead to crashes
 
 - [#3221](https://github.com/gap-system/gap/pull/3221) Handle infinite recursion in attribute methods
 
-## Fixed bugs that could lead to incorrect results:
+## Fixed bugs that could lead to incorrect results
 
 - [#3392](https://github.com/gap-system/gap/pull/3392) Prevent blist functions that modify an argument in-place (such as `UniteBlist`) from modifying immutable blists
 
-## Fixed bugs that could lead to break loops:
+## Fixed bugs that could lead to break loops
 
 - [#3142](https://github.com/gap-system/gap/pull/3142) Fix `Int` and `Rat` for float values `nan`, `inf`, `-inf`
+- [#3052](https://github.com/gap-system/gap/pull/3052) Fix the viewing of empty transformation semigroups
 
-## Other fixed bugs:
+## Other fixed bugs
 
 - [#2756](https://github.com/gap-system/gap/pull/2756) Reject invalid AND-filters such as `Center and IsAssociative`
 - [#3189](https://github.com/gap-system/gap/pull/3189) Ensure `IsHomogeneousList("")` return `true`
@@ -85,3 +86,8 @@ The `ward` tool has been decommissioned in PR [#2870](https://github.com/gap-sys
 - [#3409](https://github.com/gap-system/gap/pull/3409) Removed `BANNER`, `QUIET`
 
 ## Packages
+
+
+## Other changes
+
+- [#3010](https://github.com/gap-system/gap/pull/3010) The file `lib/transatl.g` is now read before any `gap.ini` file, when GAP is loaded
