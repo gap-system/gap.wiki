@@ -49,6 +49,8 @@ The `ward` tool has been decommissioned in PR [#2870](https://github.com/gap-sys
 
 - [#3365](https://github.com/gap-system/gap/pull/3365) Add `First(list)`, `Last(list)` and `Last(list,func)`
 
+- [#3053](https://github.com/gap-system/gap/pull/3053) More properties can now be preserved when constructing direct products of semigroups
+
 
 ## Changed documentation
 
