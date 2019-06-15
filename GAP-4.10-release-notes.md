@@ -19,7 +19,7 @@ some, but not all objects of an unreachable data structure, and also may erroneo
 - [#3432](https://github.com/gap-system/gap/pull/3432) Fix stack scanning for the Julia GC when GAP is used as a library.
 
 ## Fixed bugs that could lead to crashes
-- [#3463](https://github.com/gap-system/gap/pull/3463) Fix a bug in `TransformationListList` which could cause a crash.a 
+- [#3463](https://github.com/gap-system/gap/pull/3463) Fix a bug in `TransformationListList` which could cause a crash.
 
 ## Fixed bugs that could lead to incorrect results
 - [#3321](https://github.com/gap-system/gap/pull/3321) Fix a bug in ClassPositionsOfLowerCentralSeries. [Reported by Frieder Ladisch]
