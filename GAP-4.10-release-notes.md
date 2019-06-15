@@ -30,7 +30,7 @@ some, but not all objects of an unreachable data structure, and also may erroneo
 - [#3485](https://github.com/gap-system/gap/pull/3485) Fix a "method not found" error in `SubdirectProduct`.
 
 ## Other fixed bugs
-- [#3154](https://github.com/gap-system/gap/pull/3154) If the group has been obtained as subgroup from a Fitting free/solvable radical computation, the data were inherited and might not guarantee that the factor group really is Fitting free. Added a check and an assertion to catch this situation, which can happen, for example, in perfect subgroup computation. [Reported by Serge Bouc]
+- [#3154](https://github.com/gap-system/gap/pull/3154) If the group has been obtained as subgroup from a Fitting free/solvable radical computation, the data were inherited and might not guarantee that the factor group really is Fitting free. Added a check and an assertion to catch this situation, which can happen, for example, in perfect subgroup computation.
 - [#3311](https://github.com/gap-system/gap/pull/3311) Fix corner case in modified Todd-Coxeter algorithm when relator is trivial.
 
 ## Packages
