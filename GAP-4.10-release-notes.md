@@ -17,6 +17,7 @@ Fixes in the experimental way to allow 3rd party code to link GAP as a library:
 Fixes in the experimental support for using the Julia garbage collector:
 - [#3412](https://github.com/gap-system/gap/pull/3412) Fix of a problem where the Julia GC during a partial sweep frees
 some, but not all objects of an unreachable data structure, and also may erroneously try to mark the deallocated objects.
+- [#3432](https://github.com/gap-system/gap/pull/3432) Fix stack scanning for the Julia GC when GAP is used as a library.
 
 ## Improved and extended functionality
 
