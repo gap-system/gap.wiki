@@ -10,8 +10,6 @@ For each pull request there, decide what to do with it: if it should be mentione
 
 # GAP 4.10.2
 
-- [#___](https://github.com/gap-system/gap/pull/___) 
-
 Improvements in the experimental way to allow 3rd party code to link GAP as a library:
 - [#3438](https://github.com/gap-system/gap/pull/3438) Add `GAP_AssignGlobalVariable` and `GAP_IsNameOfWritableGlobalVariable` to the `libGAP` API.
 
@@ -20,23 +18,19 @@ Fixes in the experimental support for using the Julia garbage collector:
 some, but not all objects of an unreachable data structure, and also may erroneously try to mark the deallocated objects.
 - [#3432](https://github.com/gap-system/gap/pull/3432) Fix stack scanning for the Julia GC when GAP is used as a library.
 
-## Improved and extended functionality
-
-## Changed documentation
-
 ## Fixed bugs that could lead to crashes
 - [#3463](https://github.com/gap-system/gap/pull/3463) Fix a bug in `TransformationListList` which could cause a crash.a 
 
 ## Fixed bugs that could lead to incorrect results
+- [#3321](https://github.com/gap-system/gap/pull/3321) Fix a bug in ClassPositionsOfLowerCentralSeries. [Reported by Frieder Ladisch]
 - [#3478](https://github.com/gap-system/gap/pull/3478) Fix of a dangerous bug in the comparison of large negative integers, introduced in GAP 4.10.1. If `x` and `y` were equal, but not identical, large negative numbers then `x < y` returned `true` instead of `false`.
 
 ## Fixed bugs that could lead to break loops
 - [#3281](https://github.com/gap-system/gap/pull/3281) Fix declaration of sparse action homomorphisms.
 - [#3485](https://github.com/gap-system/gap/pull/3485) Fix a "method not found" error in `SubdirectProduct`.
 
-## Removed or obsolete functionality
-
 ## Other fixed bugs
+- [#3311](https://github.com/gap-system/gap/pull/3311) Fix corner case in modified Todd-Coxeter algorithm when relator is trivial.
 
 ## Packages
 
