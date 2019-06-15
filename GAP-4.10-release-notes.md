@@ -8,6 +8,34 @@ https://github.com/gap-system/gap/pulls?utf8=✓&q=is%3Apr+-label%3A%22release+n
 
 For each pull request there, decide what to do with it: if it should be mentioned in these release notes, then add it in the appropriate place below, and afterwards give it the "added to release notes" label. Otherwise, add the "not for release notes" label. In either case, it will be removed from the list shown by the query.
 
+# GAP 4.10.2
+
+- [#___](https://github.com/gap-system/gap/pull/___) 
+
+Fixes in the experimental way to allow 3rd party code to link GAP as a library:
+
+Fixes in the experimental support for using the Julia garbage collector:
+- [#3412](https://github.com/gap-system/gap/pull/3412) Fix of a problem where the Julia GC during a partial sweep frees
+some, but not all objects of an unreachable data structure, and also may erroneously try to mark the deallocated objects.
+
+## Improved and extended functionality
+
+## Changed documentation
+
+## Fixed bugs that could lead to crashes
+
+## Fixed bugs that could lead to incorrect results
+
+## Fixed bugs that could lead to break loops
+
+## Removed or obsolete functionality
+
+## Other fixed bugs
+
+## Packages
+
+GAP 4.10.2 distribution includes 145 packages. A new package `MonoidalCategories` by Mohamed Barakat, Sebastian Gutsche, Sebastian Posur have been added to the distribution. It is based on the `CAP` package and implements monoidal structures for `CAP`. 
+
 # GAP 4.10.1
 
 Fixes in the experimental way to allow 3rd party code to link GAP as a library:
@@ -54,7 +82,7 @@ Fixes in the experimental support for using the Julia garbage collector:
 
 ## Packages
 
-GAP 4.10.1 distribution includes 145 packages. Five new packages have been added to the distribution:
+GAP 4.10.1 distribution includes 144 packages. Five new packages have been added to the distribution:
 - [MajoranaAlgebras](https://mwhybrow92.github.io/MajoranaAlgebras/) by Markus Pfeiffer and Madeleine Whybrow, which constructs Majorana representations of finite groups. 
 - [PackageManager](https://gap-packages.github.io/PackageManager/) by Michael Torpey, providing a collection of functions for installing and removing GAP packages, with the eventual aim of becoming a full pip-style package manager for the GAP system.
 - [Thelma](https://gap-packages.github.io/Thelma/) by Victor Bovdi and Vasyl Laver, implementing algorithms to deal with threshold elements.  
