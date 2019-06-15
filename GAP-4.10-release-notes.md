@@ -28,6 +28,7 @@ some, but not all objects of an unreachable data structure, and also may erroneo
 ## Fixed bugs that could lead to break loops
 - [#3154](https://github.com/gap-system/gap/pull/3154) If the group has been obtained as subgroup from a Fitting free/solvable radical computation, the data is inherited and might not guarantee that the factor group really is Fitting free. Added a check and an assertion to catch this situation.
 - [#3281](https://github.com/gap-system/gap/pull/3281) Fix declaration of sparse action homomorphisms.
+- [#3397](https://github.com/gap-system/gap/pull/3397) `LatticeViaRadical` called `ClosureSubgroupNC` assuming that the parent contained all generators. It now calls `ClosureGroup` instead, since this can not be always guaranteed (this could happen, for example, in perfect subgroup computation). Also added an assertion to `ClosureSubgroupNC` to catch this situation in other cases. [Reported by Serge Bouc].
 - [#3485](https://github.com/gap-system/gap/pull/3485) Fix a "method not found" error in `SubdirectProduct`.
 
 ## Other fixed bugs
