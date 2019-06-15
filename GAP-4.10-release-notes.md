@@ -26,11 +26,11 @@ some, but not all objects of an unreachable data structure, and also may erroneo
 - [#3478](https://github.com/gap-system/gap/pull/3478) Fix of a dangerous bug in the comparison of large negative integers, introduced in GAP 4.10.1. If `x` and `y` were equal, but not identical, large negative numbers then `x < y` returned `true` instead of `false`.
 
 ## Fixed bugs that could lead to break loops
+- [#3154](https://github.com/gap-system/gap/pull/3154) If the group has been obtained as subgroup from a Fitting free/solvable radical computation, the data is inherited and might not guarantee that the factor group really is Fitting free. Added a check and an assertion to catch this situation.
 - [#3281](https://github.com/gap-system/gap/pull/3281) Fix declaration of sparse action homomorphisms.
 - [#3485](https://github.com/gap-system/gap/pull/3485) Fix a "method not found" error in `SubdirectProduct`.
 
 ## Other fixed bugs
-- [#3154](https://github.com/gap-system/gap/pull/3154) If the group has been obtained as subgroup from a Fitting free/solvable radical computation, the data is inherited and might not guarantee that the factor group really is Fitting free. Added a check and an assertion to catch this situation.
 - [#3311](https://github.com/gap-system/gap/pull/3311) Fix corner case in modified Todd-Coxeter algorithm when relator is trivial.
 
 ## Packages
