@@ -12,7 +12,8 @@ For each pull request there, decide what to do with it: if it should be mentione
 
 - [#___](https://github.com/gap-system/gap/pull/___) 
 
-Fixes in the experimental way to allow 3rd party code to link GAP as a library:
+Improvements in the experimental way to allow 3rd party code to link GAP as a library:
+- [#3438](https://github.com/gap-system/gap/pull/3438) Add `GAP_AssignGlobalVariable` and `GAP_IsNameOfWritableGlobalVariable` to the `libGAP` API.
 
 Fixes in the experimental support for using the Julia garbage collector:
 - [#3412](https://github.com/gap-system/gap/pull/3412) Fix of a problem where the Julia GC during a partial sweep frees
@@ -30,6 +31,7 @@ some, but not all objects of an unreachable data structure, and also may erroneo
 - [#3478](https://github.com/gap-system/gap/pull/3478) Fix of a dangerous bug in the comparison of large negative integers, introduced in GAP 4.10.1. If `x` and `y` were equal, but not identical, large negative numbers then `x < y` returned `true` instead of `false`.
 
 ## Fixed bugs that could lead to break loops
+- [#3485](https://github.com/gap-system/gap/pull/3485) Fix a "method not found" error in `SubdirectProduct`.
 
 ## Removed or obsolete functionality
 
