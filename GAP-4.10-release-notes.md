@@ -36,7 +36,7 @@ some, but not all objects of an unreachable data structure, and also may erroneo
 
 ## Packages
 
-GAP 4.10.2 distribution includes 145 packages. A new package `MonoidalCategories` by Mohamed Barakat, Sebastian Gutsche, Sebastian Posur have been added to the distribution. It is based on the `CAP` package and implements monoidal structures for `CAP`. 
+GAP 4.10.2 distribution includes 145 packages. A new package `MonoidalCategories` by Mohamed Barakat, Sebastian Gutsche and Sebastian Posur have been added to the distribution. It is based on the `CAP` package and implements monoidal structures for `CAP`. 
 
 # GAP 4.10.1
 
