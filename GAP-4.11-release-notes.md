@@ -54,6 +54,7 @@ The `ward` tool has been decommissioned in PR [#2870](https://github.com/gap-sys
 - [#3483](https://github.com/gap-system/gap/pull/3483) Changed the pre-set memory limit default from 2GB to 3/4 of physical memory. Use the '-o' option if you want to change this limit.
 - [#3579](https://github.com/gap-system/gap/pull/3579) Speed up writing to global variables
 - [#3566](https://github.com/gap-system/gap/pull/3566) Operations involving identity permutations optimised and improved printing of permutations
+- [#3564](https://github.com/gap-system/gap/pull/3564) Add `WhereWithVars`, an extended version of `Where` which prints the values of all arguments and locals.
 
 
 ## Changed documentation
