@@ -88,6 +88,7 @@ The `ward` tool has been decommissioned in PR [#2870](https://github.com/gap-sys
 - [#3189](https://github.com/gap-system/gap/pull/3189) Ensure `IsHomogeneousList("")` return `true`
 - [#3325](https://github.com/gap-system/gap/pull/3325) Fix libgap's `GAP_ENTER_DEBUG` macro (using it previously lead to a linker error) 
 - [#2595](https://github.com/gap-system/gap/pull/2595) Fix missing syntax warning for using undefined global variable
+- [#3481](https://github.com/gap-system/gap/pull/3481) Fix bug which caused Code which calls PrintCSV many times with a filename to fail eventually
 
 
 ## Removed or obsolete functionality
