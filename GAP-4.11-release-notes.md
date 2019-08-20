@@ -67,6 +67,7 @@ The `ward` tool has been decommissioned in PR [#2870](https://github.com/gap-sys
 ## Fixed bugs that could lead to crashes
 
 - [#3221](https://github.com/gap-system/gap/pull/3221) Handle infinite recursion in attribute methods
+- [#3491](https://github.com/gap-system/gap/pull/3491) Fix crashes when passing invalid arguments to functions for records: `\.`, `IsBound\.`, `Unbind\.` and `\.\:\=`
 
 ## Fixed bugs that could lead to incorrect results
 
