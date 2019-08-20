@@ -53,6 +53,7 @@ The `ward` tool has been decommissioned in PR [#2870](https://github.com/gap-sys
 - [#2873](https://github.com/gap-system/gap/pull/2873) The GAP kernel version is now available in the configure script
 - [#3483](https://github.com/gap-system/gap/pull/3483) Changed the pre-set memory limit default from 2GB to 3/4 of physical memory. Use the '-o' option if you want to change this limit.
 - [#3579](https://github.com/gap-system/gap/pull/3579) Speed up writing to global variables
+- [#3575](https://github.com/gap-system/gap/pull/3575) Fix bug in calculating x/p for an integer x and permutation p, if p has been 'trimmed'.
 
 
 ## Changed documentation
