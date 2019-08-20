@@ -53,7 +53,6 @@ The `ward` tool has been decommissioned in PR [#2870](https://github.com/gap-sys
 - [#2873](https://github.com/gap-system/gap/pull/2873) The GAP kernel version is now available in the configure script
 - [#3483](https://github.com/gap-system/gap/pull/3483) Changed the pre-set memory limit default from 2GB to 3/4 of physical memory. Use the '-o' option if you want to change this limit.
 - [#3579](https://github.com/gap-system/gap/pull/3579) Speed up writing to global variables
-- [#3575](https://github.com/gap-system/gap/pull/3575) Fix bug in calculating x/p for an integer x and permutation p, if p has been 'trimmed'.
 - [#3566](https://github.com/gap-system/gap/pull/3566) Operations involving identity permutations optimised and improved printing of permutations
 
 
@@ -73,6 +72,7 @@ The `ward` tool has been decommissioned in PR [#2870](https://github.com/gap-sys
 - [#3392](https://github.com/gap-system/gap/pull/3392) Prevent blist functions that modify an argument in-place (such as `UniteBlist`) from modifying immutable blists
 - [#3603](https://github.com/gap-system/gap/pull/3603) Fix bug where the result of `StandardAssociateUnit` could be not a unit.
 - [#2938](https://github.com/gap-system/gap/pull/2938) Fix bug related to `ImaginaryPart` for quaternion algebras
+- [#3575](https://github.com/gap-system/gap/pull/3575) Fix bug in calculating x/p for an integer x and permutation p, if p has been 'trimmed'.
 
 ## Fixed bugs that could lead to break loops
 
