@@ -76,6 +76,7 @@ The `ward` tool has been decommissioned in PR [#2870](https://github.com/gap-sys
 - [#3363](https://github.com/gap-system/gap/pull/3363) Add some information in the documentation of `IsPrimitive`.
 - [#3358](https://github.com/gap-system/gap/pull/3358) Document the two-argument version of `Set`
 - [#3591](https://github.com/gap-system/gap/pull/3591) Improved parts of the documentation in Chapter 41.
+- [#3348](https://github.com/gap-system/gap/pull/3348) Add explanation for a workaround regarding the ^-key on OSX to `INSTALL.md`
 
 ## Fixed bugs that could lead to crashes
 
