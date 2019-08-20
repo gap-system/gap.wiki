@@ -68,6 +68,7 @@ The `ward` tool has been decommissioned in PR [#2870](https://github.com/gap-sys
 
 - [#3392](https://github.com/gap-system/gap/pull/3392) Prevent blist functions that modify an argument in-place (such as `UniteBlist`) from modifying immutable blists
 - [#3603](https://github.com/gap-system/gap/pull/3603) Fix bug where the result of `StandardAssociateUnit` could be not a unit.
+- [#2938](https://github.com/gap-system/gap/pull/2938) Fix bug related to `ImaginaryPart` for quaternion algebras
 
 ## Fixed bugs that could lead to break loops
 
