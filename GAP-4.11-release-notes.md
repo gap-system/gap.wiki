@@ -55,6 +55,18 @@ The `ward` tool has been decommissioned in PR [#2870](https://github.com/gap-sys
 - [#3579](https://github.com/gap-system/gap/pull/3579) Speed up writing to global variables
 - [#3566](https://github.com/gap-system/gap/pull/3566) Operations involving identity permutations optimised and improved printing of permutations
 - [#3564](https://github.com/gap-system/gap/pull/3564) Add `WhereWithVars`, an extended version of `Where` which prints the values of all arguments and locals.
+- [#3604](https://github.com/gap-system/gap/pull/3604) Adds `EuclideanDegree` and `QuotientRemainder` for Z/nZ
+- [#3592](https://github.com/gap-system/gap/pull/3592) The values of computed Attributes will no longer be stored automatically in mutable attribute-storing
+    objects, since they may become out of date as the object mutates. If you wish to store such a value and know that it is safe to do so, then you can address this by calling 
+    the corresponding attribute setter directly.
+- [#3551](https://github.com/gap-system/gap/pull/3551) Add new kernel operations `ELM_MAT`, `ASS_MAT`
+- [#3543](https://github.com/gap-system/gap/pull/3543) Add  `PositionSortedBy`
+- [#3529](https://github.com/gap-system/gap/pull/3529) `CharacteristicSubgroup` is now in the Reference manual
+- [#3522](https://github.com/gap-system/gap/pull/3522) Adds `IsNonabelianSimpleGroup`
+- [#3520](https://github.com/gap-system/gap/pull/3520) Clarify when *nonabelian* simple groups are meant in the documentation
+- [#3504](https://github.com/gap-system/gap/pull/3504) `make bootstrap` now uses `curl` if `wget` is unavailable under MacOs`
+- [#3501](https://github.com/gap-system/gap/pull/3501) `MaximalSubgroups` now works even if `tomlib` is not available
+
 
 
 ## Changed documentation
@@ -63,6 +75,7 @@ The `ward` tool has been decommissioned in PR [#2870](https://github.com/gap-sys
 - [#2953](https://github.com/gap-system/gap/pull/2953) Document that PermutationGModule works not just for finite fields
 - [#3363](https://github.com/gap-system/gap/pull/3363) Add some information in the documentation of `IsPrimitive`.
 - [#3358](https://github.com/gap-system/gap/pull/3358) Document the two-argument version of `Set`
+- [#3591](https://github.com/gap-system/gap/pull/3591) Improved parts of the documentation in Chapter 41.
 
 ## Fixed bugs that could lead to crashes
 
@@ -75,12 +88,15 @@ The `ward` tool has been decommissioned in PR [#2870](https://github.com/gap-sys
 - [#3603](https://github.com/gap-system/gap/pull/3603) Fix bug where the result of `StandardAssociateUnit` could be not a unit.
 - [#2938](https://github.com/gap-system/gap/pull/2938) Fix bug related to `ImaginaryPart` for quaternion algebras
 - [#3575](https://github.com/gap-system/gap/pull/3575) Fix bug in calculating x/p for an integer x and permutation p, if p has been 'trimmed'.
+- [#3522](https://github.com/gap-system/gap/pull/3522) `IsSimpleGroup` does not implie `IsAlmostSimpleGroup` anymore
 
 ## Fixed bugs that could lead to break loops
 
 - [#3142](https://github.com/gap-system/gap/pull/3142) Fix `Int` and `Rat` for float values `nan`, `inf`, `-inf`
 - [#3052](https://github.com/gap-system/gap/pull/3052) Fix the viewing of empty transformation semigroups
 - [#3038](https://github.com/gap-system/gap/pull/3038) Fix `RankOfPartialPermSemigroup` for partial perm groups with empty `GeneratorsOfGroup`
+- [#3571] (https://github.com/gap-system/gap/pull/3571) Fix `NrCols` and `NumberColumns` for empty matrices in `IsMatrix`
+- [#3559] (https://github.com/gap-system/gap/pull/3559) Fix `IsUpperTriangularMat` for non-square matrices
 
 ## Other fixed bugs
 
@@ -89,6 +105,7 @@ The `ward` tool has been decommissioned in PR [#2870](https://github.com/gap-sys
 - [#3325](https://github.com/gap-system/gap/pull/3325) Fix libgap's `GAP_ENTER_DEBUG` macro (using it previously lead to a linker error) 
 - [#2595](https://github.com/gap-system/gap/pull/2595) Fix missing syntax warning for using undefined global variable
 - [#3481](https://github.com/gap-system/gap/pull/3481) Fix bug which caused Code which calls PrintCSV many times with a filename to fail eventually
+- [#3580](https://github.com/gap-system/gap/pull/3580) Fix potential infinite loop or recursion when computing the size of infinite cyclic groups
 
 
 ## Removed or obsolete functionality
