@@ -66,6 +66,9 @@ The `ward` tool has been decommissioned in PR [#2870](https://github.com/gap-sys
 - [#3520](https://github.com/gap-system/gap/pull/3520) Clarify when *nonabelian* simple groups are meant in the documentation
 - [#3504](https://github.com/gap-system/gap/pull/3504) `make bootstrap` now uses `curl` if `wget` is unavailable under MacOs`
 - [#3501](https://github.com/gap-system/gap/pull/3501) `MaximalSubgroups` now works even if `tomlib` is not available
+- [#3459](https://github.com/gap-system/gap/pull/3459) Add `ShowDeclarationsOfOperation` helper
+- [#3455](https://github.com/gap-system/gap/pull/3455) New function `DirectProductFamily`
+- [#3454](https://github.com/gap-system/gap/pull/3454) Improved error handling for `Image`, `Images`, `PreImage` and `PreImages`
 
 
 
@@ -77,6 +80,11 @@ The `ward` tool has been decommissioned in PR [#2870](https://github.com/gap-sys
 - [#3358](https://github.com/gap-system/gap/pull/3358) Document the two-argument version of `Set`
 - [#3591](https://github.com/gap-system/gap/pull/3591) Improved parts of the documentation in Chapter 41.
 - [#3348](https://github.com/gap-system/gap/pull/3348) Add explanation for a workaround regarding the ^-key on OSX to `INSTALL.md`
+- [#3472](https://github.com/gap-system/gap/pull/3472) `IsRangeRep` is not documented and the documentation of `ConvertToRangeRep`, `IsRange`, and the section `Ranges`
+    was improved
+- [#3469](https://github.com/gap-system/gap/pull/3469) `DeclareCategoryCollections`, `constructors` are now documented and parts of the reference manual are refactored
+- [#3468](https://github.com/gap-system/gap/pull/3468) New `PrintObj` method for general domains which know their `GeneratorsOfDomain`
+- [#3453](https://github.com/gap-system/gap/pull/3453) Improved documentation of `GeneratorsOfDomain`
 
 ## Fixed bugs that could lead to crashes
 
@@ -123,3 +131,4 @@ The `ward` tool has been decommissioned in PR [#2870](https://github.com/gap-sys
 ## Other changes
 
 - [#3010](https://github.com/gap-system/gap/pull/3010) The file `lib/transatl.g` is now read before any `gap.ini` file, when GAP is loaded
+- [#3480](https://github.com/gap-system/gap/pull/3480) `BuildPackages.sh` not exectues `make clean` before full build
