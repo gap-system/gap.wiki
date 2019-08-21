@@ -77,6 +77,7 @@ The `ward` tool has been decommissioned in PR [#2870](https://github.com/gap-sys
 - [#3384](https://github.com/gap-system/gap/pull/3384) Performance updates for subgroup calculations
 - [#2952](https://github.com/gap-system/gap/pull/2952) Add command line option --bare to start GAP without even needed packages (developer tool) 
 - [#3383](https://github.com/gap-system/gap/pull/3383) Implement 2-cohomology and module computations for arbitrary finite groups, not just solvable ones, via `TwoCohomologyGeneric`
+- [#3370](https://github.com/gap-system/gap/pull/3370) Pragmas are now available
 
 
 
@@ -94,6 +95,8 @@ The `ward` tool has been decommissioned in PR [#2870](https://github.com/gap-sys
 - [#3468](https://github.com/gap-system/gap/pull/3468) New `PrintObj` method for general domains which know their `GeneratorsOfDomain`
 - [#3453](https://github.com/gap-system/gap/pull/3453) Improved documentation of `GeneratorsOfDomain`
 - [#3449](https://github.com/gap-system/gap/pull/3449) Clarifies and corrects documentation of `CompositionMapping`
+- [#3374](https://github.com/gap-system/gap/pull/3374) Document that InputTextFile should not be used for binary files
+- [#3360](https://github.com/gap-system/gap/pull/3360) Improve discoverability of `rewriteToFile` option in `Test`
 
 ## Fixed bugs that could lead to crashes
 
@@ -117,6 +120,8 @@ The `ward` tool has been decommissioned in PR [#2870](https://github.com/gap-sys
 - [#3559] (https://github.com/gap-system/gap/pull/3559) Fix `IsUpperTriangularMat` for non-square matrices
 - [#3437](https://github.com/gap-system/gap/pull/3437) Fix a bug with in calculating `SubdirectProducts` which could sometimes fail on valid input.
 - [#3401](https://github.com/gap-system/gap/pull/3401) `SSortedLists` is not required to be homogeneous anymore
+- [#3375](https://github.com/gap-system/gap/pull/3375) Improved warnings when using tabs in continuations
+- [#3331](https://github.com/gap-system/gap/pull/3331) Fixes an issue with `IsomorphismGroups` if one group is finite and the other is infinite. 
 
 ## Other fixed bugs
 
