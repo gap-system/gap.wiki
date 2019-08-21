@@ -69,6 +69,12 @@ The `ward` tool has been decommissioned in PR [#2870](https://github.com/gap-sys
 - [#3459](https://github.com/gap-system/gap/pull/3459) Add `ShowDeclarationsOfOperation` helper
 - [#3455](https://github.com/gap-system/gap/pull/3455) New function `DirectProductFamily`
 - [#3454](https://github.com/gap-system/gap/pull/3454) Improved error handling for `Image`, `Images`, `PreImage` and `PreImages`
+- [#3430](https://github.com/gap-system/gap/pull/3430) `NameFunction` now is an attribute so that custom function objects can implement support for it
+- [#3420](https://github.com/gap-system/gap/pull/3420) Give more library methods human-readable names. These are used when profiling
+- [#3399](https://github.com/gap-system/gap/pull/3399) Support floating point numbers when specifying how much memory GAP should use, for example "-o 2.5G"
+- [#3394](https://github.com/gap-system/gap/pull/3394) `TNUMS` now have more human-readable names
+- [#3387](https://github.com/gap-system/gap/pull/3387) Adds `ShowUsedInfoClasses`
+- [#3384](https://github.com/gap-system/gap/pull/3384) Performance updates for subgroup calculations
 
 
 
@@ -85,6 +91,7 @@ The `ward` tool has been decommissioned in PR [#2870](https://github.com/gap-sys
 - [#3469](https://github.com/gap-system/gap/pull/3469) `DeclareCategoryCollections`, `constructors` are now documented and parts of the reference manual are refactored
 - [#3468](https://github.com/gap-system/gap/pull/3468) New `PrintObj` method for general domains which know their `GeneratorsOfDomain`
 - [#3453](https://github.com/gap-system/gap/pull/3453) Improved documentation of `GeneratorsOfDomain`
+- [#3449](https://github.com/gap-system/gap/pull/3449) Clarifies and corrects documentation of `CompositionMapping`
 
 ## Fixed bugs that could lead to crashes
 
@@ -106,6 +113,8 @@ The `ward` tool has been decommissioned in PR [#2870](https://github.com/gap-sys
 - [#3038](https://github.com/gap-system/gap/pull/3038) Fix `RankOfPartialPermSemigroup` for partial perm groups with empty `GeneratorsOfGroup`
 - [#3571] (https://github.com/gap-system/gap/pull/3571) Fix `NrCols` and `NumberColumns` for empty matrices in `IsMatrix`
 - [#3559] (https://github.com/gap-system/gap/pull/3559) Fix `IsUpperTriangularMat` for non-square matrices
+- [#3437](https://github.com/gap-system/gap/pull/3437) Fix a bug with in calculating `SubdirectProducts` which could sometimes fail on valid input.
+- [#3401](https://github.com/gap-system/gap/pull/3401) `SSortedLists` is not required to be homogeneous anymore
 
 ## Other fixed bugs
 
@@ -115,6 +124,10 @@ The `ward` tool has been decommissioned in PR [#2870](https://github.com/gap-sys
 - [#2595](https://github.com/gap-system/gap/pull/2595) Fix missing syntax warning for using undefined global variable
 - [#3481](https://github.com/gap-system/gap/pull/3481) Fix bug which caused Code which calls PrintCSV many times with a filename to fail eventually
 - [#3580](https://github.com/gap-system/gap/pull/3580) Fix potential infinite loop or recursion when computing the size of infinite cyclic groups
+- [#3444](https://github.com/gap-system/gap/pull/3444) Remove obsolete '-a' command line option
+- [#3400](https://github.com/gap-system/gap/pull/3440) Fixed the line breaking hints in the `ViewString` method for finite lists.
+- [#3395](https://github.com/gap-system/gap/pull/3395) `PrintObj(1.)` now correcly prints `1.` 
+- [#3390](https://github.com/gap-system/gap/pull/3390) Corrects input limnit on 64Bit `SetCyclotomicsLimit`
 
 
 ## Removed or obsolete functionality
@@ -132,3 +145,4 @@ The `ward` tool has been decommissioned in PR [#2870](https://github.com/gap-sys
 
 - [#3010](https://github.com/gap-system/gap/pull/3010) The file `lib/transatl.g` is now read before any `gap.ini` file, when GAP is loaded
 - [#3480](https://github.com/gap-system/gap/pull/3480) `BuildPackages.sh` not exectues `make clean` before full build
+- [#3406](https://github.com/gap-system/gap/pull/3406) `RXVT`-shell support for Windows is removed
