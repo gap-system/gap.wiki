@@ -76,6 +76,7 @@ The `ward` tool has been decommissioned in PR [#2870](https://github.com/gap-sys
 - [#3387](https://github.com/gap-system/gap/pull/3387) Adds `ShowUsedInfoClasses`
 - [#3384](https://github.com/gap-system/gap/pull/3384) Performance updates for subgroup calculations
 - [#2952](https://github.com/gap-system/gap/pull/2952) Add command line option --bare to start GAP without even needed packages (developer tool) 
+- [#3383](https://github.com/gap-system/gap/pull/3383) Implement 2-cohomology and module computations for arbitrary finite groups, not just solvable ones, via `TwoCohomologyGeneric`
 
 
 
