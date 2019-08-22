@@ -47,18 +47,22 @@ a GAP function object (see PR [#3371](https://github.com/gap-system/gap/pull/337
   [#2955](https://github.com/gap-system/gap/pull/2955),
 - [#2952](https://github.com/gap-system/gap/pull/2952) Add command line option --bare to start GAP without even needed packages (developer tool)
 - [#2974](https://github.com/gap-system/gap/pull/2974),
-  [#3372](https://github.com/gap-system/gap/pull/3372) Improved many error messages
+  [#3372](https://github.com/gap-system/gap/pull/3372) Improve many error messages
 - [#2960](https://github.com/gap-system/gap/pull/2960) Add `List` method accepting an iterator and a function
 - [#2998](https://github.com/gap-system/gap/pull/2998),
   [#2999](https://github.com/gap-system/gap/pull/2999),
   [#3007](https://github.com/gap-system/gap/pull/3007) Expose additional functionality related to chars, floats and integers via the libgap API
+- [#2900](https://github.com/gap-system/gap/pull/2900) Teach `Test` to abort test if ctrl-C is pressed
+- [#2910](https://github.com/gap-system/gap/pull/2910) Add custom `SetDimension` implementation, and call `SetDimension(A,0)` in places creating trivial modules or algebras
+- [#2924](https://github.com/gap-system/gap/pull/2924) Improve performance of `NormalizerViaRadical`
+- [#3031](https://github.com/gap-system/gap/pull/3031) Improve performance of `ConjugacyClasses` for solvable groups
 - [#3053](https://github.com/gap-system/gap/pull/3053) More properties can now be preserved when constructing direct products of semigroups
 - [#3076](https://github.com/gap-system/gap/pull/3076) Add `IsAutoGlobal` for testing whether a variable was declared using `DeclareAutoreadableVariables`
 - [#3093](https://github.com/gap-system/gap/pull/3093) Methods transforming small matrix groups into permutation groups now work for objects of type `IsMatrixObj` 
 - [#3099](https://github.com/gap-system/gap/pull/3099) Show a warning when `GroupWithGenerators` called on a domain
 - [#3104](https://github.com/gap-system/gap/pull/3104) Extend `IntegratedStraightLineProgram` to the situation that some of the input programs return lists of elements
 - [#3118](https://github.com/gap-system/gap/pull/3118) Make `Refinements` an `AtomicRecord` so it can be added to by users
-- [#3129](https://github.com/gap-system/gap/pull/3129) `BrauerTableOp` now works for cylic defect such that all Brauer characters lift to characteristic zero 
+- [#3129](https://github.com/gap-system/gap/pull/3129) `BrauerTableOp` now works for cyclic defect such that all Brauer characters lift to characteristic zero 
 - [#3168](https://github.com/gap-system/gap/pull/3168) Allow input and output to be mixed in `Test`
 - [#3207](https://github.com/gap-system/gap/pull/3207) Display for functions with large literals is improves
 - [#3209](https://github.com/gap-system/gap/pull/3209) Enable Backtraces with `--enable-debug`
@@ -68,7 +72,7 @@ a GAP function object (see PR [#3371](https://github.com/gap-system/gap/pull/337
 - [#3252](https://github.com/gap-system/gap/pull/3252) Improve gac to preserve argument names of compiled functions
 - [#3253](https://github.com/gap-system/gap/pull/3253) `CharacterTableIsoclinic` now works for groups of type p.G.p
 - [#3267](https://github.com/gap-system/gap/pull/3267) The `StructureDescription` of an infinite cyclic group is now `Z` instead of `C0`
-- [#3278](https://github.com/gap-system/gap/pull/3278) Improved method for `IsSolvableGroup`
+- [#3278](https://github.com/gap-system/gap/pull/3278) Improve method for `IsSolvableGroup`
 - [#3335](https://github.com/gap-system/gap/pull/3335) Reduce memory usage on windows when running external programs
 - [#3365](https://github.com/gap-system/gap/pull/3365) Add `First(list)`, `Last(list)` and `Last(list,func)`
 - [#3370](https://github.com/gap-system/gap/pull/3370) Pragmas are now available
@@ -82,7 +86,7 @@ a GAP function object (see PR [#3371](https://github.com/gap-system/gap/pull/337
 - [#3420](https://github.com/gap-system/gap/pull/3420) Give more library methods human-readable names. These are used when profiling
 - [#3423](https://github.com/gap-system/gap/pull/3423) Improve gac to support calls to custom function objects
 - [#3430](https://github.com/gap-system/gap/pull/3430) `NameFunction` now is an attribute so that custom function objects can implement support for it
-- [#3454](https://github.com/gap-system/gap/pull/3454) Improved error handling for `Image`, `Images`, `PreImage` and `PreImages`
+- [#3454](https://github.com/gap-system/gap/pull/3454) Improve error handling for `Image`, `Images`, `PreImage` and `PreImages`
 - [#3455](https://github.com/gap-system/gap/pull/3455) New function `DirectProductFamily`
 - [#3459](https://github.com/gap-system/gap/pull/3459) Add `ShowDeclarationsOfOperation` helper
 - [#3473](https://github.com/gap-system/gap/pull/3473) Improve an `AsList` method for domains with stored `GeneratorsOfDomain`
@@ -102,23 +106,24 @@ a GAP function object (see PR [#3371](https://github.com/gap-system/gap/pull/337
 - [#3592](https://github.com/gap-system/gap/pull/3592) The values of computed attributes will no longer be stored automatically in mutable attribute-storing objects
 - [#3604](https://github.com/gap-system/gap/pull/3604) Adds `EuclideanDegree` and `QuotientRemainder` for Z/nZ
 
-
 ## Changed documentation
 
+- [#2798](https://github.com/gap-system/gap/pull/2798) Clarify MemoizePosIntFunction documentation
 - [#2946](https://github.com/gap-system/gap/pull/2946) Document what a "small integer" resp. "immediate integer" is
-- [#2953](https://github.com/gap-system/gap/pull/2953) Document that PermutationGModule works not just for finite fields
+- [#2953](https://github.com/gap-system/gap/pull/2953) Document that `PermutationGModule` works not just for finite fields
+- [#3101](https://github.com/gap-system/gap/pull/3101) Remove Section 87.2-5 on "Avoiding multiplication of permutations" in the reference manual (the described functionality does not actually work)
 - [#3348](https://github.com/gap-system/gap/pull/3348) Add explanation for a workaround regarding the ^-key on OSX to `INSTALL.md`
 - [#3358](https://github.com/gap-system/gap/pull/3358) Document the two-argument version of `Set`
 - [#3360](https://github.com/gap-system/gap/pull/3360) Improve discoverability of `rewriteToFile` option in `Test`
 - [#3363](https://github.com/gap-system/gap/pull/3363) Add some information in the documentation of `IsPrimitive`.
 - [#3374](https://github.com/gap-system/gap/pull/3374) Document that InputTextFile should not be used for binary files
 - [#3449](https://github.com/gap-system/gap/pull/3449) Clarifies and corrects documentation of `CompositionMapping`
-- [#3453](https://github.com/gap-system/gap/pull/3453) Improved documentation of `GeneratorsOfDomain`
+- [#3453](https://github.com/gap-system/gap/pull/3453) Improve documentation of `GeneratorsOfDomain`
 - [#3468](https://github.com/gap-system/gap/pull/3468) New `PrintObj` method for general domains which know their `GeneratorsOfDomain`
 - [#3469](https://github.com/gap-system/gap/pull/3469) `DeclareCategoryCollections`, `constructors` are now documented and parts of the reference manual are refactored
-- [#3472](https://github.com/gap-system/gap/pull/3472) `IsRangeRep` is not documented and the documentation of `ConvertToRangeRep`, `IsRange`, and the section `Ranges` was improved
-- [#3591](https://github.com/gap-system/gap/pull/3591) Improved parts of the documentation in Chapter 41.
-- [#3615](https://github.com/gap-system/gap/pull/3615) document basic representations of objects (`IsInternalRep`, `IsDataObjectRep`, `IsComponentObjectRep`, `IsPositionalObjectRep`, `IsAttributeStoringRep`, `IsPlistRep`)
+- [#3472](https://github.com/gap-system/gap/pull/3472) Document `IsRangeRep` and improve the documentation of `ConvertToRangeRep`, `IsRange`, and the section `Ranges`
+- [#3591](https://github.com/gap-system/gap/pull/3591) Improve parts of the documentation in Chapter 41.
+- [#3615](https://github.com/gap-system/gap/pull/3615) Document basic representations of objects (`IsInternalRep`, `IsDataObjectRep`, `IsComponentObjectRep`, `IsPositionalObjectRep`, `IsAttributeStoringRep`, `IsPlistRep`)
 
 ## Fixed bugs that could lead to crashes
 
@@ -132,7 +137,7 @@ a GAP function object (see PR [#3371](https://github.com/gap-system/gap/pull/337
 - [#3103](https://github.com/gap-system/gap/pull/3103) This fixes [#3097](https://github.com/gap-system/gap/issues/3097), a problem with `Order` of automorphism
     and [#3100](https://github.com/gap-system/gap/issues/3100), a problem with `GroupHomomorphismByImages`
 - [#3392](https://github.com/gap-system/gap/pull/3392) Prevent blist functions that modify an argument in-place (such as `UniteBlist`) from modifying immutable blists
-- [#3522](https://github.com/gap-system/gap/pull/3522) `IsSimpleGroup` does not implie `IsAlmostSimpleGroup` anymore
+- [#3522](https://github.com/gap-system/gap/pull/3522) `IsSimpleGroup` does not implies `IsAlmostSimpleGroup` anymore
 - [#3575](https://github.com/gap-system/gap/pull/3575) Fix bug in calculating x/p for an integer x and permutation p, if p has been 'trimmed'.
 - [#3603](https://github.com/gap-system/gap/pull/3603) Fix bug where the result of `StandardAssociateUnit` could be not a unit.
 
@@ -143,8 +148,8 @@ a GAP function object (see PR [#3371](https://github.com/gap-system/gap/pull/337
 - [#3110](https://github.com/gap-system/gap/pull/3110) Workaround for Issue [#3055](https://github.com/gap-system/gap/issues/3055) and fix for `GQuotient`
 - [#3142](https://github.com/gap-system/gap/pull/3142) Fix `Int` and `Rat` for float values `nan`, `inf`, `-inf`
 - [#3192](https://github.com/gap-system/gap/pull/3192) Catch some corner cases for trivial group
-- [#3331](https://github.com/gap-system/gap/pull/3331) Fixes an issue with `IsomorphismGroups` if one group is finite and the other is infinite.
-- [#3375](https://github.com/gap-system/gap/pull/3375) Improved warnings when using tabs in continuations
+- [#3331](https://github.com/gap-system/gap/pull/3331) Fix an issue with `IsomorphismGroups` if one group is finite and the other is infinite.
+- [#3375](https://github.com/gap-system/gap/pull/3375) Improve warnings when using tabs in continuations
 - [#3401](https://github.com/gap-system/gap/pull/3401) `SSortedLists` is not required to be homogeneous anymore
 - [#3437](https://github.com/gap-system/gap/pull/3437) Fix a bug with in calculating `SubdirectProducts` which could sometimes fail on valid input.
 - [#3559](https://github.com/gap-system/gap/pull/3559) Fix `IsUpperTriangularMat` for non-square matrices
@@ -155,12 +160,12 @@ a GAP function object (see PR [#3371](https://github.com/gap-system/gap/pull/337
 - [#2595](https://github.com/gap-system/gap/pull/2595) Fix missing syntax warning for using undefined global variable
 - [#2756](https://github.com/gap-system/gap/pull/2756) Reject invalid AND-filters such as `Center and IsAssociative`
 - [#3189](https://github.com/gap-system/gap/pull/3189) Ensure `IsHomogeneousList("")` return `true`
-- [#3229](https://github.com/gap-system/gap/pull/3229) This fixes the fact that the `^^^^` markers on unbound globals would point to the wrong place.
-- [#3320](https://github.com/gap-system/gap/pull/3320) This fixes the problem whereby if GAP on windows sees a `\r`, it will remove the next `\n`, no matter how far away it is.
+- [#3229](https://github.com/gap-system/gap/pull/3229) Fix the fact that the `^^^^` markers on unbound globals would point to the wrong place.
+- [#3320](https://github.com/gap-system/gap/pull/3320) Fix the problem whereby if GAP on windows sees a `\r`, it will remove the next `\n`, no matter how far away it is.
 - [#3325](https://github.com/gap-system/gap/pull/3325) Fix libgap's `GAP_ENTER_DEBUG` macro (using it previously lead to a linker error)
-- [#3390](https://github.com/gap-system/gap/pull/3390) Corrects input limnit on 64Bit `SetCyclotomicsLimit`
-- [#3395](https://github.com/gap-system/gap/pull/3395) `PrintObj(1.)` now correcly prints `1.`
-- [#3400](https://github.com/gap-system/gap/pull/3440) Fixed the line breaking hints in the `ViewString` method for finite lists.
+- [#3390](https://github.com/gap-system/gap/pull/3390) Corrects input limit on 64Bit `SetCyclotomicsLimit`
+- [#3395](https://github.com/gap-system/gap/pull/3395) `PrintObj(1.)` now correctly prints `1.`
+- [#3400](https://github.com/gap-system/gap/pull/3440) Fix the line breaking hints in the `ViewString` method for finite lists.
 - [#3444](https://github.com/gap-system/gap/pull/3444) Remove obsolete '-a' command line option
 - [#3481](https://github.com/gap-system/gap/pull/3481) Fix bug which caused Code which calls PrintCSV many times with a filename to fail eventually
 - [#3580](https://github.com/gap-system/gap/pull/3580) Fix potential infinite loop or recursion when computing the size of infinite cyclic groups
@@ -169,11 +174,11 @@ a GAP function object (see PR [#3371](https://github.com/gap-system/gap/pull/337
 
 - [#2237](https://github.com/gap-system/gap/pull/2237) The undocumented (!) functions `InfoRead1` and `InfoRead2` are obsolete
 - [#2237](https://github.com/gap-system/gap/pull/2237),
-  [#2961](https://github.com/gap-system/gap/pull/2961) Removed the obsolete synonyms `MutableIdentityMat` (for `IdentityMat`), `MutableNullMat` (for `NullMat`) and `SHALLOW_SIZE` (for `SIZE_OBJ`), `DEBUG_LOADING` (for `GAPInfo.CommandLineOptions.D`)
+  [#2961](https://github.com/gap-system/gap/pull/2961) Remove the obsolete synonyms `MutableIdentityMat` (for `IdentityMat`), `MutableNullMat` (for `NullMat`) and `SHALLOW_SIZE` (for `SIZE_OBJ`), `DEBUG_LOADING` (for `GAPInfo.CommandLineOptions.D`)
 - [#2919](https://github.com/gap-system/gap/pull/2919) The undocumented (!) function `SetFeatureObj` is obsolete; use `SetFilterObj` resp. `ResetFilterObj` instead.
-- [#3185](https://github.com/gap-system/gap/pull/3185) Make `(Un)HideGlobalVariables` obsolete
-- [#3269](https://github.com/gap-system/gap/pull/3269) `TemporaryGlobalVarName` now is obsolete
-- [#3409](https://github.com/gap-system/gap/pull/3409) Removed `BANNER`, `QUIET`
+- [#3185](https://github.com/gap-system/gap/pull/3185) `(Un)HideGlobalVariables` is obsolete
+- [#3269](https://github.com/gap-system/gap/pull/3269) `TemporaryGlobalVarName` is obsolete
+- [#3409](https://github.com/gap-system/gap/pull/3409) Remove `BANNER`, `QUIET`
 
 ## Packages
 
@@ -182,6 +187,8 @@ a GAP function object (see PR [#3371](https://github.com/gap-system/gap/pull/337
 
 ## Other changes
 
-- [#3010](https://github.com/gap-system/gap/pull/3010) The file `lib/transatl.g` is now read before any `gap.ini` file, when GAP is loaded
-- [#3406](https://github.com/gap-system/gap/pull/3406) `RXVT`-shell support for Windows is removed
-- [#3480](https://github.com/gap-system/gap/pull/3480) `BuildPackages.sh` not exectues `make clean` before full build
+- [#2709](https://github.com/gap-system/gap/pull/2709) Rename `MultRowVector` to `MultVector` (the old name is still supported, but marked as obsolete)
+- [#2729](https://github.com/gap-system/gap/pull/2729) Rename `QuaternionGroup` to `DicyclicGroup`, document `IsDihedralGroup` and `IsQuaternionGroup`
+- [#3010](https://github.com/gap-system/gap/pull/3010) Read `lib/transatl.g` before any `gap.ini` file, when GAP is loaded
+- [#3406](https://github.com/gap-system/gap/pull/3406) Remove `RXVT`-shell support for Windows
+- [#3480](https://github.com/gap-system/gap/pull/3480) `BuildPackages.sh` not executes `make clean` before full build
