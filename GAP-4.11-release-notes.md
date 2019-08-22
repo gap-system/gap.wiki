@@ -61,9 +61,11 @@ a GAP function object (see PR [#3371](https://github.com/gap-system/gap/pull/337
 - [#3226](https://github.com/gap-system/gap/pull/3226) `last`, `last2`, `last3`,`time` and `memory_allocated` are now read-only 
 - [#3231](https://github.com/gap-system/gap/pull/3231) `IsConjugate` for `IsNaturalSymmetricGroup` is faster.
 - [#3247](https://github.com/gap-system/gap/pull/3247) `CloseMutableBasis` now returns `true` if the basis was extended and `false` otherwise
+- [#3252](https://github.com/gap-system/gap/pull/3252) Improve gac to preserve argument names of compiled functions
 - [#3253](https://github.com/gap-system/gap/pull/3253) `CharacterTableIsoclinic` now works for groups of type p.G.p
 - [#3267](https://github.com/gap-system/gap/pull/3267) The `StructureDescription` of an infinite cyclic group is now `Z` instead of `C0`
 - [#3278](https://github.com/gap-system/gap/pull/3278) Improved method for `IsSolvableGroup`
+- [#3335](https://github.com/gap-system/gap/pull/3335) Reduce memory usage on windows when running external programs
 - [#3365](https://github.com/gap-system/gap/pull/3365) Add `First(list)`, `Last(list)` and `Last(list,func)`
 - [#3370](https://github.com/gap-system/gap/pull/3370) Pragmas are now available
 - [#3376](https://github.com/gap-system/gap/pull/3376) `SortedList` now accepts a function as the second argument
@@ -74,10 +76,12 @@ a GAP function object (see PR [#3371](https://github.com/gap-system/gap/pull/337
 - [#3394](https://github.com/gap-system/gap/pull/3394) `TNUMS` now have more human-readable names
 - [#3399](https://github.com/gap-system/gap/pull/3399) Support floating point numbers when specifying how much memory GAP should use, for example "-o 2.5G"
 - [#3420](https://github.com/gap-system/gap/pull/3420) Give more library methods human-readable names. These are used when profiling
+- [#3423](https://github.com/gap-system/gap/pull/3423) Improve gac to support calls to custom function objects
 - [#3430](https://github.com/gap-system/gap/pull/3430) `NameFunction` now is an attribute so that custom function objects can implement support for it
 - [#3454](https://github.com/gap-system/gap/pull/3454) Improved error handling for `Image`, `Images`, `PreImage` and `PreImages`
 - [#3455](https://github.com/gap-system/gap/pull/3455) New function `DirectProductFamily`
 - [#3459](https://github.com/gap-system/gap/pull/3459) Add `ShowDeclarationsOfOperation` helper
+- [#3473](https://github.com/gap-system/gap/pull/3473) Improve an `AsList` method for domains with stored `GeneratorsOfDomain`
 - [#3483](https://github.com/gap-system/gap/pull/3483) Changed the pre-set memory limit default from 2GB to 3/4 of physical memory. Use the `-o` option if you want to change this limit.
 - [#3501](https://github.com/gap-system/gap/pull/3501) `MaximalSubgroups` now works even if `tomlib` is not available
 - [#3504](https://github.com/gap-system/gap/pull/3504) `make bootstrap` now uses `curl` if `wget` is unavailable under MacOs`
@@ -87,11 +91,13 @@ a GAP function object (see PR [#3371](https://github.com/gap-system/gap/pull/337
 - [#3529](https://github.com/gap-system/gap/pull/3529) `CharacteristicSubgroup` is now in the Reference manual
 - [#3543](https://github.com/gap-system/gap/pull/3543) Add  `PositionSortedBy`
 - [#3551](https://github.com/gap-system/gap/pull/3551) Add new kernel operations `ELM_MAT`, `ASS_MAT`
+- [#3554](https://github.com/gap-system/gap/pull/3554) Add basic libgap APIs for working with matrices
 - [#3564](https://github.com/gap-system/gap/pull/3564) Add `WhereWithVars`, an extended version of `Where` which prints the values of all arguments and locals.
 - [#3566](https://github.com/gap-system/gap/pull/3566) Operations involving identity permutations optimised and improved printing of permutations
 - [#3579](https://github.com/gap-system/gap/pull/3579) Speed up writing to global variables
-- [#3592](https://github.com/gap-system/gap/pull/3592) The values of computed Attributes will no longer be stored automatically in mutable attribute-storing objects, since they may become out of date as the object mutates. If you wish to store such a value and know that it is safe to do so, then you can address this by calling the corresponding attribute setter directly.
+- [#3592](https://github.com/gap-system/gap/pull/3592) The values of computed attributes will no longer be stored automatically in mutable attribute-storing objects
 - [#3604](https://github.com/gap-system/gap/pull/3604) Adds `EuclideanDegree` and `QuotientRemainder` for Z/nZ
+
 
 ## Changed documentation
 
@@ -108,6 +114,7 @@ a GAP function object (see PR [#3371](https://github.com/gap-system/gap/pull/337
 - [#3469](https://github.com/gap-system/gap/pull/3469) `DeclareCategoryCollections`, `constructors` are now documented and parts of the reference manual are refactored
 - [#3472](https://github.com/gap-system/gap/pull/3472) `IsRangeRep` is not documented and the documentation of `ConvertToRangeRep`, `IsRange`, and the section `Ranges` was improved
 - [#3591](https://github.com/gap-system/gap/pull/3591) Improved parts of the documentation in Chapter 41.
+- [#3615](https://github.com/gap-system/gap/pull/3615) document basic representations of objects (`IsInternalRep`, `IsDataObjectRep`, `IsComponentObjectRep`, `IsPositionalObjectRep`, `IsAttributeStoringRep`, `IsPlistRep`)
 
 ## Fixed bugs that could lead to crashes
 
@@ -162,9 +169,9 @@ a GAP function object (see PR [#3371](https://github.com/gap-system/gap/pull/337
 - [#3409](https://github.com/gap-system/gap/pull/3409) Removed `BANNER`, `QUIET`
 
 ## Packages
+
 - [#3215](https://github.com/gap-system/gap/pull/3215) Issue tracker, maintainers and contributors are printed in package banners
-
-
+- [#3286](https://github.com/gap-system/gap/pull/3286) Teach `ValidatePackageInfo` about the optional `License` field
 
 ## Other changes
 
