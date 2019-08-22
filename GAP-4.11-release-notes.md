@@ -54,6 +54,7 @@ a GAP function object (see PR [#3371](https://github.com/gap-system/gap/pull/337
   [#3007](https://github.com/gap-system/gap/pull/3007) Expose additional functionality related to chars, floats and integers via the libgap API
 - [#3053](https://github.com/gap-system/gap/pull/3053) More properties can now be preserved when constructing direct products of semigroups
 - [#3076](https://github.com/gap-system/gap/pull/3076) Add `IsAutoGlobal` for testing whether a variable was declared using `DeclareAutoreadableVariables`
+- [#3226](https://github.com/gap-system/gap/pull/3226) `last`, `last2`, `last3`,`time` and `memory_allocated` are now read-only 
 - [#3231](https://github.com/gap-system/gap/pull/3231) `IsConjugate` for `IsNaturalSymmetricGroup` is faster.
 - [#3247](https://github.com/gap-system/gap/pull/3247) `CloseMutableBasis` now returns `true` if the basis was extended and `false` otherwise
 - [#3253](https://github.com/gap-system/gap/pull/3253) `CharacterTableIsoclinic` now works for groups of type p.G.p
