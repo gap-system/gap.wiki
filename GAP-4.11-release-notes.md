@@ -40,7 +40,9 @@ a GAP function object (see PR [#3371](https://github.com/gap-system/gap/pull/337
 ## Improved and extended functionality
 
 - [#1633](https://github.com/gap-system/gap/pull/1633) Allow local variables in test files via `#@local <list of variables to be local>`, and conditional execution of tests via `#@if`, `#@else`, `#@endif`
+- [#2772](https://github.com/gap-system/gap/pull/2772) Add support for profiling interpreted code
 - [#2830](https://github.com/gap-system/gap/pull/2830) Undocumented functionality has now been extended and documented that allows one to construct the Green's classes of a semigroup that are contained in another Green's class (e.g. constructing the H-classes contained in an R-class)
+- [#2856](https://github.com/gap-system/gap/pull/2856) Make `AtExit` a stack and make `DirectoryTemporary` more robust
 - [#2873](https://github.com/gap-system/gap/pull/2873) The GAP kernel version is now available in the configure script
 - [#2876](https://github.com/gap-system/gap/pull/2876) `IsomorphismTransformationSemigroup` now returns an `IdentityMapping` for a transformation semigroup
 - [#2923](https://github.com/gap-system/gap/pull/2923) Extend obsolete to support multiple levels
@@ -48,9 +50,10 @@ a GAP function object (see PR [#3371](https://github.com/gap-system/gap/pull/337
 - [#2946](https://github.com/gap-system/gap/pull/2946),
   [#2955](https://github.com/gap-system/gap/pull/2955),
 - [#2952](https://github.com/gap-system/gap/pull/2952) Add command line option --bare to start GAP without even needed packages (developer tool)
+- [#2960](https://github.com/gap-system/gap/pull/2960) Add `List` method accepting an iterator and a function
 - [#2974](https://github.com/gap-system/gap/pull/2974),
   [#3372](https://github.com/gap-system/gap/pull/3372) Improve many error messages
-- [#2960](https://github.com/gap-system/gap/pull/2960) Add `List` method accepting an iterator and a function
+- [#2985](https://github.com/gap-system/gap/pull/2985) Improve support for custom list object implementations
 - [#2998](https://github.com/gap-system/gap/pull/2998),
   [#2999](https://github.com/gap-system/gap/pull/2999),
   [#3007](https://github.com/gap-system/gap/pull/3007) Expose additional functionality related to chars, floats and integers via the libgap API
