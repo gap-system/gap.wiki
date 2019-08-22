@@ -43,6 +43,8 @@ a GAP function object (see PR [#3371](https://github.com/gap-system/gap/pull/337
 - [#2830](https://github.com/gap-system/gap/pull/2830) Undocumented functionality has now been extended and documented that allows one to construct the Green's classes of a semigroup that are contained in another Green's class (e.g. constructing the H-classes contained in an R-class)
 - [#2873](https://github.com/gap-system/gap/pull/2873) The GAP kernel version is now available in the configure script
 - [#2876](https://github.com/gap-system/gap/pull/2876) `IsomorphismTransformationSemigroup` now returns an `IdentityMapping` for a transformation semigroup
+- [#2923](https://github.com/gap-system/gap/pull/2923) Extend obsolete to support multiple levels
+- [#2936](https://github.com/gap-system/gap/pull/2936) Add back `ViewObj` method for generic fields
 - [#2946](https://github.com/gap-system/gap/pull/2946),
   [#2955](https://github.com/gap-system/gap/pull/2955),
 - [#2952](https://github.com/gap-system/gap/pull/2952) Add command line option --bare to start GAP without even needed packages (developer tool)
@@ -163,6 +165,8 @@ a GAP function object (see PR [#3371](https://github.com/gap-system/gap/pull/337
 
 - [#2595](https://github.com/gap-system/gap/pull/2595) Fix missing syntax warning for using undefined global variable
 - [#2756](https://github.com/gap-system/gap/pull/2756) Reject invalid AND-filters such as `Center and IsAssociative`
+- [#2903](https://github.com/gap-system/gap/pull/2903) Kernel: make `OnLeftInverse` use `LQUO`
+- [#2977](https://github.com/gap-system/gap/pull/2977) This fixes an infinite recursion if the rank of `IsGroup` and `IsFinite` becomes very large
 - [#3189](https://github.com/gap-system/gap/pull/3189) Ensure `IsHomogeneousList("")` return `true`
 - [#3229](https://github.com/gap-system/gap/pull/3229) Fix the fact that the `^^^^` markers on unbound globals would point to the wrong place.
 - [#3320](https://github.com/gap-system/gap/pull/3320) Fix the problem whereby if GAP on windows sees a `\r`, it will remove the next `\n`, no matter how far away it is.
