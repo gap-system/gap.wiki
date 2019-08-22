@@ -65,23 +65,23 @@ a GAP function object (see PR [#3371](https://github.com/gap-system/gap/pull/337
 - [#3129](https://github.com/gap-system/gap/pull/3129) `BrauerTableOp` now works for cyclic defect such that all Brauer characters lift to characteristic zero 
 - [#3168](https://github.com/gap-system/gap/pull/3168) Allow input and output to be mixed in `Test`
 - [#3207](https://github.com/gap-system/gap/pull/3207) Display for functions with large literals is improves
-- [#3209](https://github.com/gap-system/gap/pull/3209) Enable Backtraces with `--enable-debug`
-- [#3226](https://github.com/gap-system/gap/pull/3226) `last`, `last2`, `last3`,`time` and `memory_allocated` are now read-only 
-- [#3231](https://github.com/gap-system/gap/pull/3231) `IsConjugate` for `IsNaturalSymmetricGroup` is faster.
+- [#3209](https://github.com/gap-system/gap/pull/3209) Enable backtraces with `--enable-debug`
+- [#3226](https://github.com/gap-system/gap/pull/3226) Make `last`, `last2`, `last3`,`time` and `memory_allocated` read-only
+- [#3231](https://github.com/gap-system/gap/pull/3231) Speed up `IsConjugate` for `IsNaturalSymmetricGroup`
 - [#3247](https://github.com/gap-system/gap/pull/3247) `CloseMutableBasis` now returns `true` if the basis was extended and `false` otherwise
 - [#3252](https://github.com/gap-system/gap/pull/3252) Improve gac to preserve argument names of compiled functions
 - [#3253](https://github.com/gap-system/gap/pull/3253) `CharacterTableIsoclinic` now works for groups of type p.G.p
-- [#3267](https://github.com/gap-system/gap/pull/3267) The `StructureDescription` of an infinite cyclic group is now `Z` instead of `C0`
+- [#3267](https://github.com/gap-system/gap/pull/3267) Change `StructureDescription` of an infinite cyclic group from `C0` to `Z`
 - [#3278](https://github.com/gap-system/gap/pull/3278) Improve method for `IsSolvableGroup`
 - [#3335](https://github.com/gap-system/gap/pull/3335) Reduce memory usage on windows when running external programs
 - [#3365](https://github.com/gap-system/gap/pull/3365) Add `First(list)`, `Last(list)` and `Last(list,func)`
 - [#3370](https://github.com/gap-system/gap/pull/3370) Pragmas are now available
 - [#3376](https://github.com/gap-system/gap/pull/3376) `SortedList` now accepts a function as the second argument
 - [#3383](https://github.com/gap-system/gap/pull/3383) Implement 2-cohomology and module computations for arbitrary finite groups, not just solvable ones, via `TwoCohomologyGeneric`
-- [#3384](https://github.com/gap-system/gap/pull/3384) Performance updates for subgroup calculations
-- [#3385](https://github.com/gap-system/gap/pull/3385) This adds  `FlipBlist`, `ClearAllBlist`, `SetAllBlist`
-- [#3387](https://github.com/gap-system/gap/pull/3387) Adds `ShowUsedInfoClasses`
-- [#3394](https://github.com/gap-system/gap/pull/3394) `TNUMS` now have more human-readable names
+- [#3384](https://github.com/gap-system/gap/pull/3384) Improve performance of subgroup calculations (e.g. via `ConjugacyClassesSubgroups`) in some cases
+- [#3385](https://github.com/gap-system/gap/pull/3385) Add  `FlipBlist`, `ClearAllBlist`, `SetAllBlist`
+- [#3387](https://github.com/gap-system/gap/pull/3387) Add `ShowUsedInfoClasses`
+- [#3394](https://github.com/gap-system/gap/pull/3394) Make the descriptions for TNUMs (which we print in some error messages) more user friendly
 - [#3399](https://github.com/gap-system/gap/pull/3399) Support floating point numbers when specifying how much memory GAP should use, for example "-o 2.5G"
 - [#3420](https://github.com/gap-system/gap/pull/3420) Give more library methods human-readable names. These are used when profiling
 - [#3423](https://github.com/gap-system/gap/pull/3423) Improve gac to support calls to custom function objects
@@ -90,25 +90,24 @@ a GAP function object (see PR [#3371](https://github.com/gap-system/gap/pull/337
 - [#3455](https://github.com/gap-system/gap/pull/3455) New function `DirectProductFamily`
 - [#3459](https://github.com/gap-system/gap/pull/3459) Add `ShowDeclarationsOfOperation` helper
 - [#3473](https://github.com/gap-system/gap/pull/3473) Improve an `AsList` method for domains with stored `GeneratorsOfDomain`
-- [#3483](https://github.com/gap-system/gap/pull/3483) Changed the pre-set memory limit default from 2GB to 3/4 of physical memory. Use the `-o` option if you want to change this limit.
+- [#3483](https://github.com/gap-system/gap/pull/3483) Change the pre-set memory limit default from 2GB to 3/4 of physical memory. Use the `-o` option if you want to change this limit.
 - [#3501](https://github.com/gap-system/gap/pull/3501) `MaximalSubgroups` now works even if `tomlib` is not available
-- [#3504](https://github.com/gap-system/gap/pull/3504) `make bootstrap` now uses `curl` if `wget` is unavailable under MacOs`
+- [#3504](https://github.com/gap-system/gap/pull/3504) `make bootstrap` now uses `curl` if `wget` is unavailable under macOS
 - [#3516](https://github.com/gap-system/gap/pull/3516) Improve performance of the Julia GC integration
 - [#3520](https://github.com/gap-system/gap/pull/3520) Clarify when *nonabelian* simple groups are meant in the documentation
-- [#3522](https://github.com/gap-system/gap/pull/3522) Adds `IsNonabelianSimpleGroup`
-- [#3529](https://github.com/gap-system/gap/pull/3529) `CharacteristicSubgroup` is now in the Reference manual
+- [#3522](https://github.com/gap-system/gap/pull/3522) Add `IsNonabelianSimpleGroup`
 - [#3543](https://github.com/gap-system/gap/pull/3543) Add  `PositionSortedBy`
 - [#3551](https://github.com/gap-system/gap/pull/3551) Add new kernel operations `ELM_MAT`, `ASS_MAT`
 - [#3554](https://github.com/gap-system/gap/pull/3554) Add basic libgap APIs for working with matrices
-- [#3564](https://github.com/gap-system/gap/pull/3564) Add `WhereWithVars`, an extended version of `Where` which prints the values of all arguments and locals.
-- [#3566](https://github.com/gap-system/gap/pull/3566) Operations involving identity permutations optimised and improved printing of permutations
+- [#3564](https://github.com/gap-system/gap/pull/3564) Add `WhereWithVars`, an extended version of `Where` which prints the values of all arguments and locals
+- [#3566](https://github.com/gap-system/gap/pull/3566) Optimise operations involving identity permutations, improve printing of permutations
 - [#3579](https://github.com/gap-system/gap/pull/3579) Speed up writing to global variables
 - [#3592](https://github.com/gap-system/gap/pull/3592) The values of computed attributes will no longer be stored automatically in mutable attribute-storing objects
-- [#3604](https://github.com/gap-system/gap/pull/3604) Adds `EuclideanDegree` and `QuotientRemainder` for Z/nZ
+- [#3604](https://github.com/gap-system/gap/pull/3604) Add `EuclideanDegree` and `QuotientRemainder` for Z/nZ
 
 ## Changed documentation
 
-- [#2798](https://github.com/gap-system/gap/pull/2798) Clarify MemoizePosIntFunction documentation
+- [#2798](https://github.com/gap-system/gap/pull/2798) Clarify `MemoizePosIntFunction` documentation
 - [#2946](https://github.com/gap-system/gap/pull/2946) Document what a "small integer" resp. "immediate integer" is
 - [#2953](https://github.com/gap-system/gap/pull/2953) Document that `PermutationGModule` works not just for finite fields
 - [#3101](https://github.com/gap-system/gap/pull/3101) Remove Section 87.2-5 on "Avoiding multiplication of permutations" in the reference manual (the described functionality does not actually work)
@@ -117,11 +116,12 @@ a GAP function object (see PR [#3371](https://github.com/gap-system/gap/pull/337
 - [#3360](https://github.com/gap-system/gap/pull/3360) Improve discoverability of `rewriteToFile` option in `Test`
 - [#3363](https://github.com/gap-system/gap/pull/3363) Add some information in the documentation of `IsPrimitive`.
 - [#3374](https://github.com/gap-system/gap/pull/3374) Document that InputTextFile should not be used for binary files
-- [#3449](https://github.com/gap-system/gap/pull/3449) Clarifies and corrects documentation of `CompositionMapping`
+- [#3449](https://github.com/gap-system/gap/pull/3449) Clarify and corrects documentation of `CompositionMapping`
 - [#3453](https://github.com/gap-system/gap/pull/3453) Improve documentation of `GeneratorsOfDomain`
 - [#3468](https://github.com/gap-system/gap/pull/3468) New `PrintObj` method for general domains which know their `GeneratorsOfDomain`
 - [#3469](https://github.com/gap-system/gap/pull/3469) `DeclareCategoryCollections`, `constructors` are now documented and parts of the reference manual are refactored
 - [#3472](https://github.com/gap-system/gap/pull/3472) Document `IsRangeRep` and improve the documentation of `ConvertToRangeRep`, `IsRange`, and the section `Ranges`
+- [#3529](https://github.com/gap-system/gap/pull/3529) Document `CharacteristicSubgroups`
 - [#3591](https://github.com/gap-system/gap/pull/3591) Improve parts of the documentation in Chapter 41.
 - [#3615](https://github.com/gap-system/gap/pull/3615) Document basic representations of objects (`IsInternalRep`, `IsDataObjectRep`, `IsComponentObjectRep`, `IsPositionalObjectRep`, `IsAttributeStoringRep`, `IsPlistRep`)
 
