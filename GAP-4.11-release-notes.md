@@ -54,6 +54,10 @@ a GAP function object (see PR [#3371](https://github.com/gap-system/gap/pull/337
   [#3007](https://github.com/gap-system/gap/pull/3007) Expose additional functionality related to chars, floats and integers via the libgap API
 - [#3053](https://github.com/gap-system/gap/pull/3053) More properties can now be preserved when constructing direct products of semigroups
 - [#3076](https://github.com/gap-system/gap/pull/3076) Add `IsAutoGlobal` for testing whether a variable was declared using `DeclareAutoreadableVariables`
+- [#3129](https://github.com/gap-system/gap/pull/3129) `BrauerTableOp` now works for cylic defect such that all Brauer characters lift to characteristic zero 
+- [#3168](https://github.com/gap-system/gap/pull/3168) Allow input and output to be mixed in `Test`
+- [#3207](https://github.com/gap-system/gap/pull/3207) Display for functions with large literals is improves
+- [#3209](https://github.com/gap-system/gap/pull/3209) Enable Backtraces with `--enable-debug`
 - [#3226](https://github.com/gap-system/gap/pull/3226) `last`, `last2`, `last3`,`time` and `memory_allocated` are now read-only 
 - [#3231](https://github.com/gap-system/gap/pull/3231) `IsConjugate` for `IsNaturalSymmetricGroup` is faster.
 - [#3247](https://github.com/gap-system/gap/pull/3247) `CloseMutableBasis` now returns `true` if the basis was extended and `false` otherwise
@@ -124,6 +128,7 @@ a GAP function object (see PR [#3371](https://github.com/gap-system/gap/pull/337
 - [#3038](https://github.com/gap-system/gap/pull/3038) Fix `RankOfPartialPermSemigroup` for partial perm groups with empty `GeneratorsOfGroup`
 - [#3052](https://github.com/gap-system/gap/pull/3052) Fix the viewing of empty transformation semigroups
 - [#3142](https://github.com/gap-system/gap/pull/3142) Fix `Int` and `Rat` for float values `nan`, `inf`, `-inf`
+- [#3192](https://github.com/gap-system/gap/pull/3192) Catch some corner cases for trivial group
 - [#3331](https://github.com/gap-system/gap/pull/3331) Fixes an issue with `IsomorphismGroups` if one group is finite and the other is infinite.
 - [#3375](https://github.com/gap-system/gap/pull/3375) Improved warnings when using tabs in continuations
 - [#3401](https://github.com/gap-system/gap/pull/3401) `SSortedLists` is not required to be homogeneous anymore
@@ -157,6 +162,7 @@ a GAP function object (see PR [#3371](https://github.com/gap-system/gap/pull/337
 - [#3409](https://github.com/gap-system/gap/pull/3409) Removed `BANNER`, `QUIET`
 
 ## Packages
+- [#3215](https://github.com/gap-system/gap/pull/3215) Issue tracker, maintainers and contributors are printed in package banners
 
 
 
