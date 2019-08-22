@@ -54,7 +54,10 @@ a GAP function object (see PR [#3371](https://github.com/gap-system/gap/pull/337
   [#3007](https://github.com/gap-system/gap/pull/3007) Expose additional functionality related to chars, floats and integers via the libgap API
 - [#3053](https://github.com/gap-system/gap/pull/3053) More properties can now be preserved when constructing direct products of semigroups
 - [#3076](https://github.com/gap-system/gap/pull/3076) Add `IsAutoGlobal` for testing whether a variable was declared using `DeclareAutoreadableVariables`
+- [#3231](https://github.com/gap-system/gap/pull/3231) `IsConjugate` for `IsNaturalSymmetricGroup` is faster.
 - [#3247](https://github.com/gap-system/gap/pull/3247) `CloseMutableBasis` now returns `true` if the basis was extended and `false` otherwise
+- [#3253](https://github.com/gap-system/gap/pull/3253) `CharacterTableIsoclinic` now works for groups of type p.G.p
+- [#3267](https://github.com/gap-system/gap/pull/3267) The `StructureDescription` of an infinite cyclic group is now `Z` instead of `C0`
 - [#3278](https://github.com/gap-system/gap/pull/3278) Improved method for `IsSolvableGroup`
 - [#3365](https://github.com/gap-system/gap/pull/3365) Add `First(list)`, `Last(list)` and `Last(list,func)`
 - [#3370](https://github.com/gap-system/gap/pull/3370) Pragmas are now available
@@ -132,6 +135,7 @@ a GAP function object (see PR [#3371](https://github.com/gap-system/gap/pull/337
 - [#2595](https://github.com/gap-system/gap/pull/2595) Fix missing syntax warning for using undefined global variable
 - [#2756](https://github.com/gap-system/gap/pull/2756) Reject invalid AND-filters such as `Center and IsAssociative`
 - [#3189](https://github.com/gap-system/gap/pull/3189) Ensure `IsHomogeneousList("")` return `true`
+- [#3229](https://github.com/gap-system/gap/pull/3229) This fixes the fact that the `^^^^` markers on unbound globals would point to the wrong place.
 - [#3320](https://github.com/gap-system/gap/pull/3320) This fixes the problem whereby if GAP on windows sees a `\r`, it will remove the next `\n`, no matter how far away it is.
 - [#3325](https://github.com/gap-system/gap/pull/3325) Fix libgap's `GAP_ENTER_DEBUG` macro (using it previously lead to a linker error)
 - [#3390](https://github.com/gap-system/gap/pull/3390) Corrects input limnit on 64Bit `SetCyclotomicsLimit`
@@ -148,6 +152,7 @@ a GAP function object (see PR [#3371](https://github.com/gap-system/gap/pull/337
   [#2961](https://github.com/gap-system/gap/pull/2961) Removed the obsolete synonyms `MutableIdentityMat` (for `IdentityMat`), `MutableNullMat` (for `NullMat`) and `SHALLOW_SIZE` (for `SIZE_OBJ`), `DEBUG_LOADING` (for `GAPInfo.CommandLineOptions.D`)
 - [#2919](https://github.com/gap-system/gap/pull/2919) The undocumented (!) function `SetFeatureObj` is obsolete; use `SetFilterObj` resp. `ResetFilterObj` instead.
 - [#3185](https://github.com/gap-system/gap/pull/3185) Make `(Un)HideGlobalVariables` obsolete
+- [#3269](https://github.com/gap-system/gap/pull/3269) `TemporaryGlobalVarName` now is obsolete
 - [#3409](https://github.com/gap-system/gap/pull/3409) Removed `BANNER`, `QUIET`
 
 ## Packages
