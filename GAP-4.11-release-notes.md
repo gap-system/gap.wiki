@@ -42,8 +42,10 @@ a GAP function object (see PR [#3371](https://github.com/gap-system/gap/pull/337
 - [#1633](https://github.com/gap-system/gap/pull/1633) Allow local variables in test files via `#@local <list of variables to be local>`, and conditional execution of tests via `#@if`, `#@else`, `#@endif`
 - [#2520](https://github.com/gap-system/gap/pull/2520) Overhaul tracking of current statement, fixing several bugs where the break loop error message referenced the wrong statement
 - [#2772](https://github.com/gap-system/gap/pull/2772) Add support for profiling interpreted code
+- [#2773](https://github.com/gap-system/gap/pull/2773) Reorder methods after new implications are added
 - [#2830](https://github.com/gap-system/gap/pull/2830) Undocumented functionality has now been extended and documented that allows one to construct the Green's classes of a semigroup that are contained in another Green's class (e.g. constructing the H-classes contained in an R-class)
 - [#2856](https://github.com/gap-system/gap/pull/2856) Make `AtExit` a stack and make `DirectoryTemporary` more robust
+- [#2869](https://github.com/gap-system/gap/pull/2869) Fix + and * methods for a DirectProductElement and a non-list collection
 - [#2873](https://github.com/gap-system/gap/pull/2873) The GAP kernel version is now available in the configure script
 - [#2876](https://github.com/gap-system/gap/pull/2876) `IsomorphismTransformationSemigroup` now returns an `IdentityMapping` for a transformation semigroup
 - [#2923](https://github.com/gap-system/gap/pull/2923) Extend obsolete to support multiple levels
