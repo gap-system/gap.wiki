@@ -29,6 +29,13 @@ Therefore, in order to compile it, you need a C++ compiler. See [#2667](https://
 
 The `ward` tool has been decommissioned in PR [#2870](https://github.com/gap-system/gap/pull/2870). In the future, guard checks will be performed in a different way; however, this code is not yet complete (see PR [#2845](https://github.com/gap-system/gap/pull/2845)). In the meantime, guard checking is broken. If you are interested in using HPC-GAP, please consider helping us to fix this and other issues with it.
 
+### Syntax trees
+
+Functions were added which allow converting a GAP function object into an
+abstract syntax tree which can be parsed and modified from within GAP code
+(see PR [#2628](https://github.com/gap-system/gap/pull/2628)). Moreover, it is
+possible to convert such a syntax tree (possibly after modifying it) back into
+a GAP function object (see PR [#3371](https://github.com/gap-system/gap/pull/3371)).
 
 ## Improved and extended functionality
 
@@ -46,6 +53,7 @@ The `ward` tool has been decommissioned in PR [#2870](https://github.com/gap-sys
   [#2999](https://github.com/gap-system/gap/pull/2999),
   [#3007](https://github.com/gap-system/gap/pull/3007) Expose additional functionality related to chars, floats and integers via the libgap API
 - [#3053](https://github.com/gap-system/gap/pull/3053) More properties can now be preserved when constructing direct products of semigroups
+- [#3076](https://github.com/gap-system/gap/pull/3076) Add `IsAutoGlobal` for testing whether a variable was declared using `DeclareAutoreadableVariables`
 - [#3247](https://github.com/gap-system/gap/pull/3247) `CloseMutableBasis` now returns `true` if the basis was extended and `false` otherwise
 - [#3278](https://github.com/gap-system/gap/pull/3278) Improved method for `IsSolvableGroup`
 - [#3365](https://github.com/gap-system/gap/pull/3365) Add `First(list)`, `Last(list)` and `Last(list,func)`
@@ -65,6 +73,7 @@ The `ward` tool has been decommissioned in PR [#2870](https://github.com/gap-sys
 - [#3483](https://github.com/gap-system/gap/pull/3483) Changed the pre-set memory limit default from 2GB to 3/4 of physical memory. Use the `-o` option if you want to change this limit.
 - [#3501](https://github.com/gap-system/gap/pull/3501) `MaximalSubgroups` now works even if `tomlib` is not available
 - [#3504](https://github.com/gap-system/gap/pull/3504) `make bootstrap` now uses `curl` if `wget` is unavailable under MacOs`
+- [#3516](https://github.com/gap-system/gap/pull/3516) Improve performance of the Julia GC integration
 - [#3520](https://github.com/gap-system/gap/pull/3520) Clarify when *nonabelian* simple groups are meant in the documentation
 - [#3522](https://github.com/gap-system/gap/pull/3522) Adds `IsNonabelianSimpleGroup`
 - [#3529](https://github.com/gap-system/gap/pull/3529) `CharacteristicSubgroup` is now in the Reference manual
@@ -94,6 +103,7 @@ The `ward` tool has been decommissioned in PR [#2870](https://github.com/gap-sys
 
 ## Fixed bugs that could lead to crashes
 
+- [#3151](https://github.com/gap-system/gap/pull/3151) Fix crash when `ApplicableMethod` is called incorrectly
 - [#3221](https://github.com/gap-system/gap/pull/3221) Handle infinite recursion in attribute methods
 - [#3491](https://github.com/gap-system/gap/pull/3491) Fix crashes when passing invalid arguments to functions for records: `\.`, `IsBound\.`, `Unbind\.` and `\.\:\=`
 
@@ -137,6 +147,7 @@ The `ward` tool has been decommissioned in PR [#2870](https://github.com/gap-sys
 - [#2237](https://github.com/gap-system/gap/pull/2237),
   [#2961](https://github.com/gap-system/gap/pull/2961) Removed the obsolete synonyms `MutableIdentityMat` (for `IdentityMat`), `MutableNullMat` (for `NullMat`) and `SHALLOW_SIZE` (for `SIZE_OBJ`), `DEBUG_LOADING` (for `GAPInfo.CommandLineOptions.D`)
 - [#2919](https://github.com/gap-system/gap/pull/2919) The undocumented (!) function `SetFeatureObj` is obsolete; use `SetFilterObj` resp. `ResetFilterObj` instead.
+- [#3185](https://github.com/gap-system/gap/pull/3185) Make `(Un)HideGlobalVariables` obsolete
 - [#3409](https://github.com/gap-system/gap/pull/3409) Removed `BANNER`, `QUIET`
 
 ## Packages
