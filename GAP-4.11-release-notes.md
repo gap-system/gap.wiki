@@ -47,10 +47,13 @@ The `ward` tool has been decommissioned in PR [#2870](https://github.com/gap-sys
   [#3007](https://github.com/gap-system/gap/pull/3007) Expose additional functionality related to chars, floats and integers via the libgap API
 - [#3053](https://github.com/gap-system/gap/pull/3053) More properties can now be preserved when constructing direct products of semigroups
 - [#3247](https://github.com/gap-system/gap/pull/3247) `CloseMutableBasis` now returns `true` if the basis was extended and `false` otherwise
+- [#3278](https://github.com/gap-system/gap/pull/3278) Improved method for `IsSolvableGroup`
 - [#3365](https://github.com/gap-system/gap/pull/3365) Add `First(list)`, `Last(list)` and `Last(list,func)`
 - [#3370](https://github.com/gap-system/gap/pull/3370) Pragmas are now available
+- [#3376](https://github.com/gap-system/gap/pull/3376) `SortedList` now accepts a function as the second argument
 - [#3383](https://github.com/gap-system/gap/pull/3383) Implement 2-cohomology and module computations for arbitrary finite groups, not just solvable ones, via `TwoCohomologyGeneric`
 - [#3384](https://github.com/gap-system/gap/pull/3384) Performance updates for subgroup calculations
+- [#3385](https://github.com/gap-system/gap/pull/3385) This adds  `FlipBlist`, `ClearAllBlist`, `SetAllBlist`
 - [#3387](https://github.com/gap-system/gap/pull/3387) Adds `ShowUsedInfoClasses`
 - [#3394](https://github.com/gap-system/gap/pull/3394) `TNUMS` now have more human-readable names
 - [#3399](https://github.com/gap-system/gap/pull/3399) Support floating point numbers when specifying how much memory GAP should use, for example "-o 2.5G"
@@ -119,6 +122,7 @@ The `ward` tool has been decommissioned in PR [#2870](https://github.com/gap-sys
 - [#2595](https://github.com/gap-system/gap/pull/2595) Fix missing syntax warning for using undefined global variable
 - [#2756](https://github.com/gap-system/gap/pull/2756) Reject invalid AND-filters such as `Center and IsAssociative`
 - [#3189](https://github.com/gap-system/gap/pull/3189) Ensure `IsHomogeneousList("")` return `true`
+- [#3320](https://github.com/gap-system/gap/pull/3320) This fixes the problem whereby if GAP on windows sees a `\r`, it will remove the next `\n`, no matter how far away it is.
 - [#3325](https://github.com/gap-system/gap/pull/3325) Fix libgap's `GAP_ENTER_DEBUG` macro (using it previously lead to a linker error)
 - [#3390](https://github.com/gap-system/gap/pull/3390) Corrects input limnit on 64Bit `SetCyclotomicsLimit`
 - [#3395](https://github.com/gap-system/gap/pull/3395) `PrintObj(1.)` now correcly prints `1.`
@@ -136,6 +140,7 @@ The `ward` tool has been decommissioned in PR [#2870](https://github.com/gap-sys
 - [#3409](https://github.com/gap-system/gap/pull/3409) Removed `BANNER`, `QUIET`
 
 ## Packages
+
 
 
 ## Other changes
