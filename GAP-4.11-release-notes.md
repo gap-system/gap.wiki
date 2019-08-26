@@ -116,6 +116,7 @@ a GAP function object (see PR [#3371](https://github.com/gap-system/gap/pull/337
 - [#3579](https://github.com/gap-system/gap/pull/3579) Speed up writing to global variables
 - [#3592](https://github.com/gap-system/gap/pull/3592) The values of computed attributes will no longer be stored automatically in mutable attribute-storing objects
 - [#3604](https://github.com/gap-system/gap/pull/3604) Add `EuclideanDegree` and `QuotientRemainder` for Z/nZ
+- [#3620](https://github.com/gap-system/gap/pull/3620) `make html` can be used to compile only HTML versions of the GAP manuals, without a PDF.
 
 ## Changed documentation
 
@@ -206,4 +207,4 @@ a GAP function object (see PR [#3371](https://github.com/gap-system/gap/pull/337
 - [#2729](https://github.com/gap-system/gap/pull/2729) Rename `QuaternionGroup` to `DicyclicGroup`, document `IsDihedralGroup` and `IsQuaternionGroup`
 - [#3010](https://github.com/gap-system/gap/pull/3010) Read `lib/transatl.g` before any `gap.ini` file, when GAP is loaded
 - [#3406](https://github.com/gap-system/gap/pull/3406) Remove `RXVT`-shell support for Windows
-- [#3480](https://github.com/gap-system/gap/pull/3480) `BuildPackages.sh` not executes `make clean` before full build
+- [#3480](https://github.com/gap-system/gap/pull/3480) `BuildPackages.sh` now executes `make clean` before full build
