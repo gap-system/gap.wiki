@@ -54,5 +54,5 @@ We currently use three GitHub organizations to handle GAP related stuff:
   - sources at <https://github.com/gap-system/GapWWW>
 
 * [Docker Hub](https://hub.docker.com)
-  - admins: Alexander Konovalov, ... ?
+  - admins: Alexander Konovalov, Max Horn, Sebastian Gutsche
   - source for our Docker images can be found here: <https://github.com/gap-system?q=docker>
