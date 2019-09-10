@@ -48,6 +48,15 @@ We currently use three GitHub organizations to handle GAP related stuff:
   - admins: any GitHub admin of the gap-system GitHub org ??
   - see <https://coveralls.io/github/gap-system/gap>
 
+* [Jenkins](https://jenkins.io): private CI instance run in St Andrews
+  - admins: Alexander Konovalov
+  - only reachable from within St Andrews network (also via VPN)
+  - responsible for many tasks:
+    - creates package distribution tarballs
+    - triggers Docker image rebuilds on Docker Hub via cron job
+    - ...
+
+
 ## Docker
 
 * [Docker Hub](https://hub.docker.com)
@@ -57,7 +66,6 @@ We currently use three GitHub organizations to handle GAP related stuff:
 
 * GitHub bot account, for use on Docker: https://github.com/gap-docker-bot
 
-* 
 
 ## Miscellaneous
 
