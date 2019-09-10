@@ -31,7 +31,7 @@ We currently use three GitHub organizations to handle GAP related stuff:
 * [Slack](http://slackhq.com) chat discussions around the development and usage of GAP, GAP packages, etc.
   - admins: Alexander Konovalov, Chris Jefferson, Markus Pfeiffer
 
-## Miscellaneous
+## CI
 
 * [AppVeyor](https://www.appveyor.com/) runs Windows tests on commits and pull requests — see <https://ci.appveyor.com/project/gap-system/gap>
   - admins: Alexander Konovalov, Chris Jefferson, Markus Pfeiffer, Max Horn, Steve Linton
@@ -48,11 +48,20 @@ We currently use three GitHub organizations to handle GAP related stuff:
   - admins: any GitHub admin of the gap-system GitHub org ??
   - see <https://coveralls.io/github/gap-system/gap>
 
+## Docker
+
+* [Docker Hub](https://hub.docker.com)
+  - admins: Alexander Konovalov, Max Horn, Sebastian Gutsche
+  - see <https://cloud.docker.com/u/gapsystem/repository/list>
+  - source for our Docker images can be found here: <https://github.com/gap-system?q=docker>
+
+* GitHub bot account, for use on Docker: https://github.com/gap-docker-bot
+
+* 
+
+## Miscellaneous
+
 * Website <https://www.gap-system.org>
   - admins: Alexander Konovalov
   - hosted by the University of St Andrews
   - sources at <https://github.com/gap-system/GapWWW>
-
-* [Docker Hub](https://hub.docker.com)
-  - admins: Alexander Konovalov, Max Horn, Sebastian Gutsche
-  - source for our Docker images can be found here: <https://github.com/gap-system?q=docker>
