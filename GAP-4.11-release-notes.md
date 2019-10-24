@@ -208,3 +208,9 @@ a GAP function object (see PR [#3371](https://github.com/gap-system/gap/pull/337
 - [#3010](https://github.com/gap-system/gap/pull/3010) Read `lib/transatl.g` before any `gap.ini` file, when GAP is loaded
 - [#3406](https://github.com/gap-system/gap/pull/3406) Remove `RXVT`-shell support for Windows
 - [#3480](https://github.com/gap-system/gap/pull/3480) `BuildPackages.sh` now executes `make clean` before full build
+
+## New packages redistributed with GAP
+- [DifSets](https://dylanpeifer.github.io/difsets/)
+- [ferret](https://gap-packages.github.io/ferret/)
+- [images](https://gap-packages.github.io/images/)
+- [NoCK](https://pjastr.github.io/NoCK/) 
