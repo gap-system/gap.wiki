@@ -45,14 +45,14 @@ a GAP function object (see PR [#3371](https://github.com/gap-system/gap/pull/337
 - [#2773](https://github.com/gap-system/gap/pull/2773) Reorder methods after new implications are added
 - [#2830](https://github.com/gap-system/gap/pull/2830) Undocumented functionality has now been extended and documented that allows one to construct the Green's classes of a semigroup that are contained in another Green's class (e.g. constructing the H-classes contained in an R-class)
 - [#2856](https://github.com/gap-system/gap/pull/2856) Make `AtExit` a stack and make `DirectoryTemporary` more robust
-- [#2869](https://github.com/gap-system/gap/pull/2869) Fix + and * methods for a DirectProductElement and a non-list collection
+- [#2869](https://github.com/gap-system/gap/pull/2869) Fix `+` and `*` methods for a `DirectProductElement` and a non-list collection
 - [#2873](https://github.com/gap-system/gap/pull/2873) The GAP kernel version is now available in the configure script
 - [#2876](https://github.com/gap-system/gap/pull/2876) `IsomorphismTransformationSemigroup` now returns an `IdentityMapping` for a transformation semigroup
 - [#2923](https://github.com/gap-system/gap/pull/2923) Extend obsolete to support multiple levels
 - [#2936](https://github.com/gap-system/gap/pull/2936) Add back `ViewObj` method for generic fields
 - [#2946](https://github.com/gap-system/gap/pull/2946),
   [#2955](https://github.com/gap-system/gap/pull/2955),
-- [#2952](https://github.com/gap-system/gap/pull/2952) Add command line option --bare to start GAP without even needed packages (developer tool)
+- [#2952](https://github.com/gap-system/gap/pull/2952) Add command line option `--bare` to start GAP without even needed packages (developer tool)
 - [#2960](https://github.com/gap-system/gap/pull/2960) Add `List` method accepting an iterator and a function
 - [#2974](https://github.com/gap-system/gap/pull/2974),
   [#3372](https://github.com/gap-system/gap/pull/3372) Improve many error messages
@@ -91,7 +91,7 @@ a GAP function object (see PR [#3371](https://github.com/gap-system/gap/pull/337
 - [#3376](https://github.com/gap-system/gap/pull/3376) `SortedList` now accepts a function as the second argument
 - [#3383](https://github.com/gap-system/gap/pull/3383) Implement 2-cohomology and module computations for arbitrary finite groups, not just solvable ones, via `TwoCohomologyGeneric`
 - [#3384](https://github.com/gap-system/gap/pull/3384) Improve performance of subgroup calculations (e.g. via `ConjugacyClassesSubgroups`) in some cases
-- [#3385](https://github.com/gap-system/gap/pull/3385) Add  `FlipBlist`, `ClearAllBlist`, `SetAllBlist`
+- [#3385](https://github.com/gap-system/gap/pull/3385) Add `FlipBlist`, `ClearAllBlist`, `SetAllBlist`
 - [#3387](https://github.com/gap-system/gap/pull/3387) Add `ShowUsedInfoClasses`
 - [#3394](https://github.com/gap-system/gap/pull/3394) Make the descriptions for TNUMs (which we print in some error messages) more user friendly
 - [#3399](https://github.com/gap-system/gap/pull/3399) Support floating point numbers when specifying how much memory GAP should use, for example "-o 2.5G"
@@ -108,7 +108,8 @@ a GAP function object (see PR [#3371](https://github.com/gap-system/gap/pull/337
 - [#3516](https://github.com/gap-system/gap/pull/3516) Improve performance of the Julia GC integration
 - [#3520](https://github.com/gap-system/gap/pull/3520) Clarify when *nonabelian* simple groups are meant in the documentation
 - [#3522](https://github.com/gap-system/gap/pull/3522) Add `IsNonabelianSimpleGroup`
-- [#3543](https://github.com/gap-system/gap/pull/3543) Add  `PositionSortedBy`
+- [#3542](https://github.com/gap-system/gap/pull/3542) Add `--add-package-config` option to `BuildPackages.sh`
+- [#3543](https://github.com/gap-system/gap/pull/3543) Add `PositionSortedBy`
 - [#3551](https://github.com/gap-system/gap/pull/3551) Add new kernel operations `ELM_MAT`, `ASS_MAT`
 - [#3554](https://github.com/gap-system/gap/pull/3554) Add basic libgap APIs for working with matrices
 - [#3564](https://github.com/gap-system/gap/pull/3564) Add `WhereWithVars`, an extended version of `Where` which prints the values of all arguments and locals
@@ -117,6 +118,12 @@ a GAP function object (see PR [#3371](https://github.com/gap-system/gap/pull/337
 - [#3592](https://github.com/gap-system/gap/pull/3592) The values of computed attributes will no longer be stored automatically in mutable attribute-storing objects
 - [#3604](https://github.com/gap-system/gap/pull/3604) Add `EuclideanDegree` and `QuotientRemainder` for Z/nZ
 - [#3620](https://github.com/gap-system/gap/pull/3620) `make html` can be used to compile only HTML versions of the GAP manuals, without a PDF.
+- [#3683](https://github.com/gap-system/gap/pull/3683) Add `etc/Makefile.gappkg`, for use in the build system of GAP package with kernel extensions
+- [#3690](https://github.com/gap-system/gap/pull/3690) Improve `NullspaceModQ` to support arbitrary moduli, and renamed it to `NullspaceModN` (the old name is still available as a synonym)
+- [#3711](https://github.com/gap-system/gap/pull/3711) Adjust `TestPackage` to return information about the test result
+- [#3715](https://github.com/gap-system/gap/pull/3715) Allow HPC-GAP to run as a forkable server process
+- [#3745](https://github.com/gap-system/gap/pull/3745) Add a new kernel header `gap_all.h` for use by package authors instead of `compiled.h`
+- [#3746](https://github.com/gap-system/gap/pull/3746) Allow package build systems to detect GAP version by inserting `GAP_VERSION` into `sysinfo.gap`
 
 ## Changed documentation
 
@@ -158,6 +165,7 @@ a GAP function object (see PR [#3371](https://github.com/gap-system/gap/pull/337
 - [#3646](https://github.com/gap-system/gap/pull/3646) Fix bug in `MinimalFaithfulPermutationDegree` that reported a too large degree for certain groups representable as subdirect product
 - [#3662](https://github.com/gap-system/gap/pull/3662) Fix bug in `MaximalSubgroupClassReps` that could lead to a wrong result
 - [#3689](https://github.com/gap-system/gap/pull/3689) Fix bug in `BlistList` for two ranges that could lead to wrong results
+- [#3690](https://github.com/gap-system/gap/pull/3690) Fix bug `NullspaceModQ` that could lead to wrong results
 - [#3733](https://github.com/gap-system/gap/pull/3733) Fix `ConstituentsOfCharacter` for Brauer character: its result, when called with a Brauer character as its only argument, was not reliable. (This bug has been reported by Gabriel Navarro.) Also, calling it with a Brauer character table and a virtual Brauer character caused error messages
 
 ## Fixed bugs that could lead to break loops
@@ -189,8 +197,9 @@ a GAP function object (see PR [#3371](https://github.com/gap-system/gap/pull/337
 - [#3390](https://github.com/gap-system/gap/pull/3390) Corrects input limit on 64Bit `SetCyclotomicsLimit`
 - [#3395](https://github.com/gap-system/gap/pull/3395) `PrintObj(1.)` now correctly prints `1.`
 - [#3400](https://github.com/gap-system/gap/pull/3440) Fix the line breaking hints in the `ViewString` method for finite lists.
-- [#3444](https://github.com/gap-system/gap/pull/3444) Remove obsolete '-a' command line option
-- [#3481](https://github.com/gap-system/gap/pull/3481) Fix bug which caused Code which calls PrintCSV many times with a filename to fail eventually
+- [#3428](https://github.com/gap-system/gap/pull/3428) Fix GNU readline detection on OpenBSD, and make the configure test for it more robust
+- [#3444](https://github.com/gap-system/gap/pull/3444) Remove obsolete `-a` command line option
+- [#3481](https://github.com/gap-system/gap/pull/3481) Fix bug which caused code which calls `PrintCSV` many times with a filename to fail eventually
 - [#3580](https://github.com/gap-system/gap/pull/3580) Fix potential infinite loop or recursion when computing the size of infinite cyclic groups
 
 ## Removed or obsolete functionality
@@ -213,7 +222,7 @@ a GAP function object (see PR [#3371](https://github.com/gap-system/gap/pull/337
 - [#2709](https://github.com/gap-system/gap/pull/2709) Rename `MultRowVector` to `MultVector` (the old name is still supported, but marked as obsolete)
 - [#2729](https://github.com/gap-system/gap/pull/2729) Rename `QuaternionGroup` to `DicyclicGroup`, document `IsDihedralGroup` and `IsQuaternionGroup`
 - [#3010](https://github.com/gap-system/gap/pull/3010) Read `lib/transatl.g` before any `gap.ini` file, when GAP is loaded
-- [#3406](https://github.com/gap-system/gap/pull/3406) Remove `RXVT`-shell support for Windows
+- [#3406](https://github.com/gap-system/gap/pull/3406) Remove RXVT-shell support for Windows
 - [#3480](https://github.com/gap-system/gap/pull/3480) `BuildPackages.sh` now executes `make clean` before full build
 
 ## New packages redistributed with GAP
