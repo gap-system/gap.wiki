@@ -108,7 +108,7 @@ a GAP function object (see PR [#3371](https://github.com/gap-system/gap/pull/337
 - [#3516](https://github.com/gap-system/gap/pull/3516) Improve performance of the Julia GC integration
 - [#3520](https://github.com/gap-system/gap/pull/3520) Clarify when *nonabelian* simple groups are meant in the documentation
 - [#3522](https://github.com/gap-system/gap/pull/3522) Add `IsNonabelianSimpleGroup`
-- [#3542](https://github.com/gap-system/gap/pull/3542) Add `--add-package-config` option to `BuildPackages.sh`
+- [#3542](https://github.com/gap-system/gap/pull/3542) Add `--add-package-config-<PACKAGENAME>="<CONFIG_ARGS>"` option to `BuildPackages.sh` where `<CONFIG_ARGS>` are passed through to the configure script of package `<PACKAGENAME>`
 - [#3543](https://github.com/gap-system/gap/pull/3543) Add `PositionSortedBy`
 - [#3551](https://github.com/gap-system/gap/pull/3551) Add new kernel operations `ELM_MAT`, `ASS_MAT`
 - [#3554](https://github.com/gap-system/gap/pull/3554) Add basic libgap APIs for working with matrices
