@@ -27,7 +27,9 @@ We currently use three GitHub organizations to handle GAP related stuff:
 ## Chat and other communication
 
 * Twitter: <https://twitter.com/gap_system>
+  - admin: Alexander Konovalov
 * Twitter for commit notifications only: <https://twitter.com/gap_commits>
+  - admin: Alexander Konovalov
 * [Slack](http://slackhq.com) chat discussions around the development and usage of GAP, GAP packages, etc.
   - admins: Alexander Konovalov, Chris Jefferson, Markus Pfeiffer
 
