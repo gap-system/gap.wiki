@@ -230,7 +230,9 @@ a GAP function object (see PR [#3371](https://github.com/gap-system/gap/pull/337
 - [#3480](https://github.com/gap-system/gap/pull/3480) `BuildPackages.sh` now executes `make clean` before full build
 
 ## New packages redistributed with GAP
+- [CddInterface](https://homalg-project.github.io/CddInterface/)
 - [DifSets](https://dylanpeifer.github.io/difsets/)
 - [ferret](https://gap-packages.github.io/ferret/)
 - [images](https://gap-packages.github.io/images/)
+- [NCOnvex](https://homalg-project.github.io/NConvex/)
 - [NoCK](https://pjastr.github.io/NoCK/) 
