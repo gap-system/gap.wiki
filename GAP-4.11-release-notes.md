@@ -79,7 +79,8 @@ a GAP function object (see PR [#3371](https://github.com/gap-system/gap/pull/337
 - [#3129](https://github.com/gap-system/gap/pull/3129) `BrauerTableOp` now works for cyclic defect such that all Brauer characters lift to characteristic zero 
 - [#3168](https://github.com/gap-system/gap/pull/3168) Allow input and output to be mixed in `Test`
 - [#3207](https://github.com/gap-system/gap/pull/3207) Display for functions with large literals is improved
-- [#3626](https://github.com/gap-system/gap/pull/3626) Customisable names of classes and characters in `Display` of character tables 
+- [#3626](https://github.com/gap-system/gap/pull/3626) Customisable names of classes and characters in `Display` of character tables
+- [#3621](https://github.com/gap-system/gap/pull/3621) Add `Display` method for PC group
 - [#3209](https://github.com/gap-system/gap/pull/3209) Enable backtraces with `--enable-debug`
 - [#3226](https://github.com/gap-system/gap/pull/3226) Make `last`, `last2`, `last3`,`time` and `memory_allocated` read-only
 - [#3231](https://github.com/gap-system/gap/pull/3231) Speed up `IsConjugate` for `IsNaturalSymmetricGroup`
