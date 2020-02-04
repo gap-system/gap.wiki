@@ -116,7 +116,7 @@ a GAP function object (see PR [#3371](https://github.com/gap-system/gap/pull/337
 - [#3554](https://github.com/gap-system/gap/pull/3554) Add basic libgap APIs for working with matrices
 - [#3564](https://github.com/gap-system/gap/pull/3564) Add `WhereWithVars`, an extended version of `Where` which prints the values of all arguments and locals
 - [#3566](https://github.com/gap-system/gap/pull/3566) Optimise operations involving identity permutations, improve printing of permutations
-- [#3630](#3630) Speed up `MaximalAbelianQuotient` for subgroups of fp groups
+- [#3630](https://github.com/gap-system/gap/pull/3630) Speed up `MaximalAbelianQuotient` for subgroups of fp groups
 - [#3579](https://github.com/gap-system/gap/pull/3579) Speed up writing to global variables
 - [#3592](https://github.com/gap-system/gap/pull/3592) The values of computed attributes will no longer be stored automatically in mutable attribute-storing objects
 - [#3604](https://github.com/gap-system/gap/pull/3604) Add `EuclideanDegree` and `QuotientRemainder` for Z/nZ
