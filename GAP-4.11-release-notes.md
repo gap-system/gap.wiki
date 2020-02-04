@@ -149,6 +149,7 @@ a GAP function object (see PR [#3371](https://github.com/gap-system/gap/pull/337
 - [#3529](https://github.com/gap-system/gap/pull/3529) Document `CharacteristicSubgroups`
 - [#3591](https://github.com/gap-system/gap/pull/3591) Improve parts of the documentation in Chapter 41.
 - [#3615](https://github.com/gap-system/gap/pull/3615) Document basic representations of objects (`IsInternalRep`, `IsDataObjectRep`, `IsComponentObjectRep`, `IsPositionalObjectRep`, `IsAttributeStoringRep`, `IsPlistRep`)
+- [#3612](https://github.com/gap-system/gap/pull/3612) Improves the documentation of `Quotient` to make it sensible for non-commutative rings, and rings with zero divisors
 
 ## Fixed bugs that could lead to crashes
 
