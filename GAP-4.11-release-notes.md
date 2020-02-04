@@ -240,9 +240,10 @@ a GAP function object (see PR [#3371](https://github.com/gap-system/gap/pull/337
 - [#3480](https://github.com/gap-system/gap/pull/3480) `BuildPackages.sh` now executes `make clean` before full build
 
 ## New packages redistributed with GAP
-- [CddInterface](https://homalg-project.github.io/CddInterface/)
-- [DifSets](https://dylanpeifer.github.io/difsets/)
-- [ferret](https://gap-packages.github.io/ferret/)
-- [images](https://gap-packages.github.io/images/)
-- [NCOnvex](https://homalg-project.github.io/NConvex/)
-- [NoCK](https://pjastr.github.io/NoCK/) 
+- [CddInterface](https://homalg-project.github.io/CddInterface/) GAP interface to cdd, by Kamal Saleh
+- [DifSets](https://dylanpeifer.github.io/difsets/)  Enumeration of the difference sets (up to equivalence) in 
+ groups,  by Dylan Peifer
+- [ferret](https://gap-packages.github.io/ferret/) C++ reimplementation of Jeffery Leon’s Partition Backtrack framework for solving problems in permutation groups, by Christopher Jefferson
+- [images](https://gap-packages.github.io/images/) Finding minimal and canonical images in permutation groups, by Christopher Jefferson, Markus Pfeiffer, Rebecca Waldecker, Eliza Jonauskyte
+- [NCOnvex](https://homalg-project.github.io/NConvex/) Polyhedral constructions and computations for cones, polyhedrons, polytopes and fans, by Kamal Saleh, Sebastian Gutsche
+- [NoCK](https://pjastr.github.io/NoCK/) Computation of Tolzanos’s obstruction for compact Clifford-Klein forms, by Maciej Bocheński, Piotr Jastrzębski, Anna Szczepkowska, Aleksy Tralle, Artur Woike
