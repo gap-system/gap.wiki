@@ -205,6 +205,7 @@ a GAP function object (see PR [#3371](https://github.com/gap-system/gap/pull/337
 - [#3481](https://github.com/gap-system/gap/pull/3481) Fix bug which caused code which calls `PrintCSV` many times with a filename to fail eventually
 - [#3580](https://github.com/gap-system/gap/pull/3580) Fix potential infinite loop or recursion when computing the size of infinite cyclic groups
 - [#3847](https://github.com/gap-system/gap/pull/3847) Fix printing of certain words in free groups (if subexpressions occur as powers iteratedly then nonsense could be displayed, but the data internally was correct)
+- [#3610](https://github.com/gap-system/gap/pull/3610) Invalid use of / on Zmodn (e.g. dividing a unit by a zero divisor) will produce an Error
 
 ## Removed or obsolete functionality
 
