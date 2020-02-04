@@ -115,6 +115,7 @@ a GAP function object (see PR [#3371](https://github.com/gap-system/gap/pull/337
 - [#3542](https://github.com/gap-system/gap/pull/3542) Add `--add-package-config-<PACKAGENAME>="<CONFIG_ARGS>"` option to `BuildPackages.sh` where `<CONFIG_ARGS>` are passed through to the configure script of package `<PACKAGENAME>`
 - [#3543](https://github.com/gap-system/gap/pull/3543) Add `PositionSortedBy`
 - [#3551](https://github.com/gap-system/gap/pull/3551) Add new kernel operations `ELM_MAT`, `ASS_MAT`
+- [#3513](https://github.com/gap-system/gap/pull/3513) Use `posix_spawn` in `iostreams` if available
 - [#3554](https://github.com/gap-system/gap/pull/3554) Add basic libgap APIs for working with matrices
 - [#3564](https://github.com/gap-system/gap/pull/3564) Add `WhereWithVars`, an extended version of `Where` which prints the values of all arguments and locals
 - [#3566](https://github.com/gap-system/gap/pull/3566) Optimise operations involving identity permutations, improve printing of permutations
