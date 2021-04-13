@@ -4,21 +4,25 @@ This page lists various websites, mailing lists etc. useful for GAP developers.
 
 We currently use three GitHub organizations to handle GAP related stuff:
 - [gap-system](https://github.com/gap-system/) hosts the source code for GAP itself, the main GAP website, and various central utilities
-  - admins: Alexander Konovalov, Markus Pfeiffer, Max Horn, Steve Linton
+  - owners: Alexander Konovalov, Chris Jefferson, Max Horn, Steve Linton
   - the main GAP source code repository is at <https://github.com/gap-system/gap>
-  - the source for GAP website is at <https://github.com/gap-system/GapWWW>
+  - the sources for the GAP website are at <https://github.com/gap-system/GapWWW>
 
 - [gap-packages](https://github.com/gap-packages/) hosts repositories for many GAP packages
-  - admins: Alexander Konovalov, Markus Pfeiffer, Max Horn, Steve Linton
+  - owners: Alexander Konovalov, Chris Jefferson, Max Horn, Steve Linton
   — we list all of them plus some additional hosted elsewhere at <http://gap-packages.github.io/>
 
 - [gap-infra](https://github.com/gap-infra/) hosts repositories used for testing of all GAP packages in various combinations, using Travis
-  - admins: Alexander Konovalov, Markus Pfeiffer, Max Horn, Steve Linton
+  - owners: Alexander Konovalov, Chris Jefferson, Max Horn, Steve Linton
+
+- [gap-actions](https://github.com/gap-actions/) hosts repositories used for CI testing of GAP and GAP packages
+  - owners: Chris Jefferson, Max Horn, Sergio Siccha, Wilf Wilson
 
 ## Mailing lists
 
-* GAP discussion mailing list <gap@gap-system.org> — subscribe at <https://mail.gap-system.org/mailman/listinfo/gap>
-* GAP commit mailing list <commit@gap-system.org> — subscribe at <https://mail.gap-system.org/mailman/listinfo/commit>
+* GAP development discussion mailing list <gap@gap-system.org> — subscribe at <https://mail.gap-system.org/mailman/listinfo/gap>
+* GAP user discussion mailing list <forum@gap-system.org> — subscribe at <https://mail.gap-system.org/mailman/listinfo/forum>
+* GAP support mailing list <support@gap-system.org> — subscribe at <https://mail.gap-system.org/mailman/listinfo/support>
 
 ## Contributing
 
@@ -31,23 +35,20 @@ We currently use three GitHub organizations to handle GAP related stuff:
 * Twitter for commit notifications only: <https://twitter.com/gap_commits>
   - admin: Alexander Konovalov
 * [Slack](http://slackhq.com) chat discussions around the development and usage of GAP, GAP packages, etc.
-  - admins: Alexander Konovalov, Chris Jefferson, Markus Pfeiffer
+  - admins: Alexander Konovalov, Chris Jefferson, Max Horn
 
 ## CI
 
-* [AppVeyor](https://www.appveyor.com/) runs Windows tests on commits and pull requests — see <https://ci.appveyor.com/project/gap-system/gap>
-  - admins: Alexander Konovalov, Chris Jefferson, Markus Pfeiffer, Max Horn, Steve Linton
+* Our CI is based on GitHub Actions
 
-* [Travis CI](https://travis-ci.org/) runs Linux and Mac OS X tests on commits and pull requests
-  - admins: any GitHub admin of the gap-system GitHub org ??
-  - see <https://travis-ci.org/gap-system/gap>
+* We also used to use [AppVeyor](https://www.appveyor.com/) and [Travis CI](https://travis-ci.org/) but no more
 
 * [Codecov](https://codecov.io) reports test coverage
-  - admins: any GitHub admin of the gap-system GitHub org ??
+  - admins: Max Horn, and in general any GitHub admin (?) of the gap-system GitHub org ??
   — see <https://codecov.io/gh/gap-system/gap> (also [[Codecov explained]])
 
 * [Coveralls](https://coveralls.io) also reports test coverage
-  - admins: any GitHub admin of the gap-system GitHub org ??
+  - admins: Max Horn, and in general any GitHub admin (?) of the gap-system GitHub org ??
   - see <https://coveralls.io/github/gap-system/gap>
 
 * [Jenkins](https://jenkins.io): private CI instance run in St Andrews
@@ -72,6 +73,6 @@ We currently use three GitHub organizations to handle GAP related stuff:
 ## Miscellaneous
 
 * Website <https://www.gap-system.org>
-  - admins: Alexander Konovalov
+  - admins: Alexander Konovalov, Max Horn, ...
   - hosted by the University of St Andrews
   - sources at <https://github.com/gap-system/GapWWW>
