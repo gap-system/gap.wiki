@@ -40,6 +40,7 @@ We currently use three GitHub organizations to handle GAP related stuff:
 ## CI
 
 * Our CI is based on GitHub Actions
+  * We have [[slack notifications for GitHub Actions]]
 
 * We also used to use [AppVeyor](https://www.appveyor.com/) and [Travis CI](https://travis-ci.org/) but no more
 
