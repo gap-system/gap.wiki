@@ -4,6 +4,7 @@
 
 * General stuff
   * [[Developer resources]]
+    * [[Slack notifications for GitHub Actions]]
   * [[Building main GAP manuals]]
   * [[GAP 4.8 release notes]]
   * [[GAP 4.9 release notes]]
