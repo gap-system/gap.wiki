@@ -21,6 +21,8 @@ The list below is automatically generated using the `dev/releases/generate_relea
 
 - [#3808](https://github.com/gap-system/gap/pull/3808) kernel: fix a crash and weirdness related to 'for' loops
 - [#3825](https://github.com/gap-system/gap/pull/3825) Handle out of memory errors better (variant of PR #3793)
+- [#4442](https://github.com/gap-system/gap/pull/4442) Fix crash when incorrectly accessing a compressed vector `v` via  `v{...}[...]` or `v{...}{...}` as  if it was a matrix 
+- [#4508](https://github.com/gap-system/gap/pull/4508) Fix crash in `LocationFunc` when the input has incomplete location information
 
 ### Fixed bugs that could lead to break loops
 
@@ -32,6 +34,7 @@ The list below is automatically generated using the `dev/releases/generate_relea
 - [#4146](https://github.com/gap-system/gap/pull/4146) Fixed `Cite` w.r.t. the encoding used; let `BibEntry` always use encoding "UTF-8".
 - [#4239](https://github.com/gap-system/gap/pull/4239) Added missing comparison w.r.t. equality of something and an object with memory (`IsObjWithMemory`).
 - [#4245](https://github.com/gap-system/gap/pull/4245) Free (associative or Lie) algebras: admit non-fields as left acting domains, fixed the zero-dimensional case.
+- [#4505](https://github.com/gap-system/gap/pull/4505) Fix `ShallowCopy` for `IteratorOfPartitionsSet`
 
 ### Other fixed bugs
 
@@ -71,6 +74,11 @@ The list below is automatically generated using the `dev/releases/generate_relea
 - [#4333](https://github.com/gap-system/gap/pull/4333) added `GO(1,q)`, `SO(1,q)`, `Omega(1,q)`, `Omega(-1,2,q)`
 - [#4334](https://github.com/gap-system/gap/pull/4334) added the group constructors `PGO` and `PSO`
 - [#4361](https://github.com/gap-system/gap/pull/4361) added an `\in` method for `GO(e,d,q)` and `SO(e,d,q)` that is based on the stored invariant quadratic form
+- [#4438](https://github.com/gap-system/gap/pull/4438) improved documentation for random sources
+- [#4465](https://github.com/gap-system/gap/pull/4465) added the command line option `--print-gaproot`
+- [#4483](https://github.com/gap-system/gap/pull/4483) Write `--help` output to `*stdout*` not `*errout*`
+- [#4529](https://github.com/gap-system/gap/pull/4529) `IsNoImmediateMethodsObject` is now a documented filter; it is intended for performance improvements.
+- [#4537](https://github.com/gap-system/gap/pull/4537) Implement `IsMinimalNonmonomial` for nonsolvable groups
 
 ### New features
 
@@ -111,4 +119,9 @@ The list below is automatically generated using the `dev/releases/generate_relea
 - [#4132](https://github.com/gap-system/gap/pull/4132) kernel: remove output stream stack
 - [#4142](https://github.com/gap-system/gap/pull/4142) Extend `BindConstant`, `MakeConstantGlobal` to all object types.
 - [#4232](https://github.com/gap-system/gap/pull/4232) Iterators for lists: fixed `IsDoneIterator`, improved the performance
+- [#4493](https://github.com/gap-system/gap/pull/4493) Remove optional `crc` argument to `LoadDynamicModule` and `LoadStaticModule`
+- [#4504](https://github.com/gap-system/gap/pull/4504) Turn `IsLexicographicallyLess` into an obsolete synonym for `\<`
+- [#4519](https://github.com/gap-system/gap/pull/4519) Make third argument of `DeclareRepresentation` and `NewRepresentation` optional, and document that it and the fourth argument are (and always were) unused
+
+
 
