@@ -2,7 +2,7 @@
 
 The latest stable release of the GAP system, including all currently
 redistributed GAP packages, can be obtained from
-  <https://www.gap-system.org/Releases/index.html>.
+  [https://www.gap-system.org/Releases/index.html](https://linkify.me/iWJflPh).
 Afterwards, follow the instructions in the file `INSTALL.md` in the GAP root
 directory.
 
