@@ -12,6 +12,21 @@ There is Volker Braun's [libgap](https://bitbucket.org/vbraun/libgap) effort tha
 
 See also [Can I call GAP functions from another programme?](http://www.gap-system.org/Faq/faq.html#8.1) from the GAP F.A.Q.
 
+#### How to compile GAP 4.11 on Apple M1
+
+Reproducing [Max Horn's post in the GAP Forum](https://mail.gap-system.org/pipermail/gap/2021-January/001244.html):
+
+The GAP master branch just works, but for GAP 4.11.0, some extra work is needed, as the bundled GMP is slightly to old to work "out of the box".
+
+The easiest way to deal with it is to use homebrew for this (which I recommend anyway); if you don't have it already, follow the instructions on <https://brew.sh> to install it. Then issue the following command in your terminal to install GMP (and for good measures, also GNU readline, for a more pleasant experience in the interactive GAP prompt):
+
+    brew install gmp readline 
+
+Then reconfigure and recompile GAP as follows:
+
+    ./configure --with-gmp=/opt/homebrew --with-readline=/opt/homebrew/opt/readline
+    make -j8
+
 
 ## For developers
 
