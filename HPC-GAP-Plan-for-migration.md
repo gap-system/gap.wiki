@@ -1,7 +1,7 @@
 Based on the discussion at [[Unifying GAP4 and HPC-GAP]], we now are planning concrete actions to achieve the unification. This page was started during the [First joint GAP-Sage Days](http://gapdays.de/gap-sage-days2016/) and should be updated with progress and new tasks as time progresses.
 
 People currently involved in this:
-  * Alexander Konovalov
+  * Olexandr Konovalov
   * Chris Jefferson
   * Max Horn
   * Markus Pfeiffer
@@ -107,8 +107,8 @@ There will be another Skype meeting, where we will discuss the progress made so 
     * Also, we may need additional `CopyFOO()` functions
 
 * Remove diffs in Conway data
-  * Who: **Alex**
+  * Who: **Olexandr**
   * Notes: We can probably get rid of a most of these many diffs by refactoring the code (possible getting rid of PREPARE_CONWAY_DATA)
 
 * Convert `demo` directory in `hpcgap-default` branch to proper tests
-  * Who: **Alex**
+  * Who: **Olexandr**
