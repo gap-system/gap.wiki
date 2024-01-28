@@ -1,4 +1,4 @@
-Ruth Hoffmann, Max Horn, Chris Jefferson, Alexander Konovalov, Sergio Siccha, and Wilf Wilson
+Ruth Hoffmann, Max Horn, Chris Jefferson, Olexandr Konovalov, Sergio Siccha, and Wilf Wilson
 have access to the app `GAP GH Actions Notifications`. If you have access, then
 you can access the app via
 
