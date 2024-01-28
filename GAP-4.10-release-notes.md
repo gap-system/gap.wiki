@@ -96,7 +96,7 @@ GAP 4.10.1 distribution includes 144 packages. Five new packages have been added
 - [PackageManager](https://gap-packages.github.io/PackageManager/) by Michael Torpey, providing a collection of functions for installing and removing GAP packages, with the eventual aim of becoming a full pip-style package manager for the GAP system.
 - [Thelma](https://gap-packages.github.io/Thelma/) by Victor Bovdi and Vasyl Laver, implementing algorithms to deal with threshold elements.  
 - [walrus](https://gap-packages.github.io/walrus/) by Markus Pfeiffer, providing methods for proving hyperbolicity of finitely presented groups in polynomial time.
-- [YangBaxter](https://gap-packages.github.io/YangBaxter/) by Leandro Vendramin and Alexander Konovalov, which provides functionality to construct classical and skew braces, and also includes a database of classical and skew braces of small orders.
+- [YangBaxter](https://gap-packages.github.io/YangBaxter/) by Leandro Vendramin and Olexandr Konovalov, which provides functionality to construct classical and skew braces, and also includes a database of classical and skew braces of small orders.
 
 # GAP 4.10.0
 
